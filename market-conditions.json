@@ -3657,7 +3657,7 @@
       ]
     },
     "2026-12-01": {
-      "recordedAt": "2026-12-01T22:18:29.124192+00:00",
+      "recordedAt": "2026-12-01T22:19:27+00:00",
       "values": {
         "mcVix": 19.26,
         "mcVixChange": -12.2951,
@@ -3684,7 +3684,8 @@
         "mcMacroDxyChange": 0.333,
         "mcRange": 472.75,
         "marketType": "Trend up",
-        "marketGapPoints": 135.5
+        "marketGapPoints": 135.5,
+        "mcComment": "November ISM manufacturing PMI was 55.4, little changed from October's 55.5; new orders rose, while input prices were still increasing. October construction spending rose 1.7%. The mix keeps growth and inflation in focus. Watch yields and NQ big-tech participation for confirmation, and follow the saved calendar windows and clean-setup rule."
       },
       "sources": [
         {
@@ -3832,9 +3833,25 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "ISM November 2026 Manufacturing PMI report; released 10:00 AM ET",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+          "asOf": "2026-12-01T15:00:00+00:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "U.S. Census October 2026 construction spending; released 10:00 AM ET",
+          "url": "https://www.census.gov/construction/c30/pdf/release.pdf",
+          "asOf": "2026-12-01T15:00:00+00:00",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-01T22:18:30.236631+00:00"
+  "updatedAt": "2026-12-01T22:19:47.773654+00:00"
 }
