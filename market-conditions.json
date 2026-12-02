@@ -3853,7 +3853,7 @@
       ]
     },
     "2026-12-02": {
-      "recordedAt": "2026-12-02T17:17:36.937660+00:00",
+      "recordedAt": "2026-12-02T17:18:08+00:00",
       "values": {
         "mcVix": 18.76,
         "mcVixChange": -2.5961,
@@ -3872,7 +3872,7 @@
         "mcGOOGL": -2.407,
         "mcMETA": -0.506,
         "mcTSLA": -0.481,
-        "mcComment": "Jobs week: ADP private payrolls are today's first checkpoint; Friday's BLS employment report is the main catalyst. October JOLTS openings held near 7.7 million. Treat the ADP reaction as context, not a forecast for Friday. Follow today's saved post-release window and wait for price confirmation.",
+        "mcComment": "ADP reported 76K private jobs added in November and revised October to 67K from 86K. Labor demand remains the week's focus, but Friday's BLS payrolls are the main test; ADP is context, not a payrolls forecast. Watch yields and NQ big-tech participation after the release, and follow saved windows for a clean setup.",
         "mcYieldLevel": 5.068,
         "mcYieldChangeBp": 1.4,
         "mcYields": "Rising",
@@ -3884,30 +3884,6 @@
         "marketGapPoints": -188.75
       },
       "sources": [
-        {
-          "title": "ADP November employment report schedule, reviewed 8:17 AM NY; result not yet posted",
-          "url": "https://adpemploymentreport.com/artifacts/us_ner/20261104/ADP_NATIONAL_EMPLOYMENT_REPORT_Press_Release_2026_10%20FINAL.pdf",
-          "asOf": "2026-12-02T13:17:00+00:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "BLS October JOLTS, released Dec 1; reviewed 8:17 AM NY",
-          "url": "https://www.bls.gov/news.release/jolts.htm",
-          "asOf": "2026-12-02T13:17:00+00:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "BLS December 2026 release schedule, reviewed 8:17 AM NY",
-          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-          "asOf": "2026-12-02T13:17:00+00:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
@@ -4053,9 +4029,25 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "ADP November 2026 National Employment Report; observed 12:17 PM NY, exact publication time not shown",
+          "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+          "asOf": "2026-12-02T17:17:45+00:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "BLS December 2026 release schedule; Friday payrolls at 8:30 AM NY",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+          "asOf": "2026-12-02T17:17:45+00:00",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-02T17:17:37.934189+00:00"
+  "updatedAt": "2026-12-02T17:18:36.619708+00:00"
 }
