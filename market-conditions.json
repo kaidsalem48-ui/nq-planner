@@ -3853,31 +3853,31 @@
       ]
     },
     "2026-12-02": {
-      "recordedAt": "2026-12-02T11:07:07.699947+00:00",
+      "recordedAt": "2026-12-02T11:37:05.318810+00:00",
       "values": {
-        "mcVix": 19.76,
-        "mcVixChange": 2.5961,
+        "mcVix": 19.69,
+        "mcVixChange": 2.2326,
         "mcVol": "Expanding",
-        "mcDxy": 104.784,
-        "mcDxyChange": 0.063,
-        "mcDollar": "Rising",
+        "mcDxy": 104.699,
+        "mcDxyChange": -0.022,
+        "mcDollar": "Flat",
         "mcPriorRange": 472.75,
         "mcOvernight": -188.0,
         "mcOvernightRangeMin": 270.75,
         "mcDirection": "Down",
-        "mcAAPL": 0.746,
-        "mcMSFT": 0.364,
-        "mcNVDA": -2.436,
-        "mcAMZN": -0.368,
-        "mcGOOGL": -1.304,
-        "mcMETA": -0.657,
-        "mcTSLA": -1.353
+        "mcAAPL": 0.823,
+        "mcMSFT": 0.345,
+        "mcNVDA": -2.602,
+        "mcAMZN": -0.429,
+        "mcGOOGL": -1.212,
+        "mcMETA": -0.716,
+        "mcTSLA": -1.36
       },
       "sources": [
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:52:01+00:00",
+          "asOf": "2026-12-02T11:22:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -3887,7 +3887,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:57:04+00:00",
+          "asOf": "2026-12-02T11:27:02+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -3897,7 +3897,7 @@
         {
           "title": "NQZ26.CME prior RTH range 2026-12-01 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:56:00+00:00",
+          "asOf": "2026-12-02T11:27:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -3921,7 +3921,7 @@
         {
           "title": "NQZ26.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:43:00+00:00",
+          "asOf": "2026-12-02T11:07:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -3929,7 +3929,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-01",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:43:00+00:00",
+          "asOf": "2026-12-02T11:07:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -3937,7 +3937,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-01",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:43:00+00:00",
+          "asOf": "2026-12-02T11:07:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -3945,7 +3945,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-01",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:43:00+00:00",
+          "asOf": "2026-12-02T11:07:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -3953,7 +3953,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-01",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:43:00+00:00",
+          "asOf": "2026-12-02T11:07:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -3961,7 +3961,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-01",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:43:00+00:00",
+          "asOf": "2026-12-02T11:07:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -3969,7 +3969,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-01",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:43:00+00:00",
+          "asOf": "2026-12-02T11:07:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -3977,7 +3977,7 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-01",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-02T10:43:00+00:00",
+          "asOf": "2026-12-02T11:07:00+00:00",
           "fields": [
             "mcTSLA"
           ]
@@ -3985,5 +3985,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-02T11:07:08.010702+00:00"
+  "updatedAt": "2026-12-02T11:37:05.587130+00:00"
 }
