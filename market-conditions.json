@@ -4049,7 +4049,7 @@
       ]
     },
     "2026-12-03": {
-      "recordedAt": "2026-12-03T14:24:49.256196+00:00",
+      "recordedAt": "2026-12-03T14:25:46+00:00",
       "values": {
         "mcVix": 20.05,
         "mcVixChange": 9.086,
@@ -4073,7 +4073,8 @@
         "mcYields": "Falling",
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": -2.6,
-        "mcMacroDxyChange": 0.22
+        "mcMacroDxyChange": 0.22,
+        "mcComment": "Initial jobless claims fell to 181K, while continuing claims rose to 1.73M. ISM Services PMI at 10 AM NY is today's next checkpoint; Friday payrolls remain the week's main catalyst. Follow the saved 9:50–10:00 release restriction, then watch price, yields and big-tech participation for a clean setup."
       },
       "sources": [
         {
@@ -4211,9 +4212,33 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "U.S. Department of Labor weekly claims, released 8:30 AM NY; reviewed 9:25 AM NY",
+          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+          "asOf": "2026-12-03T14:25:40+00:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "ISM report calendar, Services PMI scheduled 10:00 AM NY; reviewed 9:25 AM NY",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+          "asOf": "2026-12-03T14:25:40+00:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "BLS December employment release schedule; reviewed 9:25 AM NY",
+          "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+          "asOf": "2026-12-03T14:25:40+00:00",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-03T14:24:50.501570+00:00"
+  "updatedAt": "2026-12-03T14:26:11.701977+00:00"
 }
