@@ -30,9 +30,9 @@
   function windowName(seg,group){
     const name=String(seg?.[3]||'');
     if(group==='asia'){
-      if(/Asia kill zone/i.test(name))return 'Asia session';
-      if(/London kill zone/i.test(name))return 'London session';
       if(/Late Asia/i.test(name))return 'Late Asia window';
+      if(/\bAsia\b/i.test(name))return 'Asia session';
+      if(/\bLondon\b/i.test(name))return 'London session';
       if(/Globex/i.test(name))return 'Globex window';
     }
     if(/NY AM/i.test(name))return 'NY AM window';

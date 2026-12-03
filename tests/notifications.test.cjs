@@ -154,6 +154,12 @@ assert.equal(asiaFive.day,'2026-11-18');
 assert.equal(asiaFive.title,'Asia session begins in five minutes');
 assert.equal(asiaStart.title,'Asia session has begun');
 assert.equal(asiaStart.id,'2026-11-18:selected-window:asia:20:00-24:00:start');
+// The session label stays recognizable when the calendar wording changes.
+const newsAsia=dispatch.windowEvents(ny('2026-12-03',19*60+55)).find(item=>item.windowGroup==='asia'&&item.windowKey==='20:00-24:00');
+assert.equal(newsAsia.title,'Asia session begins in five minutes');
+assert.match(newsAsia.message,/Sit out/);
+assert.equal(dispatch.windowEvents(ny('2026-12-03',20*60)).find(item=>item.windowGroup==='asia'&&item.windowKey==='20:00-24:00').title,'Asia session has begun');
+assert.equal(dispatch.windowEvents(ny('2026-12-04',2*60)).find(item=>item.windowGroup==='asia'&&item.windowKey==='26:00-29:00').title,'London session has begun');
 assert.equal(dispatch.windowEvents(ny('2026-11-17',19*60+56)).some(item=>item.windowKey===asiaKey&&item.windowGroup==='asia'),false);
 assert.equal(dispatch.windowEvents(ny('2026-11-17',20*60+1)).some(item=>item.windowKey===asiaKey&&item.windowGroup==='asia'),false);
 const london=dispatch.windowEvents(ny('2026-11-18',2*60)).find(item=>item.windowGroup==='asia'&&item.windowKey==='26:00-29:00');
