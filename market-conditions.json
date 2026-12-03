@@ -4049,13 +4049,13 @@
       ]
     },
     "2026-12-03": {
-      "recordedAt": "2026-12-03T22:19:53.486113+00:00",
+      "recordedAt": "2026-12-03T22:37:11.115241+00:00",
       "values": {
         "mcVix": 18.46,
         "mcVixChange": 0.4353,
         "mcVol": "Stable",
-        "mcDxy": 105.067,
-        "mcDxyChange": 0.231,
+        "mcDxy": 105.061,
+        "mcDxyChange": 0.225,
         "mcDollar": "Rising",
         "mcPriorRange": 314.0,
         "mcOvernight": 150.25,
@@ -4127,7 +4127,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T22:09:46+00:00",
+          "asOf": "2026-12-03T22:27:07+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -4253,5 +4253,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-03T22:19:54.752611+00:00"
+  "updatedAt": "2026-12-03T22:37:11.316492+00:00"
 }
