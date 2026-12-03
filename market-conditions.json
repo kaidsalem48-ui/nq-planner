@@ -4049,7 +4049,7 @@
       ]
     },
     "2026-12-03": {
-      "recordedAt": "2026-12-03T15:14:44.179981+00:00",
+      "recordedAt": "2026-12-03T15:15:23+00:00",
       "values": {
         "mcVix": 19.47,
         "mcVixChange": 5.9304,
@@ -4074,36 +4074,12 @@
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": -1.2,
         "mcMacroDxyChange": 0.222,
-        "mcComment": "Initial jobless claims fell to 181K, while continuing claims rose to 1.73M. ISM Services PMI at 10 AM NY is today's next checkpoint; Friday payrolls remain the week's main catalyst. Follow the saved 9:50â€“10:00 release restriction, then watch price, yields and big-tech participation for a clean setup.",
+        "mcComment": "ISM Services PMI rose to 55.8 and new orders to 61.9, but employment fell to 48.9 (contraction) while prices still rose at 68.5. Earlier jobless claims fell to 181K. Demand and labor signals are mixed ahead of Friday payrolls. Follow the saved post-release windows and confirm with price, yields and big-tech participation.",
         "mcRange": 231.75,
         "marketType": "Trend up",
         "marketGapPoints": -114.25
       },
       "sources": [
-        {
-          "title": "U.S. Department of Labor weekly claims, released 8:30 AM NY; reviewed 9:25 AM NY",
-          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
-          "asOf": "2026-12-03T14:25:40+00:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "ISM report calendar, Services PMI scheduled 10:00 AM NY; reviewed 9:25 AM NY",
-          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
-          "asOf": "2026-12-03T14:25:40+00:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "BLS December employment release schedule; reviewed 9:25 AM NY",
-          "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-          "asOf": "2026-12-03T14:25:40+00:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
@@ -4249,9 +4225,33 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "ISM November 2026 Services PMI; released 10:00 AM NY, observed 10:14 AM NY",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+          "asOf": "2026-12-03T15:14:46+00:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "U.S. Department of Labor weekly claims; released 8:30 AM NY, observed 9:25 AM NY",
+          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+          "asOf": "2026-12-03T14:25:40+00:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "BLS December employment release schedule; Friday payrolls at 8:30 AM NY",
+          "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+          "asOf": "2026-12-03T14:25:40+00:00",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-03T15:14:45.256683+00:00"
+  "updatedAt": "2026-12-03T15:15:46.017506+00:00"
 }
