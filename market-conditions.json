@@ -4049,37 +4049,37 @@
       ]
     },
     "2026-12-03": {
-      "recordedAt": "2026-12-03T14:07:03.935293+00:00",
+      "recordedAt": "2026-12-03T14:24:49.256196+00:00",
       "values": {
-        "mcVix": 20.35,
-        "mcVixChange": 10.7182,
+        "mcVix": 20.05,
+        "mcVixChange": 9.086,
         "mcVol": "Expanding",
-        "mcDxy": 105.024,
-        "mcDxyChange": 0.188,
+        "mcDxy": 105.058,
+        "mcDxyChange": 0.222,
         "mcDollar": "Rising",
         "mcPriorRange": 314.0,
         "mcOvernight": 150.25,
         "mcOvernightRangeMin": 417.75,
         "mcDirection": "Down",
-        "mcAAPL": -0.413,
-        "mcMSFT": -1.663,
-        "mcNVDA": -2.635,
-        "mcAMZN": -1.474,
-        "mcGOOGL": -0.816,
-        "mcMETA": -1.813,
-        "mcTSLA": -1.011,
-        "mcYieldLevel": 5.0360003,
-        "mcYieldChangeBp": -3.9999,
+        "mcAAPL": -0.271,
+        "mcMSFT": -1.448,
+        "mcNVDA": -3.036,
+        "mcAMZN": -1.249,
+        "mcGOOGL": -0.74,
+        "mcMETA": -1.55,
+        "mcTSLA": -0.876,
+        "mcYieldLevel": 5.052,
+        "mcYieldChangeBp": -2.4,
         "mcYields": "Falling",
         "mcMacro": "Mixed",
-        "mcMacroYieldChangeBp": -4.2,
-        "mcMacroDxyChange": 0.196
+        "mcMacroYieldChangeBp": -2.6,
+        "mcMacroDxyChange": 0.22
       },
       "sources": [
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:52:01+00:00",
+          "asOf": "2026-12-03T14:09:31+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -4089,7 +4089,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:51:55+00:00",
+          "asOf": "2026-12-03T14:09:45+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -4099,7 +4099,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:01+00:00",
+          "asOf": "2026-12-03T14:14:43+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -4109,7 +4109,7 @@
         {
           "title": "NQZ26.CME prior RTH range 2026-12-02 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -4133,7 +4133,7 @@
         {
           "title": "NQZ26.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -4141,7 +4141,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-02",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -4149,7 +4149,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-02",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -4157,7 +4157,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-02",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -4165,7 +4165,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-02",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -4173,7 +4173,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-02",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -4181,7 +4181,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-02",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -4189,7 +4189,7 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-02",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:57:00+00:00",
+          "asOf": "2026-12-03T14:14:00+00:00",
           "fields": [
             "mcTSLA"
           ]
@@ -4197,7 +4197,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield falling, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:50:00+00:00",
+          "asOf": "2026-12-03T14:08:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
@@ -4206,7 +4206,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield falling, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-03T13:50:00+00:00",
+          "asOf": "2026-12-03T14:08:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
@@ -4215,5 +4215,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-03T14:07:04.183819+00:00"
+  "updatedAt": "2026-12-03T14:24:50.501570+00:00"
 }
