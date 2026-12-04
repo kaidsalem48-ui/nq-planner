@@ -4253,20 +4253,20 @@
       ]
     },
     "2026-12-04": {
-      "recordedAt": "2026-12-04T21:19:19.779858+00:00",
+      "recordedAt": "2026-12-04T21:37:12.350000+00:00",
       "values": {
-        "mcVix": 21.77,
-        "mcVixChange": 17.9307,
+        "mcVix": 21.67,
+        "mcVixChange": 17.3889,
         "mcVol": "Expanding",
-        "mcDxy": 104.926,
-        "mcDxyChange": -0.113,
+        "mcDxy": 104.934,
+        "mcDxyChange": -0.105,
         "mcDollar": "Falling",
         "mcPriorRange": 497.5,
-        "mcOvernight": -594.25,
+        "mcOvernight": -593.75,
         "mcOvernightRangeMin": 805.75,
         "mcDirection": "Down",
         "mcAAPL": -0.31,
-        "mcMSFT": -3.65,
+        "mcMSFT": -3.665,
         "mcNVDA": -7.869,
         "mcAMZN": -1.689,
         "mcGOOGL": -2.17,
@@ -4282,7 +4282,7 @@
         "mcMacroDxyChange": -0.141,
         "mcRange": 488.0,
         "marketType": "Range",
-        "marketGapPoints": -475.5
+        "marketGapPoints": -475.0
       },
       "sources": [
         {
@@ -4304,7 +4304,7 @@
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T21:04:01+00:00",
+          "asOf": "2026-12-04T21:15:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -4324,7 +4324,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T21:09:15+00:00",
+          "asOf": "2026-12-04T21:27:06+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -4334,7 +4334,7 @@
         {
           "title": "NQZ26.CME prior RTH range 2026-12-03 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T21:09:00+00:00",
+          "asOf": "2026-12-04T21:27:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -4450,5 +4450,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T21:19:21.089104+00:00"
+  "updatedAt": "2026-12-04T21:37:12.678944+00:00"
 }
