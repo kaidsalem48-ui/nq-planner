@@ -4253,7 +4253,7 @@
       ]
     },
     "2026-12-04": {
-      "recordedAt": "2026-12-04T13:33:51.009541+00:00",
+      "recordedAt": "2026-12-04T13:35:24Z",
       "values": {
         "mcVix": 19.97,
         "mcVixChange": 8.1798,
@@ -4271,7 +4271,9 @@
         "mcAMZN": -0.815,
         "mcGOOGL": -0.682,
         "mcMETA": -0.018,
-        "mcTSLA": -1.327
+        "mcTSLA": -1.327,
+        "mcComment": "Jobs report: November payrolls were essentially flat at -6K, and September and October were revised down a combined 78K. Unemployment was 4.0%; hourly earnings rose 0.2%. Soft hiring may shift rate expectations, and the first NQ move can reverse. Follow the saved payroll-release restrictions and wait for a clean setup.",
+        "mcRebalance": "Confirmed"
       },
       "sources": [
         {
@@ -4381,9 +4383,25 @@
           "fields": [
             "mcTSLA"
           ]
+        },
+        {
+          "title": "BLS Employment Situation, November 2026; released 8:30 AM NY, observed 8:34 AM NY",
+          "url": "https://www.bls.gov/news.release/pdf/empsit.pdf",
+          "asOf": "2026-12-04T13:34:23Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Nasdaq: Anthropic (ANT) to join Nasdaq-100 before December 21 open; announced December 3 at 8 PM NY, observed December 4 at 8:34 AM NY; no present-day flow established",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+          "asOf": "2026-12-04T13:34:23Z",
+          "fields": [
+            "mcRebalance"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-04T13:33:52.034340+00:00"
+  "updatedAt": "2026-12-04T13:35:53.522469+00:00"
 }
