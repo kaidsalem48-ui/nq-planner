@@ -4253,33 +4253,55 @@
       ]
     },
     "2026-12-04": {
-      "recordedAt": "2026-12-04T13:35:24Z",
+      "recordedAt": "2026-12-04T13:37:12.110335+00:00",
       "values": {
-        "mcVix": 19.97,
-        "mcVixChange": 8.1798,
+        "mcVix": 20.04,
+        "mcVixChange": 8.559,
         "mcVol": "Expanding",
-        "mcDxy": 105.193,
-        "mcDxyChange": 0.154,
+        "mcDxy": 105.17,
+        "mcDxyChange": 0.131,
         "mcDollar": "Rising",
         "mcPriorRange": 497.5,
         "mcOvernight": -594.25,
         "mcOvernightRangeMin": 805.75,
         "mcDirection": "Down",
-        "mcAAPL": 0.446,
-        "mcMSFT": -2.466,
-        "mcNVDA": -4.4,
-        "mcAMZN": -0.815,
-        "mcGOOGL": -0.682,
-        "mcMETA": -0.018,
-        "mcTSLA": -1.327,
+        "mcAAPL": 0.443,
+        "mcMSFT": -2.398,
+        "mcNVDA": -4.244,
+        "mcAMZN": -0.785,
+        "mcGOOGL": -0.711,
+        "mcMETA": 0.115,
+        "mcTSLA": -1.398,
         "mcComment": "Jobs report: November payrolls were essentially flat at -6K, and September and October were revised down a combined 78K. Unemployment was 4.0%; hourly earnings rose 0.2%. Soft hiring may shift rate expectations, and the first NQ move can reverse. Follow the saved payroll-release restrictions and wait for a clean setup.",
-        "mcRebalance": "Confirmed"
+        "mcRebalance": "Confirmed",
+        "mcYieldLevel": 5.0759997,
+        "mcYieldChangeBp": 0.0,
+        "mcYields": "Flat",
+        "mcMacro": "Mixed",
+        "mcMacroYieldChangeBp": 0.0,
+        "mcMacroDxyChange": 0.144
       },
       "sources": [
         {
+          "title": "BLS Employment Situation, November 2026; released 8:30 AM NY, observed 8:34 AM NY",
+          "url": "https://www.bls.gov/news.release/pdf/empsit.pdf",
+          "asOf": "2026-12-04T13:34:23Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Nasdaq: Anthropic (ANT) to join Nasdaq-100 before December 21 open; announced December 3 at 8 PM NY, observed December 4 at 8:34 AM NY; no present-day flow established",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+          "asOf": "2026-12-04T13:34:23Z",
+          "fields": [
+            "mcRebalance"
+          ]
+        },
+        {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:18:46+00:00",
+          "asOf": "2026-12-04T13:22:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -4287,9 +4309,19 @@
           ]
         },
         {
+          "title": "^TNX quote; direction versus prior close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-04T13:22:04+00:00",
+          "fields": [
+            "mcYieldLevel",
+            "mcYieldChangeBp",
+            "mcYields"
+          ]
+        },
+        {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:47+00:00",
+          "asOf": "2026-12-04T13:27:09+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -4299,7 +4331,7 @@
         {
           "title": "NQZ26.CME prior RTH range 2026-12-03 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -4323,7 +4355,7 @@
         {
           "title": "NQZ26.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -4331,7 +4363,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-03",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -4339,7 +4371,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-03",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -4347,7 +4379,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-03",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -4355,7 +4387,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-03",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -4363,7 +4395,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-03",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -4371,7 +4403,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-03",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -4379,29 +4411,31 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-03",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T13:23:00+00:00",
+          "asOf": "2026-12-04T13:27:00+00:00",
           "fields": [
             "mcTSLA"
           ]
         },
         {
-          "title": "BLS Employment Situation, November 2026; released 8:30 AM NY, observed 8:34 AM NY",
-          "url": "https://www.bls.gov/news.release/pdf/empsit.pdf",
-          "asOf": "2026-12-04T13:34:23Z",
+          "title": "Macro heuristic at synchronized minute: yield flat, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-04T13:21:00+00:00",
           "fields": [
-            "mcComment"
+            "mcMacro",
+            "mcMacroYieldChangeBp"
           ]
         },
         {
-          "title": "Nasdaq: Anthropic (ANT) to join Nasdaq-100 before December 21 open; announced December 3 at 8 PM NY, observed December 4 at 8:34 AM NY; no present-day flow established",
-          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
-          "asOf": "2026-12-04T13:34:23Z",
+          "title": "Macro heuristic at synchronized minute: yield flat, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-04T13:21:00+00:00",
           "fields": [
-            "mcRebalance"
+            "mcMacro",
+            "mcMacroDxyChange"
           ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-04T13:35:53.522469+00:00"
+  "updatedAt": "2026-12-04T13:37:12.405196+00:00"
 }
