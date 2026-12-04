@@ -4253,7 +4253,7 @@
       ]
     },
     "2026-12-04": {
-      "recordedAt": "2026-12-04T22:18:09.715050+00:00",
+      "recordedAt": "2026-12-04T22:37:18.984110+00:00",
       "values": {
         "mcVix": 21.67,
         "mcVixChange": 17.3889,
@@ -4262,11 +4262,11 @@
         "mcDxyChange": -0.094,
         "mcDollar": "Falling",
         "mcPriorRange": 497.5,
-        "mcOvernight": -594.25,
+        "mcOvernight": -593.75,
         "mcOvernightRangeMin": 805.75,
         "mcDirection": "Down",
         "mcAAPL": -0.31,
-        "mcMSFT": -3.65,
+        "mcMSFT": -3.665,
         "mcNVDA": -7.869,
         "mcAMZN": -1.689,
         "mcGOOGL": -2.17,
@@ -4282,7 +4282,7 @@
         "mcMacroDxyChange": -0.141,
         "mcRange": 488.0,
         "marketType": "Range",
-        "marketGapPoints": -475.5
+        "marketGapPoints": -475.0
       },
       "sources": [
         {
@@ -4450,5 +4450,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T22:18:10.649533+00:00"
+  "updatedAt": "2026-12-04T22:37:19.117304+00:00"
 }
