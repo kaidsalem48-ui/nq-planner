@@ -4253,20 +4253,20 @@
       ]
     },
     "2026-12-04": {
-      "recordedAt": "2026-12-04T22:07:12.464707+00:00",
+      "recordedAt": "2026-12-04T22:18:09.715050+00:00",
       "values": {
         "mcVix": 21.67,
         "mcVixChange": 17.3889,
         "mcVol": "Expanding",
-        "mcDxy": 104.948,
-        "mcDxyChange": -0.091,
+        "mcDxy": 104.945,
+        "mcDxyChange": -0.094,
         "mcDollar": "Falling",
         "mcPriorRange": 497.5,
-        "mcOvernight": -593.75,
+        "mcOvernight": -594.25,
         "mcOvernightRangeMin": 805.75,
         "mcDirection": "Down",
         "mcAAPL": -0.31,
-        "mcMSFT": -3.665,
+        "mcMSFT": -3.65,
         "mcNVDA": -7.869,
         "mcAMZN": -1.689,
         "mcGOOGL": -2.17,
@@ -4282,7 +4282,7 @@
         "mcMacroDxyChange": -0.141,
         "mcRange": 488.0,
         "marketType": "Range",
-        "marketGapPoints": -475.0
+        "marketGapPoints": -475.5
       },
       "sources": [
         {
@@ -4324,7 +4324,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T21:57:09+00:00",
+          "asOf": "2026-12-04T21:59:59+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -4334,7 +4334,7 @@
         {
           "title": "NQZ26.CME prior RTH range 2026-12-03 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-04T21:57:00+00:00",
+          "asOf": "2026-12-04T21:59:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -4450,5 +4450,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T22:07:12.637874+00:00"
+  "updatedAt": "2026-12-04T22:18:10.649533+00:00"
 }
