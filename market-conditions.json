@@ -4450,7 +4450,7 @@
       ]
     },
     "2026-12-07": {
-      "recordedAt": "2026-12-07T14:24:05.195574+00:00",
+      "recordedAt": "2026-12-07T14:25:01Z",
       "values": {
         "mcVix": 22.71,
         "mcVixChange": 4.7993,
@@ -4473,7 +4473,9 @@
         "mcYields": "Flat",
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": 0.2,
-        "mcMacroDxyChange": -0.214
+        "mcMacroDxyChange": -0.214,
+        "mcComment": "Fed week. Friday's payrolls were nearly flat (-6K), with prior months revised down 78K. Wednesday's 2:00 PM NY FOMC decision and 2:30 PM press conference are the main catalysts; CPI follows Thursday at 8:30 AM. The jobs report may shape rate expectations, and NQ could hesitate beforehand or swing both ways afterward. Follow the saved calendar windows and wait for a clean setup.",
+        "mcRebalance": "Confirmed"
       },
       "sources": [
         {
@@ -4603,9 +4605,41 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "Federal Reserve December calendar: December 8-9 FOMC meeting, December 9 decision 2:00 PM and press conference 2:30 PM NY; observed December 7 at 9:24 AM NY",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+          "asOf": "2026-12-07T14:24:22Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "BLS December 2026 release schedule: November CPI Thursday December 10 at 8:30 AM NY; observed December 7 at 9:24 AM NY",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+          "asOf": "2026-12-07T14:24:22Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "BLS November Employment Situation, released December 4 at 8:30 AM NY, observed December 7 at 9:24 AM NY",
+          "url": "https://www.bls.gov/news.release/pdf/empsit.pdf",
+          "asOf": "2026-12-07T14:24:22Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Nasdaq December 3 announcement: Anthropic ANT joins Nasdaq-100 before December 21 open; confirmed future membership, no current flow established; observed December 7 at 9:24 AM NY",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+          "asOf": "2026-12-07T14:24:22Z",
+          "fields": [
+            "mcRebalance"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-07T14:24:06.194627+00:00"
+  "updatedAt": "2026-12-07T14:25:37.909235+00:00"
 }
