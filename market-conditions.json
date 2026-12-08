@@ -4654,25 +4654,25 @@
       ]
     },
     "2026-12-08": {
-      "recordedAt": "2026-12-08T22:07:08.163523+00:00",
+      "recordedAt": "2026-12-08T22:37:18.154982+00:00",
       "values": {
         "mcVix": 21.83,
         "mcVixChange": -6.1479,
         "mcVol": "Contracting",
-        "mcDxy": 104.738,
-        "mcDxyChange": 0.094,
+        "mcDxy": 104.73,
+        "mcDxyChange": 0.086,
         "mcDollar": "Rising",
         "mcPriorRange": 305.5,
-        "mcOvernight": 170.0,
+        "mcOvernight": 177.25,
         "mcOvernightRangeMin": 312.25,
         "mcDirection": "Up",
         "mcAAPL": 1.308,
         "mcMSFT": 3.946,
-        "mcNVDA": -0.848,
-        "mcAMZN": 1.524,
-        "mcGOOGL": -1.128,
+        "mcNVDA": -0.841,
+        "mcAMZN": 1.528,
+        "mcGOOGL": -1.131,
         "mcMETA": 1.472,
-        "mcTSLA": -0.954,
+        "mcTSLA": -0.952,
         "mcYieldLevel": 5.004,
         "mcYieldChangeBp": 0.0,
         "mcYields": "Flat",
@@ -4681,7 +4681,7 @@
         "mcMacroDxyChange": 0.1,
         "mcRange": 339.5,
         "marketType": "Range",
-        "marketGapPoints": 82.25
+        "marketGapPoints": 84.5
       },
       "sources": [
         {
@@ -4707,7 +4707,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-08T21:56:56+00:00",
+          "asOf": "2026-12-08T22:27:14+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -4717,7 +4717,7 @@
         {
           "title": "NQZ26.CME prior RTH range 2026-12-07 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-08T21:56:00+00:00",
+          "asOf": "2026-12-08T21:59:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -4833,5 +4833,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-08T22:07:08.476280+00:00"
+  "updatedAt": "2026-12-08T22:37:18.515778+00:00"
 }
