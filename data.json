@@ -1,17 +1,12 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-13",
  "sources": [
-  "fedratecalc.com US economic calendar (BLS/BEA/Census/Fed dates)",
-  "BLS CPI release schedule",
-  "ISM PMI release calendar",
-  "Kiplinger weekly economic calendar",
-  "Dorman Trading November 2026 calendar",
-  "New York Fed November 2026 Economic Indicators Calendar: https://www.newyorkfed.org/research/calendars/i-nov26.html",
+  "Forex Factory calendar, weeks of Dec 14, Dec 21, Dec 28 2026 and Jan 4 2027 (forexfactory.com/calendar)",
+  "Federal Reserve December 2026 events calendar: https://www.federalreserve.gov/newsevents/2026-december.htm",
+  "Federal Reserve 2027 FOMC schedule (Nov 12, 2026 release): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+  "BLS 2027 release schedule: https://www.bls.gov/schedule/2027/home.htm",
   "University of Michigan Surveys of Consumers release schedule: https://www.sca.isr.umich.edu/",
-  "Chicago Fed CFNAI release calendar: https://www.chicagofed.org/research/data/data-release-calendar",
-  "S&P Global Flash US PMI release calendar: https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
-  "New York Fed November 23 Williams remarks advisory: https://www.newyorkfed.org/newsevents/mediaadvisory/2026/1113-2026",
-  "U.S. Census 2026 Economic Indicator Calendar: https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  "financecalendar.com ISM Manufacturing PMI January 2027"
  ],
  "days": [
   {
@@ -4482,8 +4477,20 @@
   },
   {
    "date": "2026-12-14",
-   "news": [],
-   "marks": [],
+   "news": [
+    {
+     "time": "8:30",
+     "name": "St. Louis Fed President Musalem speaks",
+     "impact": "orange"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "Musalem",
+     "minor"
+    ]
+   ],
    "holiday": null,
    "asia": [
     [
@@ -4536,7 +4543,7 @@
      "10:00",
      "10:30",
      "y",
-     "No-news Monday, light"
+     "No-red-folder Monday, light"
     ],
     [
      "10:30",
@@ -4551,23 +4558,63 @@
      "Bad AM won't get better"
     ]
    ],
-   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Red folder tomorrow, so before 9:30 is the best spot today if a setup forms. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "why": "No-red-folder Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Red folder tomorrow, so before 9:30 is the best spot today if a setup forms. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
    "notes": []
   },
   {
    "date": "2026-12-15",
    "news": [
     {
+     "time": "7:00",
+     "name": "Fed Vice Chair for Supervision Bowman remarks (video)",
+     "impact": "orange"
+    },
+    {
      "time": "8:30",
      "name": "PPI",
      "impact": "red"
+    },
+    {
+     "time": "8:30",
+     "name": "Empire State Manufacturing Survey",
+     "impact": "orange"
+    },
+    {
+     "time": "10:00",
+     "name": "Bowman Senate Banking testimony",
+     "impact": "orange"
+    },
+    {
+     "time": "13:15",
+     "name": "New York Fed President Williams speaks",
+     "impact": "orange"
     }
    ],
    "marks": [
     [
+     "7:00",
+     "Bowman",
+     "minor"
+    ],
+    [
      "8:30",
      "PPI",
      "news"
+    ],
+    [
+     "8:30",
+     "Empire",
+     "minor"
+    ],
+    [
+     "10:00",
+     "Bowman",
+     "minor"
+    ],
+    [
+     "13:15",
+     "Williams",
+     "minor"
     ]
    ],
    "holiday": null,
@@ -4653,6 +4700,21 @@
      "time": "8:30",
      "name": "Retail Sales",
      "impact": "red"
+    },
+    {
+     "time": "9:00",
+     "name": "Bowman speech (Yale CEO Summit)",
+     "impact": "orange"
+    },
+    {
+     "time": "9:15",
+     "name": "Industrial Production",
+     "impact": "orange"
+    },
+    {
+     "time": "9:45",
+     "name": "S&P Global Flash US PMI",
+     "impact": "orange"
     }
    ],
    "marks": [
@@ -4660,6 +4722,21 @@
      "8:30",
      "Retail",
      "news"
+    ],
+    [
+     "9:00",
+     "Bowman",
+     "minor"
+    ],
+    [
+     "9:15",
+     "Ind. prod",
+     "minor"
+    ],
+    [
+     "9:45",
+     "Flash PMI",
+     "minor"
     ]
    ],
    "holiday": null,
@@ -4740,8 +4817,20 @@
   },
   {
    "date": "2026-12-17",
-   "news": [],
-   "marks": [],
+   "news": [
+    {
+     "time": "8:30",
+     "name": "Philly Fed + Jobless Claims + Housing Starts",
+     "impact": "orange"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "Philly",
+     "minor"
+    ]
+   ],
    "holiday": null,
    "asia": [
     [
@@ -4814,8 +4903,20 @@
   },
   {
    "date": "2026-12-18",
-   "news": [],
-   "marks": [],
+   "news": [
+    {
+     "time": "10:00",
+     "name": "UMich Sentiment (final)",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "10:00",
+     "UMich",
+     "news"
+    ]
+   ],
    "holiday": null,
    "opex": true,
    "quadWitching": true,
@@ -4864,15 +4965,21 @@
     ],
     [
      "9:30",
-     "10:30",
+     "9:50",
      "y",
-     "OPEX: lower probability, target 1:1, no partials"
+     "UMich at 10:00, risky"
     ],
     [
-     "10:30",
+     "9:50",
+     "10:00",
+     "r",
+     "UMich in < 10 min"
+    ],
+    [
+     "10:00",
      "12:00",
      "y",
-     "Should be done by 10:30"
+     "OPEX: lower probability, target 1:1, no partials"
     ],
     [
      "12:00",
@@ -4887,7 +4994,7 @@
      "PM: only if AM was bad"
     ]
    ],
-   "why": "Quad witching: overlapping quarterly expiries can bring repositioning and unusual volume. Confirm index rebalancing separately. Your OPEX rule: lower probability. Don't expect price to keep running the highs. Target 1:1. No partials. No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "why": "Quad witching: overlapping quarterly expiries can bring repositioning and unusual volume. Confirm index rebalancing separately. Your OPEX rule: lower probability. Don't expect price to keep running the highs. Target 1:1. No partials. UMich at 10:00: stay out the 10 min before it.",
    "notes": [
     "Quad witching / Dec NQ expiration"
    ]
@@ -4935,8 +5042,8 @@
     [
      "8:00",
      "9:30",
-     "y",
-     "Pre-open, light only"
+     "g",
+     "Pre-open setups OK"
     ],
     [
      "9:30",
@@ -4963,13 +5070,25 @@
      "Bad AM won't get better"
     ]
    ],
-   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Red folder tomorrow, so before 9:30 is the best spot today if a setup forms. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
    "notes": []
   },
   {
    "date": "2026-12-22",
-   "news": [],
-   "marks": [],
+   "news": [
+    {
+     "time": "10:00",
+     "name": "Consumer Confidence",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "10:00",
+     "Conf.",
+     "news"
+    ]
+   ],
    "holiday": null,
    "asia": [
     [
@@ -5014,15 +5133,21 @@
     ],
     [
      "9:30",
-     "10:30",
-     "g",
-     "NY AM, main window"
+     "9:50",
+     "y",
+     "Conf. at 10:00, risky"
     ],
     [
-     "10:30",
+     "9:50",
+     "10:00",
+     "r",
+     "Conf. in < 10 min"
+    ],
+    [
+     "10:00",
      "12:00",
-     "y",
-     "Should be done by 10:30"
+     "g",
+     "NY AM, main window"
     ],
     [
      "12:00",
@@ -5037,7 +5162,7 @@
      "PM: only if AM was bad"
     ]
    ],
-   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "why": "Conf. at 10:00: stay out the 10 min before it.",
    "notes": []
   },
   {
@@ -5045,13 +5170,13 @@
    "news": [
     {
      "time": "8:30",
-     "name": "GDP (3rd) + Core PCE",
+     "name": "GDP (3rd) + Core PCE + Durables",
      "impact": "red"
     },
     {
      "time": "10:00",
-     "name": "UMich Sentiment (final) (est.)",
-     "impact": "red"
+     "name": "New Home Sales",
+     "impact": "orange"
     }
    ],
    "marks": [
@@ -5062,8 +5187,8 @@
     ],
     [
      "10:00",
-     "UMich",
-     "news"
+     "Home sales",
+     "minor"
     ]
    ],
    "holiday": null,
@@ -5122,18 +5247,6 @@
     ],
     [
      "9:30",
-     "9:50",
-     "y",
-     "UMich at 10:00, risky"
-    ],
-    [
-     "9:50",
-     "10:00",
-     "r",
-     "UMich in < 10 min"
-    ],
-    [
-     "10:00",
      "12:00",
      "g",
      "NY AM, main window"
@@ -5151,13 +5264,25 @@
      "PM: only if AM was bad"
     ]
    ],
-   "why": "Red folder at 8:30 makes the morning volatile: trade off the 8:30 data highs or wait for 9:30. UMich at 10:00: stay out the 10 min before it.",
+   "why": "Red folder at 8:30 makes the morning volatile: trade off the 8:30 data highs or wait for 9:30.",
    "notes": []
   },
   {
    "date": "2026-12-24",
-   "news": [],
-   "marks": [],
+   "news": [
+    {
+     "time": "8:30",
+     "name": "Jobless Claims",
+     "impact": "orange"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "Claims",
+     "minor"
+    ]
+   ],
    "holiday": "Christmas Eve (half day)",
    "holidayType": "half",
    "asia": [
@@ -5251,8 +5376,20 @@
   },
   {
    "date": "2026-12-28",
-   "news": [],
-   "marks": [],
+   "news": [
+    {
+     "time": "8:30",
+     "name": "Advance Economic Indicators (goods trade + inventories)",
+     "impact": "orange"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "Adv indicators",
+     "minor"
+    ]
+   ],
    "holiday": null,
    "asia": [
     [
@@ -5305,7 +5442,7 @@
      "10:00",
      "10:30",
      "y",
-     "No-news Monday, light"
+     "No-red-folder Monday, light"
     ],
     [
      "10:30",
@@ -5320,7 +5457,7 @@
      "Bad AM won't get better"
     ]
    ],
-   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms. Days after bank holidays usually have bad price action.",
+   "why": "No-red-folder Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms. Days after bank holidays usually have bad price action.",
    "notes": []
   },
   {
@@ -5401,12 +5538,22 @@
    "date": "2026-12-30",
    "news": [
     {
+     "time": "9:45",
+     "name": "Chicago PMI",
+     "impact": "orange"
+    },
+    {
      "time": "14:00",
-     "name": "FOMC Minutes (est.)",
+     "name": "FOMC Minutes",
      "impact": "red"
     }
    ],
    "marks": [
+    [
+     "9:45",
+     "Chi PMI",
+     "minor"
+    ],
     [
      "14:00",
      "Minutes",
@@ -5473,6 +5620,3240 @@
   },
   {
    "date": "2026-12-31",
+   "news": [
+    {
+     "time": "8:30",
+     "name": "Jobless Claims",
+     "impact": "orange"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "Claims",
+     "minor"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-01",
+   "news": [],
+   "marks": [],
+   "holiday": "New Year's Day",
+   "holidayType": "closed",
+   "score": null,
+   "label": "Bank holiday",
+   "segs": [
+    [
+     "2:00",
+     "16:00",
+     "r",
+     "Market closed"
+    ]
+   ],
+   "why": "Market closed for New Year's Day.",
+   "notes": [],
+   "asia": []
+  },
+  {
+   "date": "2027-01-04",
+   "news": [
+    {
+     "time": "9:45",
+     "name": "S&P Global Final Manufacturing PMI",
+     "impact": "orange"
+    }
+   ],
+   "marks": [
+    [
+     "9:45",
+     "PMI",
+     "minor"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Sunday Globex open, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "10:00",
+     "y",
+     "Day after holiday, sloppy"
+    ],
+    [
+     "10:00",
+     "10:30",
+     "y",
+     "No-red-folder Monday, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "16:00",
+     "r",
+     "Bad AM won't get better"
+    ]
+   ],
+   "why": "No-red-folder Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Red folder tomorrow, so before 9:30 is the best spot today if a setup forms. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms. Days after bank holidays usually have bad price action.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-05",
+   "news": [
+    {
+     "time": "10:00",
+     "name": "ISM Manufacturing + JOLTS",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "10:00",
+     "ISM",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "9:50",
+     "y",
+     "ISM at 10:00, risky"
+    ],
+    [
+     "9:50",
+     "10:00",
+     "r",
+     "ISM in < 10 min"
+    ],
+    [
+     "10:00",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "ISM at 10:00: stay out the 10 min before it.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-06",
+   "news": [
+    {
+     "time": "8:15",
+     "name": "ADP Employment",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "8:15",
+     "ADP",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 2,
+   "label": "Great",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "8:05",
+     "r",
+     "Nothing before ADP"
+    ],
+    [
+     "8:05",
+     "8:15",
+     "r",
+     "ADP in < 10 min"
+    ],
+    [
+     "8:15",
+     "9:30",
+     "g",
+     "Post-news volatility"
+    ],
+    [
+     "9:30",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Normal day: trade 9:30 to 12.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-07",
+   "news": [
+    {
+     "time": "8:30",
+     "name": "Trade Balance + Jobless Claims",
+     "impact": "orange"
+    },
+    {
+     "time": "10:00",
+     "name": "ISM Services PMI",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "Trade",
+     "minor"
+    ],
+    [
+     "10:00",
+     "ISM",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "9:50",
+     "y",
+     "ISM at 10:00, risky"
+    ],
+    [
+     "9:50",
+     "10:00",
+     "r",
+     "ISM in < 10 min"
+    ],
+    [
+     "10:00",
+     "12:00",
+     "y",
+     "Day before NFP, light"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "ISM at 10:00: stay out the 10 min before it. Day before NFP: light only, the market waits on the jobs number. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": [
+    "NFP tomorrow: if today's price action is good, tomorrow is likely bad."
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "news": [
+    {
+     "time": "8:30",
+     "name": "Non-Farm Payrolls",
+     "impact": "red"
+    },
+    {
+     "time": "10:00",
+     "name": "UMich Sentiment (prelim)",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "NFP",
+     "news"
+    ],
+    [
+     "10:00",
+     "UMich",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "r",
+     "Big news tomorrow, skip Asia"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "r",
+     "No London before 8:30 news"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "8:20",
+     "r",
+     "Nothing before 8:30 news"
+    ],
+    [
+     "8:20",
+     "8:30",
+     "r",
+     "News in < 10 min"
+    ],
+    [
+     "8:30",
+     "9:30",
+     "g",
+     "Post-news volatility, data highs"
+    ],
+    [
+     "9:30",
+     "9:50",
+     "y",
+     "UMich at 10:00, risky"
+    ],
+    [
+     "9:50",
+     "10:00",
+     "r",
+     "UMich in < 10 min"
+    ],
+    [
+     "10:00",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Red folder at 8:30 makes the morning volatile: trade off the 8:30 data highs or wait for 9:30. UMich at 10:00: stay out the 10 min before it. NFP: if yesterday's price action was good, today is likely bad. Check yesterday first.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-11",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Sunday Globex open, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 0,
+   "label": "OK",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:00",
+     "g",
+     "9:30-10:00 window"
+    ],
+    [
+     "10:00",
+     "10:30",
+     "y",
+     "No-news Monday, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "16:00",
+     "r",
+     "Bad AM won't get better"
+    ]
+   ],
+   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-12",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "y",
+     "Day before CPI, small scalps"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long. Day before CPI is sloppy: small scalps only, eval account. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-13",
+   "news": [
+    {
+     "time": "8:30",
+     "name": "CPI",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "CPI",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "r",
+     "Big news tomorrow, skip Asia"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "r",
+     "No London before 8:30 news"
+    ]
+   ],
+   "score": 2,
+   "label": "Great",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "8:20",
+     "r",
+     "Nothing before 8:30 news"
+    ],
+    [
+     "8:20",
+     "8:30",
+     "r",
+     "News in < 10 min"
+    ],
+    [
+     "8:30",
+     "9:30",
+     "g",
+     "Post-news volatility, data highs"
+    ],
+    [
+     "9:30",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Red folder at 8:30 makes the morning volatile: trade off the 8:30 data highs or wait for 9:30. CPI: never before the release. Low volatility if at all-time highs.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-14",
+   "news": [
+    {
+     "time": "8:30",
+     "name": "PPI",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "PPI",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "r",
+     "No London before 8:30 news"
+    ]
+   ],
+   "score": 2,
+   "label": "Great",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "8:20",
+     "r",
+     "Nothing before 8:30 news"
+    ],
+    [
+     "8:20",
+     "8:30",
+     "r",
+     "News in < 10 min"
+    ],
+    [
+     "8:30",
+     "9:30",
+     "g",
+     "Post-news volatility, data highs"
+    ],
+    [
+     "9:30",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Red folder at 8:30 makes the morning volatile: trade off the 8:30 data highs or wait for 9:30.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-15",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "opex": true,
+   "quadWitching": false,
+   "expiryLabel": "OPEX",
+   "opexRule": "Your OPEX rule: lower probability. Don't expect price to keep running the highs. Target 1:1. No partials.",
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "y",
+     "OPEX: lower probability, target 1:1, no partials"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Your OPEX rule: lower probability. Don't expect price to keep running the highs. Target 1:1. No partials. No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-18",
+   "news": [],
+   "marks": [],
+   "holiday": "MLK Day (half day)",
+   "holidayType": "half",
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Sunday Globex open, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:00",
+     "y",
+     "Half day, hit or miss"
+    ],
+    [
+     "10:00",
+     "10:30",
+     "y",
+     "No-news Monday, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:00",
+     "r",
+     "Bad AM won't get better"
+    ],
+    [
+     "13:00",
+     "16:00",
+     "r",
+     "Market closed early"
+    ]
+   ],
+   "why": "MLK Day: early close at 13:00. Half days are hit or miss. No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-19",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-20",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-21",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-22",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-25",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Sunday Globex open, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 0,
+   "label": "OK",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:00",
+     "g",
+     "9:30-10:00 window"
+    ],
+    [
+     "10:00",
+     "10:30",
+     "y",
+     "No-news Monday, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "16:00",
+     "r",
+     "Bad AM won't get better"
+    ]
+   ],
+   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-26",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 0,
+   "label": "OK",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long. Day before FOMC: less volatile, won't run every liquidity. Take more off TP1.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-27",
+   "news": [
+    {
+     "time": "14:00",
+     "name": "FOMC Rate Decision",
+     "impact": "red"
+    },
+    {
+     "time": "14:30",
+     "name": "Fed Chair Press Conference",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "14:00",
+     "FOMC",
+     "news"
+    ],
+    [
+     "14:30",
+     "Presser",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "r",
+     "Big news tomorrow, skip Asia"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "r",
+     "No London before 8:30 news"
+    ]
+   ],
+   "score": -2,
+   "label": "Sit out",
+   "segs": [
+    [
+     "2:00",
+     "14:00",
+     "r",
+     "No trades before FOMC"
+    ],
+    [
+     "14:00",
+     "16:00",
+     "r",
+     "FOMC + Chair speaking"
+    ]
+   ],
+   "why": "FOMC day: no trades before the decision, none while the Chair speaks, none in the FOMC afternoon.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-28",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "g",
+     "Post-FOMC Asia, fine to trade"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-01-29",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-01",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Sunday Globex open, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 0,
+   "label": "OK",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "g",
+     "Pre-open setups OK"
+    ],
+    [
+     "9:30",
+     "10:00",
+     "g",
+     "9:30-10:00 window"
+    ],
+    [
+     "10:00",
+     "10:30",
+     "y",
+     "No-news Monday, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "16:00",
+     "r",
+     "Bad AM won't get better"
+    ]
+   ],
+   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Red folder tomorrow, so before 9:30 is the best spot today if a setup forms. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-02",
+   "news": [
+    {
+     "time": "10:00",
+     "name": "JOLTS (est.)",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "10:00",
+     "JOLTS",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "9:50",
+     "y",
+     "JOLTS at 10:00, risky"
+    ],
+    [
+     "9:50",
+     "10:00",
+     "r",
+     "JOLTS in < 10 min"
+    ],
+    [
+     "10:00",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "JOLTS at 10:00: stay out the 10 min before it.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-03",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-04",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "y",
+     "Day before NFP, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long. Day before NFP: light only, the market waits on the jobs number. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": [
+    "NFP tomorrow: if today's price action is good, tomorrow is likely bad."
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "news": [
+    {
+     "time": "8:30",
+     "name": "Non-Farm Payrolls",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "NFP",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "r",
+     "Big news tomorrow, skip Asia"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "r",
+     "No London before 8:30 news"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "8:20",
+     "r",
+     "Nothing before 8:30 news"
+    ],
+    [
+     "8:20",
+     "8:30",
+     "r",
+     "News in < 10 min"
+    ],
+    [
+     "8:30",
+     "9:30",
+     "g",
+     "Post-news volatility, data highs"
+    ],
+    [
+     "9:30",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Red folder at 8:30 makes the morning volatile: trade off the 8:30 data highs or wait for 9:30. NFP: if yesterday's price action was good, today is likely bad. Check yesterday first.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-08",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Sunday Globex open, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 0,
+   "label": "OK",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:00",
+     "g",
+     "9:30-10:00 window"
+    ],
+    [
+     "10:00",
+     "10:30",
+     "y",
+     "No-news Monday, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "16:00",
+     "r",
+     "Bad AM won't get better"
+    ]
+   ],
+   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-09",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-10",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "y",
+     "Day before CPI, small scalps"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long. Day before CPI is sloppy: small scalps only, eval account. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-11",
+   "news": [
+    {
+     "time": "8:30",
+     "name": "CPI",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "CPI",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "r",
+     "Big news tomorrow, skip Asia"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "r",
+     "No London before 8:30 news"
+    ]
+   ],
+   "score": 2,
+   "label": "Great",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "8:20",
+     "r",
+     "Nothing before 8:30 news"
+    ],
+    [
+     "8:20",
+     "8:30",
+     "r",
+     "News in < 10 min"
+    ],
+    [
+     "8:30",
+     "9:30",
+     "g",
+     "Post-news volatility, data highs"
+    ],
+    [
+     "9:30",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Red folder at 8:30 makes the morning volatile: trade off the 8:30 data highs or wait for 9:30. CPI: never before the release. Low volatility if at all-time highs.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-12",
+   "news": [
+    {
+     "time": "8:30",
+     "name": "PPI",
+     "impact": "red"
+    }
+   ],
+   "marks": [
+    [
+     "8:30",
+     "PPI",
+     "news"
+    ]
+   ],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "r",
+     "No London before 8:30 news"
+    ]
+   ],
+   "score": 2,
+   "label": "Great",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "8:20",
+     "r",
+     "Nothing before 8:30 news"
+    ],
+    [
+     "8:20",
+     "8:30",
+     "r",
+     "News in < 10 min"
+    ],
+    [
+     "8:30",
+     "9:30",
+     "g",
+     "Post-news volatility, data highs"
+    ],
+    [
+     "9:30",
+     "12:00",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Red folder at 8:30 makes the morning volatile: trade off the 8:30 data highs or wait for 9:30.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-15",
+   "news": [],
+   "marks": [],
+   "holiday": "Presidents' Day (half day)",
+   "holidayType": "half",
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Sunday Globex open, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:00",
+     "y",
+     "Half day, hit or miss"
+    ],
+    [
+     "10:00",
+     "10:30",
+     "y",
+     "No-news Monday, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:00",
+     "r",
+     "Bad AM won't get better"
+    ],
+    [
+     "13:00",
+     "16:00",
+     "r",
+     "Market closed early"
+    ]
+   ],
+   "why": "Presidents' Day: early close at 13:00. Half days are hit or miss. No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-16",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-17",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-18",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-19",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "opex": true,
+   "quadWitching": false,
+   "expiryLabel": "OPEX",
+   "opexRule": "Your OPEX rule: lower probability. Don't expect price to keep running the highs. Target 1:1. No partials.",
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": -1,
+   "label": "Light",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "y",
+     "OPEX: lower probability, target 1:1, no partials"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "Your OPEX rule: lower probability. Don't expect price to keep running the highs. Target 1:1. No partials. No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-22",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Sunday Globex open, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 0,
+   "label": "OK",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:00",
+     "g",
+     "9:30-10:00 window"
+    ],
+    [
+     "10:00",
+     "10:30",
+     "y",
+     "No-news Monday, light"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "16:00",
+     "r",
+     "Bad AM won't get better"
+    ]
+   ],
+   "why": "No-news Monday: 9:30-10:00 is the window worth trading. Check scheduled medium-impact releases before entering. If AM is bad, lunch and PM won't be much better. Seek & destroy watch: if a dated London vs Asia reading shows London took both Asia extremes, watch for back-and-forth stop runs rather than clean targets. Size down if price confirms.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-23",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-24",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-25",
+   "news": [],
+   "marks": [],
+   "holiday": null,
+   "asia": [
+    [
+     "18:00",
+     "20:00",
+     "r",
+     "Globex reopen, thin"
+    ],
+    [
+     "20:00",
+     "24:00",
+     "y",
+     "Asia kill zone, light size"
+    ],
+    [
+     "24:00",
+     "26:00",
+     "r",
+     "Late Asia, skip"
+    ],
+    [
+     "26:00",
+     "29:00",
+     "y",
+     "London kill zone, risky"
+    ]
+   ],
+   "score": 1,
+   "label": "Good",
+   "segs": [
+    [
+     "2:00",
+     "8:00",
+     "r",
+     "Asia / London, skip"
+    ],
+    [
+     "8:00",
+     "9:30",
+     "y",
+     "Pre-open, light only"
+    ],
+    [
+     "9:30",
+     "10:30",
+     "g",
+     "NY AM, main window"
+    ],
+    [
+     "10:30",
+     "12:00",
+     "y",
+     "Should be done by 10:30"
+    ],
+    [
+     "12:00",
+     "13:30",
+     "y",
+     "Lunch: only if AM was bad"
+    ],
+    [
+     "13:30",
+     "16:00",
+     "y",
+     "PM: only if AM was bad"
+    ]
+   ],
+   "why": "No red folder: trade 9:30-10:30 on good price action, be done by 10:30, don't hold long.",
+   "notes": []
+  },
+  {
+   "date": "2027-02-26",
    "news": [],
    "marks": [],
    "holiday": null,

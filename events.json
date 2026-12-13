@@ -1,18 +1,13 @@
 {
-  "updated": "2026-11-25",
-  "range": ["2026-10-01", "2026-12-31"],
+  "updated": "2026-12-13",
+  "range": ["2026-10-01", "2027-02-28"],
   "sources": [
-    "fedratecalc.com US economic calendar (BLS/BEA/Census/Fed dates)",
-    "BLS CPI release schedule",
-    "ISM PMI release calendar",
-    "Kiplinger weekly economic calendar",
-    "Dorman Trading November 2026 calendar",
-    "New York Fed November 2026 Economic Indicators Calendar: https://www.newyorkfed.org/research/calendars/i-nov26.html",
+    "Forex Factory calendar, weeks of Dec 14, Dec 21, Dec 28 2026 and Jan 4 2027 (forexfactory.com/calendar)",
+    "Federal Reserve December 2026 events calendar: https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "Federal Reserve 2027 FOMC schedule (Nov 12, 2026 release): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "BLS 2027 release schedule: https://www.bls.gov/schedule/2027/home.htm",
     "University of Michigan Surveys of Consumers release schedule: https://www.sca.isr.umich.edu/",
-    "Chicago Fed CFNAI release calendar: https://www.chicagofed.org/research/data/data-release-calendar",
-    "S&P Global Flash US PMI release calendar: https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
-    "New York Fed November 23 Williams remarks advisory: https://www.newyorkfed.org/newsevents/mediaadvisory/2026/1113-2026",
-    "U.S. Census 2026 Economic Indicator Calendar: https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    "financecalendar.com ISM Manufacturing PMI January 2027"
   ],
   "holidays": {
     "2026-10-12": {"type": "bank", "name": "Columbus Day"},
@@ -20,7 +15,10 @@
     "2026-11-26": {"type": "closed", "name": "Thanksgiving"},
     "2026-11-27": {"type": "half", "name": "Day after Thanksgiving", "close": "13:15"},
     "2026-12-24": {"type": "half", "name": "Christmas Eve", "close": "13:15"},
-    "2026-12-25": {"type": "closed", "name": "Christmas"}
+    "2026-12-25": {"type": "closed", "name": "Christmas"},
+    "2027-01-01": {"type": "closed", "name": "New Year's Day"},
+    "2027-01-18": {"type": "half", "name": "MLK Day", "close": "13:00"},
+    "2027-02-15": {"type": "half", "name": "Presidents' Day", "close": "13:00"}
   },
   "notes": {
     "2026-11-03": "Midterm Election Day",
@@ -47,7 +45,6 @@
     {"date": "2026-10-30", "time": "9:45", "name": "Chicago PMI", "short": "Chi PMI", "impact": "orange", "kind": "data"},
     {"date": "2026-10-30", "time": "12:00", "name": "Fed's Daly speaks", "short": "Fed spk", "impact": "orange", "kind": "fed"},
     {"date": "2026-10-30", "time": "12:30", "name": "Fed's Musalem speaks", "short": "Fed spk", "impact": "orange", "kind": "fed"},
-
     {"date": "2026-11-02", "time": "10:00", "name": "ISM Manufacturing PMI", "short": "ISM", "impact": "red", "kind": "data"},
     {"date": "2026-11-03", "time": "10:00", "name": "JOLTS Job Openings", "short": "JOLTS", "impact": "red", "kind": "data"},
     {"date": "2026-11-04", "time": "8:15", "name": "ADP Employment", "short": "ADP", "impact": "red", "kind": "data", "est": true},
@@ -71,7 +68,6 @@
     {"date": "2026-11-25", "time": "10:00", "name": "New Home Sales", "short": "Home sales", "impact": "orange", "kind": "data"},
     {"date": "2026-11-27", "time": "8:30", "name": "Advance Economic Indicators (trade + inventories)", "short": "Adv indicators", "impact": "orange", "kind": "data"},
     {"date": "2026-11-30", "time": "9:45", "name": "Chicago PMI", "short": "Chi PMI", "impact": "orange", "kind": "data"},
-
     {"date": "2026-12-01", "time": "10:00", "name": "ISM Manufacturing + JOLTS", "short": "ISM", "impact": "red", "kind": "data"},
     {"date": "2026-12-02", "time": "8:15", "name": "ADP Employment", "short": "ADP", "impact": "red", "kind": "data", "est": true},
     {"date": "2026-12-03", "time": "10:00", "name": "ISM Services PMI", "short": "ISM", "impact": "red", "kind": "data"},
@@ -80,10 +76,40 @@
     {"date": "2026-12-09", "time": "14:30", "name": "Fed Chair Press Conference", "short": "Presser", "impact": "red", "kind": "chair"},
     {"date": "2026-12-10", "time": "8:30", "name": "CPI", "short": "CPI", "impact": "red", "kind": "cpi"},
     {"date": "2026-12-11", "time": "10:00", "name": "UMich Sentiment (prelim)", "short": "UMich", "impact": "red", "kind": "data", "est": true},
+    {"date": "2026-12-14", "time": "8:30", "name": "St. Louis Fed President Musalem speaks", "short": "Musalem", "impact": "orange", "kind": "fed"},
+    {"date": "2026-12-15", "time": "7:00", "name": "Fed Vice Chair for Supervision Bowman remarks (video)", "short": "Bowman", "impact": "orange", "kind": "fed"},
     {"date": "2026-12-15", "time": "8:30", "name": "PPI", "short": "PPI", "impact": "red", "kind": "data"},
+    {"date": "2026-12-15", "time": "8:30", "name": "Empire State Manufacturing Survey", "short": "Empire", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-15", "time": "10:00", "name": "Bowman Senate Banking testimony", "short": "Bowman", "impact": "orange", "kind": "fed"},
+    {"date": "2026-12-15", "time": "13:15", "name": "New York Fed President Williams speaks", "short": "Williams", "impact": "orange", "kind": "fed"},
     {"date": "2026-12-16", "time": "8:30", "name": "Retail Sales", "short": "Retail", "impact": "red", "kind": "data"},
-    {"date": "2026-12-23", "time": "8:30", "name": "GDP (3rd) + Core PCE", "short": "GDP·PCE", "impact": "red", "kind": "data"},
-    {"date": "2026-12-23", "time": "10:00", "name": "UMich Sentiment (final)", "short": "UMich", "impact": "red", "kind": "data", "est": true},
-    {"date": "2026-12-30", "time": "14:00", "name": "FOMC Minutes", "short": "Minutes", "impact": "red", "kind": "minutes", "est": true}
+    {"date": "2026-12-16", "time": "9:00", "name": "Bowman speech (Yale CEO Summit)", "short": "Bowman", "impact": "orange", "kind": "fed"},
+    {"date": "2026-12-16", "time": "9:15", "name": "Industrial Production", "short": "Ind. prod", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-16", "time": "9:45", "name": "S&P Global Flash US PMI", "short": "Flash PMI", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-17", "time": "8:30", "name": "Philly Fed + Jobless Claims + Housing Starts", "short": "Philly", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-18", "time": "10:00", "name": "UMich Sentiment (final)", "short": "UMich", "impact": "red", "kind": "data"},
+    {"date": "2026-12-22", "time": "10:00", "name": "Consumer Confidence", "short": "Conf.", "impact": "red", "kind": "data"},
+    {"date": "2026-12-23", "time": "8:30", "name": "GDP (3rd) + Core PCE + Durables", "short": "GDP·PCE", "impact": "red", "kind": "data"},
+    {"date": "2026-12-23", "time": "10:00", "name": "New Home Sales", "short": "Home sales", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-24", "time": "8:30", "name": "Jobless Claims", "short": "Claims", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-28", "time": "8:30", "name": "Advance Economic Indicators (goods trade + inventories)", "short": "Adv indicators", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-30", "time": "9:45", "name": "Chicago PMI", "short": "Chi PMI", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-30", "time": "14:00", "name": "FOMC Minutes", "short": "Minutes", "impact": "red", "kind": "minutes"},
+    {"date": "2026-12-31", "time": "8:30", "name": "Jobless Claims", "short": "Claims", "impact": "orange", "kind": "data"},
+    {"date": "2027-01-04", "time": "9:45", "name": "S&P Global Final Manufacturing PMI", "short": "PMI", "impact": "orange", "kind": "data"},
+    {"date": "2027-01-05", "time": "10:00", "name": "ISM Manufacturing + JOLTS", "short": "ISM", "impact": "red", "kind": "data"},
+    {"date": "2027-01-06", "time": "8:15", "name": "ADP Employment", "short": "ADP", "impact": "red", "kind": "data"},
+    {"date": "2027-01-07", "time": "8:30", "name": "Trade Balance + Jobless Claims", "short": "Trade", "impact": "orange", "kind": "data"},
+    {"date": "2027-01-07", "time": "10:00", "name": "ISM Services PMI", "short": "ISM", "impact": "red", "kind": "data"},
+    {"date": "2027-01-08", "time": "8:30", "name": "Non-Farm Payrolls", "short": "NFP", "impact": "red", "kind": "nfp"},
+    {"date": "2027-01-08", "time": "10:00", "name": "UMich Sentiment (prelim)", "short": "UMich", "impact": "red", "kind": "data"},
+    {"date": "2027-01-13", "time": "8:30", "name": "CPI", "short": "CPI", "impact": "red", "kind": "cpi"},
+    {"date": "2027-01-14", "time": "8:30", "name": "PPI", "short": "PPI", "impact": "red", "kind": "data"},
+    {"date": "2027-01-27", "time": "14:00", "name": "FOMC Rate Decision", "short": "FOMC", "impact": "red", "kind": "fomc"},
+    {"date": "2027-01-27", "time": "14:30", "name": "Fed Chair Press Conference", "short": "Presser", "impact": "red", "kind": "chair"},
+    {"date": "2027-02-02", "time": "10:00", "name": "JOLTS", "short": "JOLTS", "impact": "red", "kind": "data", "est": true},
+    {"date": "2027-02-05", "time": "8:30", "name": "Non-Farm Payrolls", "short": "NFP", "impact": "red", "kind": "nfp"},
+    {"date": "2027-02-11", "time": "8:30", "name": "CPI", "short": "CPI", "impact": "red", "kind": "cpi"},
+    {"date": "2027-02-12", "time": "8:30", "name": "PPI", "short": "PPI", "impact": "red", "kind": "data"}
   ]
 }
