@@ -4304,6 +4304,13 @@
     ]
    ],
    "holiday": null,
+   "roll": {
+    "type": "roll",
+    "from": "NQZ26",
+    "to": "NQH27",
+    "rollDate": "2026-12-10",
+    "expiry": "2026-12-18"
+   },
    "asia": [
     [
      "18:00",
@@ -4922,6 +4929,13 @@
    "quadWitching": true,
    "expiryLabel": "Quad witching",
    "opexRule": "Your OPEX rule: lower probability. Don't expect price to keep running the highs. Target 1:1. No partials.",
+   "roll": {
+    "type": "expiry",
+    "from": "NQZ26",
+    "to": "NQH27",
+    "rollDate": "2026-12-10",
+    "expiry": "2026-12-18"
+   },
    "asia": [
     [
      "18:00",

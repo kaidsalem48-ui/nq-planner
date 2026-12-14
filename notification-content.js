@@ -62,6 +62,14 @@
     if(alert.id.includes('-provisional'))return bound>=500;
     return typeof n.mcOvernightRangeMin==='number'||(typeof n.mcOvernight==='number'&&Math.abs(n.mcOvernight)>0);
   }
+  // Quarterly contract roll, from data.json (build.py): say which contract to trade.
+  function rollLine(day){
+    const roll=day?.roll;
+    if(!roll||!/^NQ[HMUZ]\d{2}$/.test(roll.from||'')||!/^NQ[HMUZ]\d{2}$/.test(roll.to||''))return '';
+    if(roll.type==='roll')return `🔁 Roll day: switch from ${roll.from} to ${roll.to} tomorrow.`;
+    if(roll.type==='expiry')return `${roll.from} expires 9:30 AM tomorrow; trade ${roll.to} only.`;
+    return '';
+  }
   function preview(day,following){
     if(!day||!/^\d{4}-\d{2}-\d{2}$/.test(day.date))return null;
     const date=day.date,news=redNews(day),main=news.find(item=>/FOMC Rate Decision|\bCPI\b|Non-Farm Payrolls/i.test(item.name))||news[0];
@@ -116,6 +124,8 @@
         message=`No red folder tmrw. Prime time: ${window} NY.`;
       }else message='No red folder tmrw. No green window; size light or skip.';
     }
+    const roll=rollLine(day);
+    if(roll&&day.holidayType!=='closed')message=`${roll} ${message}`;
     return {id:`${date}:tomorrow-preview:v1`,day:date,title,message,severity,updatedAt:new Date(nyWallEpoch(addDays(date,-1),21*60)).toISOString(),delivery:'always'};
   }
   function morningSummary(day,assessment,record){
@@ -166,7 +176,7 @@
     };
     const value=examples[type];return value?{title:'Test · '+value[0],message:value[1]}:null;
   }
-  const api={preview,morningSummary,newsReminder,shouldPushConditionAlert,testChoices,testSample,nyDay,nyMinute,nyWallEpoch,addDays,timeLabel,toMinute,windowStartEpoch,windowName};
+  const api={preview,rollLine,morningSummary,newsReminder,shouldPushConditionAlert,testChoices,testSample,nyDay,nyMinute,nyWallEpoch,addDays,timeLabel,toMinute,windowStartEpoch,windowName};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   root.NQNotifications=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
