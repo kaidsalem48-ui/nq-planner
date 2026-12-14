@@ -5370,7 +5370,7 @@
       ]
     },
     "2026-12-14": {
-      "recordedAt": "2026-12-14T14:44:35.862104+00:00",
+      "recordedAt": "2026-12-14T14:46:12.9128739+00:00",
       "values": {
         "mcVix": 23.24,
         "mcVixChange": -0.043,
@@ -5396,7 +5396,9 @@
         "mcMacroDxyChange": 0.23,
         "mcRange": 200.75,
         "marketType": "Trend up",
-        "marketGapPoints": 47.25
+        "marketGapPoints": 47.25,
+        "mcRebalance": "Confirmed",
+        "mcComment": "After the Fed's Dec 9 quarter-point hike, Tuesday's 8:30 AM NY PPI is the next inflation checkpoint; Wednesday's 8:30 AM retail sales tests demand. A hotter PPI could keep rate pressure on tech, while a cooler reading could ease it; neither determines NQ direction. Today, follow the saved 9:30–10:00 AM window and Tuesday's pre-release red restriction. Nasdaq confirmed Nasdaq-100 membership changes effective before the Dec 21 open; that announcement does not establish flows today."
       },
       "sources": [
         {
@@ -5536,9 +5538,42 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "Nasdaq Dec 11, 8:00 PM EST announcement; Nasdaq-100 reconstitution effective before Dec 21 open; verified Dec 14",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+          "asOf": "2026-12-14T14:46:12.9087716+00:00",
+          "fields": [
+            "mcRebalance",
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Fed Dec 9, 2:00 PM EST statement: 25 bp hike to 4–4.25%; verified Dec 14",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "asOf": "2026-12-14T14:46:12.9087716+00:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "BLS November PPI schedule: Dec 15, 8:30 AM New York; verified Dec 14",
+          "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
+          "asOf": "2026-12-14T14:46:12.9087716+00:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Census November advance retail sales schedule: Dec 16, 8:30 AM New York; verified Dec 14",
+          "url": "https://www.census.gov/retail/release_schedule.html",
+          "asOf": "2026-12-14T14:46:12.9087716+00:00",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-14T14:44:37.000557+00:00"
+  "updatedAt": "2026-12-14T14:46:20.644070+00:00"
 }
