@@ -62,6 +62,26 @@
     if(alert.id.includes('-provisional'))return bound>=500;
     return typeof n.mcOvernightRangeMin==='number'||(typeof n.mcOvernight==='number'&&Math.abs(n.mcOvernight)>0);
   }
+  // Front NQ contract for a New York date. Roll day = Thursday of the week
+  // before the quarterly third-Friday expiry (matches build.py); from roll day on,
+  // the next quarter's contract is the one to trade.
+  const QCODE={3:'H',6:'M',9:'U',12:'Z'};
+  const code=(year,month)=>`NQ${QCODE[month]}${String(year%100).padStart(2,'0')}`;
+  function quarterDates(year,month){
+    const first=new Date(Date.UTC(year,month-1,1)),fri=1+((5-first.getUTCDay()+7)%7)+14;
+    const expiry=`${year}-${String(month).padStart(2,'0')}-${String(fri).padStart(2,'0')}`;
+    return {expiry,roll:addDays(expiry,-8)};
+  }
+  function activeContract(day){
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(day||''))return null;
+    let [year,month]=day.split('-').map(Number);
+    month=Math.ceil(month/3)*3;
+    const q=quarterDates(year,month);
+    const next=month===12?[year+1,3]:[year,month+3];
+    if(day>=q.roll)return {symbol:code(...next),previous:code(year,month),rolledOn:q.roll,previousExpiry:q.expiry,rolling:day<=q.expiry};
+    const prev=month===3?[year-1,12]:[year,month-3];
+    return {symbol:code(year,month),previous:code(...prev),nextRoll:q.roll,expiry:q.expiry,next:code(...next),rolling:false};
+  }
   // Quarterly contract roll, from data.json (build.py): say which contract to trade.
   function rollLine(day){
     const roll=day?.roll;
@@ -163,7 +183,8 @@
     {type:'holiday',label:'Holiday stay-out'},
     {type:'cpi',label:'CPI tomorrow'},
     {type:'fomc',label:'FOMC stay-out'},
-    {type:'half',label:'Half day'}
+    {type:'half',label:'Half day'},
+    {type:'roll',label:'Contract roll'}
   ]);
   function testSample(type){
     const examples={
@@ -172,11 +193,12 @@
       holiday:['Holiday tomorrow · stay out','Test only. A holiday preview would name the closure and tell you to stay out.'],
       cpi:['Good day tomorrow · CPI 8:30 AM NY','Test only. A CPI preview would name the release and your plan to wait for post-data price action.'],
       fomc:['FOMC tomorrow · stay out','Test only. Your saved FOMC rule blocks the day around the rate decision and Chair.'],
+      roll:['Roll day tomorrow · switch to NQH27','Test only. 🔁 Roll day: switch from NQZ26 to NQH27 tomorrow. Volume moves to the new contract; trade NQH27 from the open.'],
       half:['Light day tomorrow · half day','Test only. A day-after-Thanksgiving preview would flag the early close and lighter size.']
     };
     const value=examples[type];return value?{title:'Test · '+value[0],message:value[1]}:null;
   }
-  const api={preview,rollLine,morningSummary,newsReminder,shouldPushConditionAlert,testChoices,testSample,nyDay,nyMinute,nyWallEpoch,addDays,timeLabel,toMinute,windowStartEpoch,windowName};
+  const api={preview,rollLine,activeContract,morningSummary,newsReminder,shouldPushConditionAlert,testChoices,testSample,nyDay,nyMinute,nyWallEpoch,addDays,timeLabel,toMinute,windowStartEpoch,windowName};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   root.NQNotifications=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

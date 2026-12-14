@@ -392,6 +392,10 @@ body{overflow-x:clip}
 #market-updates header .updates-back{flex:none;white-space:nowrap}
 /* ===== header bell / notification center ===== */
 .top-r{display:flex;align-items:center;gap:10px;min-width:0}
+.ticker{display:inline-flex;flex-direction:column;align-items:flex-start;gap:1px;padding:5px 11px;border-radius:12px;border:1px solid var(--line);background:var(--panel);font:700 1rem/1.1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.03em;color:var(--fg);white-space:nowrap}
+.ticker small{font:600 .6rem/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.ticker.rolling{border-color:#d9a63a}
+.ticker.rolling small{color:#e8bf62}
 .bell{position:relative;width:42px;height:42px;padding:0;border-radius:12px;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center;color:var(--fg);flex:none}
 .bell:hover{background:var(--panel-2)}
 .bell.has-danger{color:#ffb2b5;border-color:#ef5b61}
@@ -501,7 +505,7 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
  <aside class="side">
   <div class="top">
     <button class="brand" id="brand" title="Refresh for the latest schedule"><img src="icon.png" alt="">NQ Planner</button>
-    <div class="top-r"><div class="upd" id="upd"></div><button class="bell updates-toggle" id="updates-toggle" aria-expanded="false" aria-controls="market-updates" aria-label="Updates"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span id="update-count" hidden></span></button></div>
+    <div class="top-r"><span class="ticker" id="ticker" hidden></span><div class="upd" id="upd"></div><button class="bell updates-toggle" id="updates-toggle" aria-expanded="false" aria-controls="market-updates" aria-label="Updates"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span id="update-count" hidden></span></button></div>
   </div>
 
   <section class="panel now" id="now" aria-live="polite"></section>
@@ -546,6 +550,21 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
 <script src="conditions-engine.js"></script>
 <script src="notification-content.js"></script>
 <script src="weekly-outlook.js"></script>
+<script>
+(function(){
+  function renderTicker(){
+    const el=document.getElementById('ticker');if(!el||!window.NQNotifications?.activeContract)return;
+    const today=NQNotifications.nyDay(Date.now()),c=NQNotifications.activeContract(today);if(!c)return;
+    const md=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+    const sub=c.rolling?`${c.previous.slice(2)} exp ${md(c.previousExpiry)}`:'Front month';
+    el.innerHTML=`<small>${sub}</small>${c.symbol}`;
+    el.classList.toggle('rolling',!!c.rolling);
+    el.title=c.rolling?`Trade ${c.symbol}. Rolled from ${c.previous} on ${md(c.rolledOn)}; ${c.previous} expires ${md(c.previousExpiry)} at 9:30 AM NY.`:`Trade ${c.symbol}. Next roll to ${c.next} on ${md(c.nextRoll)}.`;
+    el.hidden=false;
+  }
+  renderTicker();setInterval(renderTicker,600000);
+})();
+</script>
 <script>
 (() => {
   const T0 = 120, T8 = 480, T1 = 960;
