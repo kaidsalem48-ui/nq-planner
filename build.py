@@ -77,18 +77,15 @@ MONTH_CODE = {3: "H", 6: "M", 9: "U", 12: "Z"}
 def quarterly_roll(d, holidays):
     """NQ quarterly roll info for day d, or None.
 
-    Roll day: Thursday of the week before quarterly expiry (CME's usual roll
-    date, when volume moves to the next contract). Expiry: the quarterly
-    third-Friday expiry at 9:30 AM NY, shifted earlier for exchange holidays.
+    CME's customary equity-index roll date is Monday before the third Friday;
+    traders may roll at other times. Expiry shifts earlier for exchange holidays.
     """
     if d.month not in MONTH_CODE:
         return None
     expiry = monthly_opex(d.year, d.month, holidays)
-    roll = expiry - timedelta(days=7)
-    while roll.weekday() != 3:
-        roll -= timedelta(days=1)
-    while roll.weekday() > 4 or holidays.get(roll.isoformat(), {}).get("type") == "closed":
-        roll -= timedelta(days=1)
+    first = date(d.year, d.month, 1)
+    third_friday = first + timedelta(days=(4 - first.weekday()) % 7 + 14)
+    roll = third_friday - timedelta(days=4)
     nm, ny_ = (d.month + 3, d.year) if d.month < 12 else (3, d.year + 1)
     old = f"NQ{MONTH_CODE[d.month]}{d.year % 100:02d}"
     new = f"NQ{MONTH_CODE[nm]}{ny_ % 100:02d}"

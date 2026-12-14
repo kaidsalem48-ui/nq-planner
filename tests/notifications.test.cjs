@@ -203,11 +203,22 @@ assert.equal(shouldDeliver({day:'2026-11-18',delivery:'always'},picked,'2026-11-
 
 console.log('notification content and schedule tests passed');
 
-// Quarterly roll: the 9 PM preview says when to switch contracts.
-const rollDay = content.preview({ date: '2026-12-10', label: 'Light', why: 'Day before CPI', news: [], roll: { type: 'roll', from: 'NQZ26', to: 'NQH27' } }, { date: '2026-12-11', news: [{ time: '8:30', name: 'CPI', impact: 'red' }] });
-assert.match(rollDay.message, /^🔁 Roll day: switch from NQZ26 to NQH27 tomorrow\./);
+// CME's customary roll is Monday Dec 14; the Sunday evening Globex session
+// already belongs to Monday's trading date.
+const rollDay = content.preview({ date: '2026-12-14', label: 'Good', news: [], roll: { type: 'roll', from: 'NQZ26', to: 'NQH27' } }, { date: '2026-12-15', news: [] });
+assert.match(rollDay.message, /^🔁 CME roll tomorrow: NQH27 becomes the customary lead contract\./);
 const expiryDay = content.preview({ date: '2026-12-18', label: 'Light', opex: true, news: [], roll: { type: 'expiry', from: 'NQZ26', to: 'NQH27' } });
-assert.match(expiryDay.message, /^NQZ26 expires 9:30 AM tomorrow; trade NQH27 only\./);
+assert.match(expiryDay.message, /^NQZ26 expires at 9:30 AM NY tomorrow; NQH27 is the next quarter\./);
 assert.equal(content.rollLine({ date: '2026-12-17' }), '');
+assert.equal(day('2026-12-10').roll,undefined);
+assert.equal(day('2026-12-14').roll.type,'roll');
+assert.equal(day('2026-12-14').roll.rollDate,'2026-12-14');
 assert.equal(day('2026-12-18').roll.type, 'expiry');
+assert.equal(content.activeContract('2026-12-13').symbol,'NQZ26');
+assert.equal(content.nyTradingDay(Date.parse('2026-12-13T22:59:00Z')),'2026-12-13');
+assert.equal(content.nyTradingDay(Date.parse('2026-12-13T23:00:00Z')),'2026-12-14');
+assert.equal(content.activeContract(content.nyTradingDay(Date.parse('2026-12-13T23:00:00Z'))).symbol,'NQH27');
+assert.equal(content.activeContract('2026-12-14').symbolExpiry,'2027-03-19');
+assert.equal(content.activeContract('2026-12-19').nextRoll,'2027-03-15');
+assert.match(content.testSample('roll').message,/December 14/);
 console.log('roll notification tests passed');

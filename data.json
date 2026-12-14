@@ -6,6 +6,7 @@
   "Federal Reserve 2027 FOMC schedule (Nov 12, 2026 release): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
   "BLS 2027 release schedule: https://www.bls.gov/schedule/2027/home.htm",
   "University of Michigan Surveys of Consumers release schedule: https://www.sca.isr.umich.edu/",
+  "CME Group customary equity-index roll dates: https://www.cmegroup.com/trading/equity-index/rolldates.html",
   "financecalendar.com ISM Manufacturing PMI January 2027"
  ],
  "days": [
@@ -4304,13 +4305,6 @@
     ]
    ],
    "holiday": null,
-   "roll": {
-    "type": "roll",
-    "from": "NQZ26",
-    "to": "NQH27",
-    "rollDate": "2026-12-10",
-    "expiry": "2026-12-18"
-   },
    "asia": [
     [
      "18:00",
@@ -4499,6 +4493,13 @@
     ]
    ],
    "holiday": null,
+   "roll": {
+    "type": "roll",
+    "from": "NQZ26",
+    "to": "NQH27",
+    "rollDate": "2026-12-14",
+    "expiry": "2026-12-18"
+   },
    "asia": [
     [
      "18:00",
@@ -4933,7 +4934,7 @@
     "type": "expiry",
     "from": "NQZ26",
     "to": "NQH27",
-    "rollDate": "2026-12-10",
+    "rollDate": "2026-12-14",
     "expiry": "2026-12-18"
    },
    "asia": [

@@ -552,14 +552,14 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
 (function(){
   function renderTicker(){
     const el=document.getElementById('ticker');if(!el||!window.NQNotifications?.activeContract)return;
-    const today=NQNotifications.nyDay(Date.now()),c=NQNotifications.activeContract(today);if(!c)return;
+    const today=NQNotifications.nyTradingDay(Date.now()),c=NQNotifications.activeContract(today);if(!c)return;
     const md=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
     el.innerHTML=`${c.symbol}<small>Exp ${md(c.symbolExpiry)}</small>`;
     el.classList.toggle('rolling',!!c.rolling);
-    el.title=c.rolling?`Trade ${c.symbol} (expires ${md(c.symbolExpiry)}). Rolled from ${c.previous} on ${md(c.rolledOn)}; ${c.previous} expires ${md(c.previousExpiry)} at 9:30 AM NY.`:`Trade ${c.symbol}. Next roll to ${c.next} on ${md(c.nextRoll)}.`;
+    el.title=c.rolling?`${c.symbol} expires ${md(c.symbolExpiry)}. CME customary roll ${md(c.rolledOn)} from ${c.previous}; check your platform's active contract and liquidity.`:`${c.symbol} expires ${md(c.symbolExpiry)}. Next CME customary roll to ${c.next} is ${md(c.nextRoll)}.`;
     el.hidden=false;
   }
-  renderTicker();setInterval(renderTicker,600000);
+  renderTicker();setInterval(renderTicker,60000);
 })();
 </script>
 <script>
