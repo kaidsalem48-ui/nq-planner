@@ -5370,13 +5370,13 @@
       ]
     },
     "2026-12-14": {
-      "recordedAt": "2026-12-14T22:07:10.784988+00:00",
+      "recordedAt": "2026-12-14T22:15:16.456709+00:00",
       "values": {
         "mcVix": 24.61,
         "mcVixChange": 5.8495,
         "mcVol": "Expanding",
-        "mcDxy": 105.921,
-        "mcDxyChange": 0.415,
+        "mcDxy": 105.916,
+        "mcDxyChange": 0.41,
         "mcDollar": "Rising",
         "mcPriorRange": 559.75,
         "mcOvernightRangeMin": 207.75,
@@ -5398,7 +5398,7 @@
         "marketType": "Range",
         "marketGapPoints": 47.25,
         "mcRebalance": "Confirmed",
-        "mcComment": "After the Fed's Dec 9 quarter-point hike, Tuesday's 8:30 AM NY PPI is the next inflation checkpoint; Wednesday's 8:30 AM retail sales tests demand. A hotter PPI could keep rate pressure on tech, while a cooler reading could ease it; neither determines NQ direction. Today, follow the saved 9:30ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“10:00 AM window and Tuesday's pre-release red restriction. Nasdaq confirmed Nasdaq-100 membership changes effective before the Dec 21 open; that announcement does not establish flows today."
+        "mcComment": "After the Fed's Dec 9 quarter-point hike, Tuesday's 8:30 AM NY PPI is the next inflation checkpoint; Wednesday's 8:30 AM retail sales tests demand. A hotter PPI could keep rate pressure on tech, while a cooler reading could ease it; neither determines NQ direction. Today, follow the saved 9:30ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ10:00 AM window and Tuesday's pre-release red restriction. Nasdaq confirmed Nasdaq-100 membership changes effective before the Dec 21 open; that announcement does not establish flows today."
       },
       "sources": [
         {
@@ -5411,7 +5411,7 @@
           ]
         },
         {
-          "title": "Fed Dec 9, 2:00 PM EST statement: 25 bp hike to 4ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“4.25%; verified Dec 14",
+          "title": "Fed Dec 9, 2:00 PM EST statement: 25 bp hike to 4ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ4.25%; verified Dec 14",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
           "asOf": "2026-12-14T14:46:12.9087716+00:00",
           "fields": [
@@ -5457,7 +5457,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T21:57:08+00:00",
+          "asOf": "2026-12-14T22:05:13+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -5467,7 +5467,7 @@
         {
           "title": "NQZ26.CME prior RTH range 2026-12-11 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T21:57:00+00:00",
+          "asOf": "2026-12-14T21:59:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -5575,5 +5575,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-14T22:07:10.965440+00:00"
+  "updatedAt": "2026-12-14T22:15:17.411119+00:00"
 }
