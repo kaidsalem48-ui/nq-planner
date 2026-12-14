@@ -392,8 +392,8 @@ body{overflow-x:clip}
 #market-updates header .updates-back{flex:none;white-space:nowrap}
 /* ===== header bell / notification center ===== */
 .top-r{display:flex;align-items:center;gap:10px;min-width:0}
-.ticker{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;color:var(--faint);white-space:nowrap;opacity:.85}
-.ticker small{display:none}
+.ticker{display:inline-flex;flex-direction:column;align-items:flex-end;gap:3px;font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;color:var(--faint);white-space:nowrap;opacity:.85}
+.ticker small{font:500 .62rem/1 system-ui,sans-serif;letter-spacing:.02em;opacity:.8}
 .bell{position:relative;width:42px;height:42px;padding:0;border-radius:12px;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center;color:var(--fg);flex:none}
 .bell:hover{background:var(--panel-2)}
 .bell.has-danger{color:#ffb2b5;border-color:#ef5b61}
@@ -554,10 +554,9 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
     const el=document.getElementById('ticker');if(!el||!window.NQNotifications?.activeContract)return;
     const today=NQNotifications.nyDay(Date.now()),c=NQNotifications.activeContract(today);if(!c)return;
     const md=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
-    const sub=c.rolling?`${c.previous.slice(2)} exp ${md(c.previousExpiry)}`:'Front month';
-    el.innerHTML=`<small>${sub}</small>${c.symbol}`;
+    el.innerHTML=`${c.symbol}<small>Exp ${md(c.symbolExpiry)}</small>`;
     el.classList.toggle('rolling',!!c.rolling);
-    el.title=c.rolling?`Trade ${c.symbol}. Rolled from ${c.previous} on ${md(c.rolledOn)}; ${c.previous} expires ${md(c.previousExpiry)} at 9:30 AM NY.`:`Trade ${c.symbol}. Next roll to ${c.next} on ${md(c.nextRoll)}.`;
+    el.title=c.rolling?`Trade ${c.symbol} (expires ${md(c.symbolExpiry)}). Rolled from ${c.previous} on ${md(c.rolledOn)}; ${c.previous} expires ${md(c.previousExpiry)} at 9:30 AM NY.`:`Trade ${c.symbol}. Next roll to ${c.next} on ${md(c.nextRoll)}.`;
     el.hidden=false;
   }
   renderTicker();setInterval(renderTicker,600000);

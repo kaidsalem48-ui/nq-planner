@@ -78,9 +78,9 @@
     month=Math.ceil(month/3)*3;
     const q=quarterDates(year,month);
     const next=month===12?[year+1,3]:[year,month+3];
-    if(day>=q.roll)return {symbol:code(...next),previous:code(year,month),rolledOn:q.roll,previousExpiry:q.expiry,rolling:day<=q.expiry};
+    if(day>=q.roll)return {symbol:code(...next),symbolExpiry:quarterDates(...next).expiry,previous:code(year,month),rolledOn:q.roll,previousExpiry:q.expiry,rolling:day<=q.expiry};
     const prev=month===3?[year-1,12]:[year,month-3];
-    return {symbol:code(year,month),previous:code(...prev),nextRoll:q.roll,expiry:q.expiry,next:code(...next),rolling:false};
+    return {symbol:code(year,month),symbolExpiry:q.expiry,previous:code(...prev),nextRoll:q.roll,expiry:q.expiry,next:code(...next),rolling:false};
   }
   // Quarterly contract roll, from data.json (build.py): say which contract to trade.
   function rollLine(day){
