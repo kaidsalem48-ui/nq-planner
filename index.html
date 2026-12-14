@@ -553,10 +553,10 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
   function renderTicker(){
     const el=document.getElementById('ticker');if(!el||!window.NQNotifications?.activeContract)return;
     const today=NQNotifications.nyTradingDay(Date.now()),c=NQNotifications.activeContract(today);if(!c)return;
-    const md=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
-    el.innerHTML=`${c.symbol}<small>Exp ${md(c.symbolExpiry)}</small>`;
+    const md=d=>NQNotifications.contractExpiryLabel(d).slice(4);
+    el.innerHTML=`${c.symbol}<small>${NQNotifications.contractExpiryLabel(c.symbolExpiry)}</small>`;
     el.classList.toggle('rolling',!!c.rolling);
-    el.title=c.rolling?`${c.symbol} expires ${md(c.symbolExpiry)}. CME customary roll ${md(c.rolledOn)} from ${c.previous}; check your platform's active contract and liquidity.`:`${c.symbol} expires ${md(c.symbolExpiry)}. Next CME customary roll to ${c.next} is ${md(c.nextRoll)}.`;
+    el.title=c.rolling?`${c.symbol} expires ${md(c.symbolExpiry)} at 9:30 AM New York. CME customary roll ${md(c.rolledOn)} from ${c.previous}; check your platform's active contract and liquidity.`:`${c.symbol} expires ${md(c.symbolExpiry)} at 9:30 AM New York. Next CME customary roll to ${c.next} is ${md(c.nextRoll)}.`;
     el.hidden=false;
   }
   renderTicker();setInterval(renderTicker,60000);
@@ -905,6 +905,10 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
       const following=DATA.days.find(day=>day.date>previewDay&&day.holidayType!=='closed'&&![0,6].includes(wd(day.date)));
       items.push(NQNotifications.preview(previewBase,following));
     }
+    if(NOW.min>=21*60+5){
+      const rollReminder=NQNotifications.contractRollReminder(NOW.date);
+      if(rollReminder)items.push(rollReminder);
+    }
     const selectedWindow=(day,group,seg,start,end)=>{
       const key=seg[0]+'-'+seg[1];
       if(!pushEnabled||!planHydrated||!planBlocks(day).includes(key)||NOW.min<start-5||NOW.min>=end)return;
@@ -924,6 +928,10 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
     if(selectedUpdate?.includes(':tomorrow-preview:')&&!items.some(item=>item.id===selectedUpdate)){
       const day=selectedUpdate.slice(0,10),base=BY[day];
       if(base){const following=DATA.days.find(item=>item.date>day&&item.holidayType!=='closed'&&![0,6].includes(wd(item.date)));items.push(NQNotifications.preview(base,following));}
+    }
+    if(selectedUpdate?.includes(':contract-roll:')&&!items.some(item=>item.id===selectedUpdate)){
+      const reminder=NQNotifications.contractRollReminder(selectedUpdate.slice(0,10));
+      if(reminder?.id===selectedUpdate)items.push(reminder);
     }
     if(archiveConnectionError)items.push({id:NOW.date+':connection',day:NOW.date,title:'Updates could not load',message:'Showing the last downloaded archive. Reconnect and retry; a saved value may be old.',severity:'caution'});
     return items.filter(Boolean).sort((a,b)=>(Date.parse(b.updatedAt)||0)-(Date.parse(a.updatedAt)||0)||({danger:0,caution:1,info:2}[a.severity]-{danger:0,caution:1,info:2}[b.severity]));

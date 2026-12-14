@@ -161,7 +161,7 @@ Show list, with day-specific recorded readings and source times.
 The page checks the archive every minute while open and on return to the app;
 failed refreshes show a connection warning and retain dated cached readings.
 New readings also show a bottom-right toast while the page is open. A user can
-enable native browser notifications from Updates on each device. On iPhone,
+enable native browser notifications at the bottom of the page on each device. On iPhone,
 install the site with Share → Add to Home Screen, open it from that icon, and
 enable notifications there (iOS 16.4 or newer). OS placement is controlled by
 the device; the in-page desktop toast is fixed to the bottom right.
@@ -189,6 +189,12 @@ are missing; calendar-release alerts
 two minutes before scheduled releases; and selected-window alerts five minutes
 before each window and when it starts. Overnight Asia/London windows are stored
 under the following trading date but alert on the correct New York calendar day.
+At 9:05 PM New York on each of the 6th, 5th and 4th calendar days before a
+quarterly NQ expiry, native push sends a separate ticker check. It names the
+expiring and next contracts, the exact expiration date and the 9:30 AM New York
+termination time. CME's Monday roll is customary, so the alert asks the trader
+to check platform liquidity before switching. A stable daily ID, 9:05–9:09 PM
+delivery gate and zero push TTL prevent late delivery or offline backfill.
 Only windows selected on that device receive these two alerts. Stable event IDs
 deduplicate per device. The 9 PM
 preview is a calendar plan, subject to the verified overnight reading and
@@ -198,7 +204,8 @@ turns missing range bars into a low-risk reading.
 Time-window picks are stored per native push subscription through
 `/api/push-plan`. New published market observations reach that device during
 its selected window, beginning 30 minutes before the window starts. The 9 PM
-preview, 8 AM overnight summary, overnight Risky alert and scheduled news
+preview, 9:05 PM quarterly ticker checks, 8 AM overnight summary,
+overnight Risky alert and scheduled news
 alerts still arrive independently of window picks. The old ntfy delivery route
 is disabled; alerts use NQ Planner native push only. Collection runs on the
 recorded schedule, so these are

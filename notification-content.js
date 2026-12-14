@@ -68,7 +68,11 @@
   // display the next quarter from that trading date, without implying a forced roll.
   const QCODE={3:'H',6:'M',9:'U',12:'Z'};
   const code=(year,month)=>`NQ${QCODE[month]}${String(year%100).padStart(2,'0')}`;
+  const fullDate=day=>new Date(day+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
+  const contractExpiryLabel=day=>`Exp ${new Date(day+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}`;
   function quarterDates(year,month){
+    // CME's published 2026 June schedule expires Thursday ahead of Juneteenth.
+    if(year===2026&&month===6)return {expiry:'2026-06-18',roll:'2026-06-15'};
     const first=new Date(Date.UTC(year,month-1,1)),fri=1+((5-first.getUTCDay()+7)%7)+14;
     const expiry=`${year}-${String(month).padStart(2,'0')}-${String(fri).padStart(2,'0')}`;
     return {expiry,roll:addDays(expiry,-4)};
@@ -88,12 +92,28 @@
     const prev=month===3?[year-1,12]:[year,month-3];
     return {symbol:code(year,month),symbolExpiry:q.expiry,previous:code(...prev),nextRoll:q.roll,expiry:q.expiry,next:code(...next),rolling:false};
   }
+  function contractRollReminder(day){
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(day||''))return null;
+    const [year,calendarMonth]=day.split('-').map(Number),month=Math.ceil(calendarMonth/3)*3;
+    const {expiry}=quarterDates(year,month);
+    const daysLeft=Math.round((Date.parse(expiry+'T12:00:00Z')-Date.parse(day+'T12:00:00Z'))/86400000);
+    if(daysLeft<4||daysLeft>6)return null;
+    const next=month===12?[year+1,3]:[year,month+3];
+    const expiring=code(year,month),replacement=code(...next);
+    const exactDate=fullDate(expiry);
+    return {
+      id:`${day}:contract-roll:${expiry}:v1`,day,
+      title:`Ticker check: ${expiring} → ${replacement}`,
+      message:`${expiring} expires ${exactDate} at 9:30 AM New York. Check your active ticker and liquidity; switch to ${replacement} when appropriate.`,
+      severity:'info',updatedAt:new Date(nyWallEpoch(day,21*60+5)).toISOString(),delivery:'always'
+    };
+  }
   // Quarterly contract roll, from data.json (build.py): describe the lead month.
   function rollLine(day){
     const roll=day?.roll;
     if(!roll||!/^NQ[HMUZ]\d{2}$/.test(roll.from||'')||!/^NQ[HMUZ]\d{2}$/.test(roll.to||''))return '';
-    if(roll.type==='roll')return `🔁 CME roll tomorrow: ${roll.to} becomes the customary lead contract.`;
-    if(roll.type==='expiry')return `${roll.from} expires at 9:30 AM NY tomorrow; ${roll.to} is the next quarter.`;
+    if(roll.type==='roll')return `🔁 CME customary roll ${fullDate(day.date)}: ${roll.to} becomes the lead contract.`;
+    if(roll.type==='expiry')return `${roll.from} expires ${fullDate(day.date)} at 9:30 AM New York; ${roll.to} is the next quarter.`;
     return '';
   }
   function preview(day,following){
@@ -199,12 +219,12 @@
       holiday:['Holiday tomorrow · stay out','Test only. A holiday preview would name the closure and tell you to stay out.'],
       cpi:['Good day tomorrow · CPI 8:30 AM NY','Test only. A CPI preview would name the release and your plan to wait for post-data price action.'],
       fomc:['FOMC tomorrow · stay out','Test only. Your saved FOMC rule blocks the day around the rate decision and Chair.'],
-      roll:['CME roll · NQH27','Test only. CME lists December 14 as the customary roll date. NQH27 expires March 19. Check your platform for the active contract and liquidity.'],
+      roll:['CME roll · NQH27','Test only. CME lists December 14, 2026 as the customary roll date. NQH27 expires Friday, March 19, 2027 at 9:30 AM New York. Check your platform for the active contract and liquidity.'],
       half:['Light day tomorrow · half day','Test only. A day-after-Thanksgiving preview would flag the early close and lighter size.']
     };
     const value=examples[type];return value?{title:'Test · '+value[0],message:value[1]}:null;
   }
-  const api={preview,rollLine,activeContract,nyTradingDay,morningSummary,newsReminder,shouldPushConditionAlert,testChoices,testSample,nyDay,nyMinute,nyWallEpoch,addDays,timeLabel,toMinute,windowStartEpoch,windowName};
+  const api={preview,rollLine,activeContract,contractExpiryLabel,contractRollReminder,nyTradingDay,morningSummary,newsReminder,shouldPushConditionAlert,testChoices,testSample,nyDay,nyMinute,nyWallEpoch,addDays,timeLabel,toMinute,windowStartEpoch,windowName};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   root.NQNotifications=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

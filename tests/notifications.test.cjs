@@ -206,9 +206,9 @@ console.log('notification content and schedule tests passed');
 // CME's customary roll is Monday Dec 14; the Sunday evening Globex session
 // already belongs to Monday's trading date.
 const rollDay = content.preview({ date: '2026-12-14', label: 'Good', news: [], roll: { type: 'roll', from: 'NQZ26', to: 'NQH27' } }, { date: '2026-12-15', news: [] });
-assert.match(rollDay.message, /^🔁 CME roll tomorrow: NQH27 becomes the customary lead contract\./);
+assert.match(rollDay.message, /^🔁 CME customary roll Monday, December 14, 2026: NQH27 becomes the lead contract\./);
 const expiryDay = content.preview({ date: '2026-12-18', label: 'Light', opex: true, news: [], roll: { type: 'expiry', from: 'NQZ26', to: 'NQH27' } });
-assert.match(expiryDay.message, /^NQZ26 expires at 9:30 AM NY tomorrow; NQH27 is the next quarter\./);
+assert.match(expiryDay.message, /^NQZ26 expires Friday, December 18, 2026 at 9:30 AM New York; NQH27 is the next quarter\./);
 assert.equal(content.rollLine({ date: '2026-12-17' }), '');
 assert.equal(day('2026-12-10').roll,undefined);
 assert.equal(day('2026-12-14').roll.type,'roll');
@@ -219,6 +219,44 @@ assert.equal(content.nyTradingDay(Date.parse('2026-12-13T22:59:00Z')),'2026-12-1
 assert.equal(content.nyTradingDay(Date.parse('2026-12-13T23:00:00Z')),'2026-12-14');
 assert.equal(content.activeContract(content.nyTradingDay(Date.parse('2026-12-13T23:00:00Z'))).symbol,'NQH27');
 assert.equal(content.activeContract('2026-12-14').symbolExpiry,'2027-03-19');
+assert.equal(content.contractExpiryLabel(content.activeContract('2026-12-14').symbolExpiry),'Exp Mar 19, 2027');
 assert.equal(content.activeContract('2026-12-19').nextRoll,'2027-03-15');
+assert.equal(content.activeContract('2026-06-14').symbolExpiry,'2026-06-18','Use CME’s published holiday-adjusted June expiry');
 assert.match(content.testSample('roll').message,/December 14/);
 console.log('roll notification tests passed');
+
+// A separate native ticker reminder goes out around 9 PM NY on calendar days
+// six, five, and four before quarterly expiration, including weekends.
+for(const [sendDay,daysLeft] of [['2026-12-12',6],['2026-12-13',5],['2026-12-14',4]]){
+  const atNineFive=ny(sendDay,21*60+5),event=dispatch.contractRollEvents(atNineFive)[0];
+  assert(event,`${daysLeft}-day reminder should exist`);
+  assert.equal(event.id,`${sendDay}:contract-roll:2026-12-18:v1`);
+  assert.equal(event.day,sendDay);
+  assert.equal(event.title,'Ticker check: NQZ26 → NQH27');
+  assert.match(event.message,/NQZ26 expires Friday, December 18, 2026 at 9:30 AM New York/);
+  assert.match(event.message,/switch to NQH27 when appropriate/);
+  assert.equal(event.delivery,'always');
+  assert.equal(event.updatedAt,new Date(atNineFive).toISOString());
+  assert.equal(dispatch.contractRollEvents(ny(sendDay,21*60+9))[0].id,event.id,'Retries keep the same ID');
+  assert.equal(dispatch.scheduledEvents(atNineFive).some(item=>item.id===event.id),true);
+  assert.equal(shouldDeliver(event,{},sendDay,21*60+5),true);
+  assert.equal(shouldDeliver(event,{},sendDay,21*60+9),true);
+  assert.equal(shouldDeliver(event,{},sendDay,21*60+10),false,'Late delivery must be blocked');
+  assert.equal(shouldDeliver(event,{},content.addDays(sendDay,1),21*60+5),false,'Past days must not be backfilled');
+  assert.equal(ttlFor(event),0,'Offline devices must not receive stale ticker alerts');
+}
+assert.equal(dispatch.contractRollEvents(ny('2026-12-12',21*60+4)).length,0);
+assert.equal(dispatch.contractRollEvents(ny('2026-12-12',21*60+10)).length,0);
+assert.equal(dispatch.contractRollEvents(ny('2026-12-11',21*60+5)).length,0);
+assert.equal(dispatch.contractRollEvents(ny('2026-12-15',21*60+5)).length,0);
+assert.equal(shouldDeliver(content.contractRollReminder('2026-12-14'),{},'2026-12-14',21*60+4),false);
+for(const sendDay of ['2027-03-13','2027-03-14','2027-03-15']){
+  const event=dispatch.contractRollEvents(ny(sendDay,21*60+5))[0];
+  assert.equal(event.id,`${sendDay}:contract-roll:2027-03-19:v1`);
+  assert.match(event.message,/NQH27 expires Friday, March 19, 2027 at 9:30 AM New York/);
+  assert.match(event.message,/switch to NQM27 when appropriate/);
+}
+assert.equal(new Date(ny('2027-03-13',21*60+5)).toISOString(),'2027-03-14T02:05:00.000Z');
+assert.equal(new Date(ny('2027-03-14',21*60+5)).toISOString(),'2027-03-15T01:05:00.000Z');
+assert.match(content.testSample('roll').message,/Friday, March 19, 2027 at 9:30 AM New York/);
+console.log('quarterly expiry reminder tests passed');

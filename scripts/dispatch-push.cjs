@@ -32,6 +32,12 @@ function previewEvents(now){
   const item=content.preview(base,following);
   return item?[{...item,updatedAt:new Date(now).toISOString()}]:[];
 }
+function contractRollEvents(now){
+  const minute=nyMinute(now);
+  if(minute<21*60+5||minute>=21*60+10)return [];
+  const reminder=content.contractRollReminder(nyDay(now));
+  return reminder?[reminder]:[];
+}
 function morningEvents(now){
   const minute=nyMinute(now),day=nyDay(now);
   if(minute<480||minute>=490)return [];
@@ -65,7 +71,7 @@ function windowEvents(now){
   }
   return events;
 }
-function scheduledEvents(now){return [...newsEvents(now),...previewEvents(now),...morningEvents(now),...windowEvents(now)];}
+function scheduledEvents(now){return [...newsEvents(now),...previewEvents(now),...contractRollEvents(now),...morningEvents(now),...windowEvents(now)];}
 function eventsForMode(args,now){return args.includes('--check')?[]:args.includes('--scheduled')||args.includes('--news')?scheduledEvents(now):updateEvents(now);}
 async function dispatch(events) {
   if (!events.length && !process.argv.includes('--check')) return console.log('native push: nothing due');
@@ -83,4 +89,4 @@ async function dispatch(events) {
   if (result.failed) process.exitCode = 1;
 }
 if(require.main===module)dispatch(eventsForMode(process.argv,Date.now())).catch(error=>{console.error('native push:',error.message);process.exitCode=1;});
-module.exports={updateEvents,newsEvents,previewEvents,morningEvents,windowEvents,scheduledEvents,eventsForMode};
+module.exports={updateEvents,newsEvents,previewEvents,contractRollEvents,morningEvents,windowEvents,scheduledEvents,eventsForMode};

@@ -4,6 +4,9 @@ const content = require('../notification-content.js');
 const AUDIENCE = 'https://nq-planner.vercel.app/api/push-dispatch';
 let jwks;
 function shouldDeliver(event,plans,currentDay,currentMinute){
+  if(String(event.id||'').includes(':contract-roll:')){
+    return event.day===currentDay&&currentMinute>=21*60+5&&currentMinute<21*60+10;
+  }
   if(event.delivery==='selected-window'){
     if(typeof event.windowKey!=='string'||!(plans?.[event.day]||[]).includes(event.windowKey))return false;
     if(!['five','start'].includes(event.windowPhase))return false;
@@ -25,7 +28,7 @@ function shouldDeliver(event,plans,currentDay,currentMinute){
 }
 function ttlFor(event){
   // A delayed reminder or pre-release warning is misleading after its moment has passed.
-  if(event.delivery==='selected-window'||event.id.includes(':news:'))return 0;
+  if(event.delivery==='selected-window'||event.id.includes(':news:')||event.id.includes(':contract-roll:'))return 0;
   if(event.id.includes(':tomorrow-preview:'))return 600;
   return 300;
 }
