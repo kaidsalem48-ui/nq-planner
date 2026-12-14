@@ -5370,35 +5370,35 @@
       ]
     },
     "2026-12-14": {
-      "recordedAt": "2026-12-14T21:07:12.083035+00:00",
+      "recordedAt": "2026-12-14T21:14:47.981742+00:00",
       "values": {
-        "mcVix": 24.33,
-        "mcVixChange": 4.6452,
+        "mcVix": 24.62,
+        "mcVixChange": 5.8925,
         "mcVol": "Expanding",
-        "mcDxy": 105.917,
-        "mcDxyChange": 0.411,
+        "mcDxy": 105.924,
+        "mcDxyChange": 0.418,
         "mcDollar": "Rising",
         "mcPriorRange": 559.75,
         "mcOvernightRangeMin": 207.75,
         "mcDirection": "Down",
-        "mcAAPL": -1.474,
-        "mcMSFT": -2.404,
-        "mcNVDA": -2.904,
-        "mcAMZN": 0.666,
-        "mcGOOGL": -0.605,
-        "mcMETA": -3.869,
-        "mcTSLA": 3.952,
+        "mcAAPL": -1.728,
+        "mcMSFT": -2.62,
+        "mcNVDA": -3.037,
+        "mcAMZN": 0.412,
+        "mcGOOGL": -0.811,
+        "mcMETA": -4.137,
+        "mcTSLA": 3.8,
         "mcYieldLevel": 4.859,
         "mcYieldChangeBp": -2.4,
         "mcYields": "Falling",
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": -2.4,
         "mcMacroDxyChange": 0.413,
-        "mcRange": 712.0,
+        "mcRange": 757.5,
         "marketType": "Range",
         "marketGapPoints": 47.25,
         "mcRebalance": "Confirmed",
-        "mcComment": "After the Fed's Dec 9 quarter-point hike, Tuesday's 8:30 AM NY PPI is the next inflation checkpoint; Wednesday's 8:30 AM retail sales tests demand. A hotter PPI could keep rate pressure on tech, while a cooler reading could ease it; neither determines NQ direction. Today, follow the saved 9:30Ã¢â‚¬â€œ10:00 AM window and Tuesday's pre-release red restriction. Nasdaq confirmed Nasdaq-100 membership changes effective before the Dec 21 open; that announcement does not establish flows today."
+        "mcComment": "After the Fed's Dec 9 quarter-point hike, Tuesday's 8:30 AM NY PPI is the next inflation checkpoint; Wednesday's 8:30 AM retail sales tests demand. A hotter PPI could keep rate pressure on tech, while a cooler reading could ease it; neither determines NQ direction. Today, follow the saved 9:30ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“10:00 AM window and Tuesday's pre-release red restriction. Nasdaq confirmed Nasdaq-100 membership changes effective before the Dec 21 open; that announcement does not establish flows today."
       },
       "sources": [
         {
@@ -5411,7 +5411,7 @@
           ]
         },
         {
-          "title": "Fed Dec 9, 2:00 PM EST statement: 25 bp hike to 4Ã¢â‚¬â€œ4.25%; verified Dec 14",
+          "title": "Fed Dec 9, 2:00 PM EST statement: 25 bp hike to 4ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“4.25%; verified Dec 14",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
           "asOf": "2026-12-14T14:46:12.9087716+00:00",
           "fields": [
@@ -5437,7 +5437,7 @@
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:52:01+00:00",
+          "asOf": "2026-12-14T20:59:31+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -5457,7 +5457,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:07+00:00",
+          "asOf": "2026-12-14T21:04:43+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -5467,7 +5467,7 @@
         {
           "title": "NQZ26.CME prior RTH range 2026-12-11 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T21:04:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -5483,7 +5483,7 @@
         {
           "title": "NQZ26.CME complete RTH bars; behavior heuristic net/range >=60%; gap versus prior RTH close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcRange",
             "marketType",
@@ -5493,7 +5493,7 @@
         {
           "title": "NQZ26.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -5501,7 +5501,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-11",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -5509,7 +5509,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-11",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -5517,7 +5517,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-11",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -5525,7 +5525,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-11",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -5533,7 +5533,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-11",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -5541,7 +5541,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-11",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -5549,7 +5549,7 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-11",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-14T20:57:00+00:00",
+          "asOf": "2026-12-14T20:59:00+00:00",
           "fields": [
             "mcTSLA"
           ]
@@ -5575,5 +5575,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-14T21:07:12.235161+00:00"
+  "updatedAt": "2026-12-14T21:14:49.480715+00:00"
 }
