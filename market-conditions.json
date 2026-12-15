@@ -5573,7 +5573,67 @@
           ]
         }
       ]
+    },
+    "2026-12-15": {
+      "recordedAt": "2026-12-15T11:07:07.226405+00:00",
+      "values": {
+        "mcVix": 24.18,
+        "mcVixChange": -1.7473,
+        "mcVol": "Stable",
+        "mcDxy": 105.949,
+        "mcDxyChange": 0.03,
+        "mcDollar": "Flat",
+        "mcPriorRange": 757.5,
+        "mcOvernight": 109.25,
+        "mcOvernightRangeMin": 221.5
+      },
+      "sources": [
+        {
+          "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-15T10:52:01+00:00",
+          "fields": [
+            "mcVix",
+            "mcVixChange",
+            "mcVol"
+          ]
+        },
+        {
+          "title": "DX-Y.NYB quote; direction versus prior close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-15T10:57:04+00:00",
+          "fields": [
+            "mcDxy",
+            "mcDxyChange",
+            "mcDollar"
+          ]
+        },
+        {
+          "title": "NQZ26.CME prior RTH range 2026-12-14 (recomputed at observation time)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-15T10:57:00+00:00",
+          "fields": [
+            "mcPriorRange"
+          ]
+        },
+        {
+          "title": "NQZ26.CME 01:59 close minus prior 18:00 open; 02:00 NY boundary, exact endpoints",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-15T06:59:00+00:00",
+          "fields": [
+            "mcOvernight"
+          ]
+        },
+        {
+          "title": "NQZ26.CME 18:00-02:00 NY observed high-low lower bound 1m; high 26196.25 @01:15, low 25974.75 @21:13; 10/480 bars missing, first 18:00",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQZ26.CME?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-15T06:59:00+00:00",
+          "fields": [
+            "mcOvernightRangeMin"
+          ]
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-14T22:37:20.586037+00:00"
+  "updatedAt": "2026-12-15T11:07:07.698314+00:00"
 }
