@@ -5789,39 +5789,56 @@
       ]
     },
     "2026-12-16": {
-      "recordedAt": "2026-12-16T09:32:44.0553903-05:00",
+      "recordedAt": "2026-12-16T14:37:17.048759+00:00",
       "values": {
-        "mcVix": 24.43,
-        "mcVixChange": -3.8189,
+        "mcVix": 24.5,
+        "mcVixChange": -3.5433,
         "mcVol": "Contracting",
-        "mcDxy": 106.323,
-        "mcDxyChange": 0.602,
+        "mcDxy": 106.289,
+        "mcDxyChange": 0.568,
         "mcDollar": "Rising",
-        "mcYieldLevel": 4.873,
-        "mcYieldChangeBp": 3.4,
+        "mcYieldLevel": 4.871,
+        "mcYieldChangeBp": 3.2,
         "mcYields": "Rising",
         "mcMacro": "Headwinds",
-        "mcMacroYieldChangeBp": 3.4,
-        "mcMacroDxyChange": 0.631,
+        "mcMacroYieldChangeBp": 3.2,
+        "mcMacroDxyChange": 0.602,
         "mcPriorRange": 543.0,
         "mcOvernight": 200.25,
         "mcOvernightRangeMin": 551.5,
         "mcDirection": "Up",
-        "mcAAPL": 0.037,
+        "mcAAPL": -0.223,
         "mcMSFT": 0.519,
-        "mcNVDA": 2.34,
-        "mcAMZN": -0.048,
-        "mcGOOGL": 0.568,
-        "mcMETA": 1.285,
-        "mcTSLA": 1.548,
+        "mcNVDA": 1.838,
+        "mcAMZN": -0.335,
+        "mcGOOGL": 0.366,
+        "mcMETA": 1.396,
+        "mcTSLA": 1.622,
         "mcRebalance": "Confirmed",
         "mcComment": "November retail sales were virtually unchanged at $748.7 billion; October was revised to +0.3%. The consumer reading alone does not set NQ direction. Compare yields, the dollar, big-tech participation and price after the print; use saved post-data windows only if the setup confirms. Nasdaq announced index membership changes effective before the Dec 21 open, which do not establish flows today."
       },
       "sources": [
         {
+          "title": "U.S. Census Nov 2026 advance retail sales, released Dec 16 at 8:30 AM ET",
+          "url": "https://www.census.gov/retail/sales.html",
+          "asOf": "2026-12-16T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Nasdaq Dec 11 annual NDX reconstitution announcement, verified Dec 16",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+          "asOf": "2026-12-16T09:32:41.0553903-05:00",
+          "fields": [
+            "mcRebalance",
+            "mcComment"
+          ]
+        },
+        {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:17:01+00:00",
+          "asOf": "2026-12-16T14:22:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -5831,7 +5848,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:17:05+00:00",
+          "asOf": "2026-12-16T14:22:05+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -5841,7 +5858,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:07+00:00",
+          "asOf": "2026-12-16T14:27:13+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -5851,7 +5868,7 @@
         {
           "title": "NQH27.CME prior RTH range 2026-12-15 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -5875,7 +5892,7 @@
         {
           "title": "NQH27.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -5883,7 +5900,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-15",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -5891,7 +5908,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-15",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -5899,7 +5916,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-15",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -5907,7 +5924,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-15",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -5915,7 +5932,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-15",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -5923,7 +5940,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-15",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -5931,7 +5948,7 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-15",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:22:00+00:00",
+          "asOf": "2026-12-16T14:27:00+00:00",
           "fields": [
             "mcTSLA"
           ]
@@ -5939,7 +5956,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield rising, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:16:00+00:00",
+          "asOf": "2026-12-16T14:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
@@ -5948,31 +5965,14 @@
         {
           "title": "Macro heuristic at synchronized minute: yield rising, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T14:16:00+00:00",
+          "asOf": "2026-12-16T14:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
-          ]
-        },
-        {
-          "title": "U.S. Census Nov 2026 advance retail sales, released Dec 16 at 8:30 AM ET",
-          "url": "https://www.census.gov/retail/sales.html",
-          "asOf": "2026-12-16T08:30:00-05:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "Nasdaq Dec 11 annual NDX reconstitution announcement, verified Dec 16",
-          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
-          "asOf": "2026-12-16T09:32:41.0553903-05:00",
-          "fields": [
-            "mcRebalance",
-            "mcComment"
           ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-16T14:32:55.282406+00:00"
+  "updatedAt": "2026-12-16T14:37:17.319908+00:00"
 }
