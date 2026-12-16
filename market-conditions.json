@@ -5789,20 +5789,20 @@
       ]
     },
     "2026-12-16": {
-      "recordedAt": "2026-12-16T22:37:08.508130+00:00",
+      "recordedAt": "2026-12-16T23:57:30.972636+00:00",
       "values": {
         "mcVix": 23.77,
         "mcVixChange": -3.4132,
         "mcVol": "Contracting",
-        "mcDxy": 106.558,
-        "mcDxyChange": 0.837,
-        "mcDollar": "Rising",
+        "mcDxy": 106.586,
+        "mcDxyChange": -0.032,
+        "mcDollar": "Flat",
         "mcYieldLevel": 4.895,
         "mcYieldChangeBp": 5.6,
         "mcYields": "Rising",
-        "mcMacro": "Headwinds",
+        "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": 5.6,
-        "mcMacroDxyChange": 0.897,
+        "mcMacroDxyChange": -0.0,
         "mcPriorRange": 543.0,
         "mcOvernight": 200.25,
         "mcOvernightRangeMin": 551.5,
@@ -5885,7 +5885,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T22:27:04+00:00",
+          "asOf": "2026-12-16T23:04:58+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -5895,7 +5895,7 @@
         {
           "title": "NQH27.CME prior RTH range 2026-12-15 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-16T21:59:00+00:00",
+          "asOf": "2026-12-16T23:47:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -5991,7 +5991,7 @@
           ]
         },
         {
-          "title": "Macro heuristic at synchronized minute: yield rising, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "title": "Macro heuristic at synchronized minute: yield rising, dollar flat; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
           "asOf": "2026-12-16T19:59:00+00:00",
           "fields": [
@@ -6000,7 +6000,7 @@
           ]
         },
         {
-          "title": "Macro heuristic at synchronized minute: yield rising, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "title": "Macro heuristic at synchronized minute: yield rising, dollar flat; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
           "asOf": "2026-12-16T19:59:00+00:00",
           "fields": [
@@ -6011,5 +6011,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16T22:37:08.750645+00:00"
+  "updatedAt": "2026-12-16T23:57:32.001204+00:00"
 }
