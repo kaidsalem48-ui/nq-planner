@@ -2,7 +2,7 @@
 """Collect timestamped public quotes; derive conditions with documented rules."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, time, timezone
+from datetime import date, datetime, timedelta, time, timezone
 import json
 import math
 from pathlib import Path
@@ -14,6 +14,8 @@ from record_market_conditions import record, validate
 HERE = Path(__file__).resolve().parent
 NY = ZoneInfo("America/New_York")
 TECH = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA"]
+QUARTER_CODES = {3: "H", 6: "M", 9: "U", 12: "Z"}
+QUARTER_NAMES = {3: "Mar", 6: "Jun", 9: "Sep", 12: "Dec"}
 
 
 class MarketClosed(Exception):
@@ -25,6 +27,8 @@ def fetch(symbol, interval="1m"):
     result = data["chart"]["result"][0]
     if result["meta"]["symbol"] != symbol:
         raise ValueError("Provider returned another instrument")
+    if symbol.startswith("NQ") and symbol.endswith(".CME"):
+        verify_contract_metadata(symbol, result["meta"])
     q = result["indicators"]["quote"][0]
     bars = {}
     for i, timestamp in enumerate(result.get("timestamp", [])):
@@ -32,6 +36,29 @@ def fetch(symbol, interval="1m"):
         if timestamp % 60 == 0 and all(isinstance(v, (float, int)) and math.isfinite(v) for v in values):
             bars[timestamp] = values
     return {"meta": result["meta"], "bars": bars, "url": url}
+
+
+def verify_contract_metadata(symbol, meta):
+    """Reject a Yahoo chart whose contract label disagrees with its explicit symbol."""
+    code, year = symbol[2], symbol[3:5]
+    month = next((m for m, c in QUARTER_CODES.items() if c == code), None)
+    expected = f"{QUARTER_NAMES[month]} {year}" if month else ""
+    if meta.get("symbol") != symbol or not expected or not str(meta.get("shortName", "")).endswith(expected):
+        raise ValueError("Provider contract metadata does not match " + symbol)
+
+
+def lead_contract(day: date):
+    """Use CME's customary Monday roll, independent of Yahoo's lagging NQ=F label."""
+    year, month = day.year, ((day.month + 2) // 3) * 3
+    first = date(year, month, 1)
+    third_friday = first + timedelta(days=(4 - first.weekday()) % 7 + 14)
+    roll = third_friday - timedelta(days=4)
+    if day >= roll:
+        month += 3
+        if month > 12:
+            year, month = year + 1, 3
+    return f"NQ{QUARTER_CODES[month]}{year % 100:02d}.CME"
+
 
 def instant(day, hour, minute=0):
     return int(datetime.combine(day, time(hour, minute), NY).timestamp())
@@ -232,14 +259,9 @@ def collect():
     if market_closed(local.date(), calendar):
         raise MarketClosed("Market closed on " + local.date().isoformat() +
                            " NY; previous recordings preserved, no quotes collected or published")
-    # Discover the provider's actual front contract, then request explicit-contract bars only.
-    discovery = fetch("NQ=F")
-    import re
-    name = discovery["meta"].get("shortName", "")
-    match = re.search(r"(Mar|Jun|Sep|Dec) (\d{2})$", name)
-    if not match:
-        raise ValueError("Cannot verify front NQ contract from provider metadata")
-    contract = "NQ" + {"Mar": "H", "Jun": "M", "Sep": "U", "Dec": "Z"}[match[1]] + match[2] + ".CME"
+    # CME's customary lead-month roll is the Monday before the third Friday.
+    # NQ=F metadata can remain on the expiring month after that roll; do not use it.
+    contract = lead_contract(local.date())
     symbols = ["^VIX", "^TNX", "DX-Y.NYB", contract] + TECH
     results, failures = {}, []
     def one(symbol):

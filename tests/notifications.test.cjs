@@ -222,6 +222,8 @@ assert.equal(content.activeContract('2026-12-14').symbolExpiry,'2027-03-19');
 assert.equal(content.contractExpiryLabel(content.activeContract('2026-12-14').symbolExpiry),'Exp Mar 19, 2027');
 assert.equal(content.activeContract('2026-12-19').nextRoll,'2027-03-15');
 assert.equal(content.activeContract('2026-06-14').symbolExpiry,'2026-06-18','Use CME’s published holiday-adjusted June expiry');
+assert.equal(content.activeContract('2027-06-13').symbolExpiry,'2027-06-17','Use CME’s published NQM27 expiry ahead of Juneteenth');
+assert.equal(content.activeContract('2027-06-14').symbol,'NQU27','Keep the customary Monday roll before the holiday-adjusted expiry');
 assert.match(content.testSample('roll').message,/December 14/);
 console.log('roll notification tests passed');
 
@@ -255,6 +257,12 @@ for(const sendDay of ['2027-03-13','2027-03-14','2027-03-15']){
   assert.equal(event.id,`${sendDay}:contract-roll:2027-03-19:v1`);
   assert.match(event.message,/NQH27 expires Friday, March 19, 2027 at 9:30 AM New York/);
   assert.match(event.message,/switch to NQM27 when appropriate/);
+}
+for(const sendDay of ['2027-06-11','2027-06-12','2027-06-13']){
+  const event=dispatch.contractRollEvents(ny(sendDay,21*60+5))[0];
+  assert.equal(event.id,`${sendDay}:contract-roll:2027-06-17:v1`);
+  assert.match(event.message,/NQM27 expires Thursday, June 17, 2027 at 9:30 AM New York/);
+  assert.match(event.message,/switch to NQU27 when appropriate/);
 }
 assert.equal(new Date(ny('2027-03-13',21*60+5)).toISOString(),'2027-03-14T02:05:00.000Z');
 assert.equal(new Date(ny('2027-03-14',21*60+5)).toISOString(),'2027-03-15T01:05:00.000Z');

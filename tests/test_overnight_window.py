@@ -2,11 +2,26 @@
 import unittest
 from datetime import datetime, timedelta
 
-from collect_market_conditions import NY, build, instant
+from collect_market_conditions import NY, build, instant, lead_contract, verify_contract_metadata
 from record_market_conditions import validate
 
 
 class OvernightWindowTest(unittest.TestCase):
+    def test_cme_lead_roll_ignores_lagging_continuous_front(self):
+        self.assertEqual(lead_contract(datetime(2026, 12, 13, tzinfo=NY).date()), "NQZ26.CME")
+        self.assertEqual(lead_contract(datetime(2026, 12, 14, tzinfo=NY).date()), "NQH27.CME")
+        self.assertEqual(lead_contract(datetime(2026, 12, 18, tzinfo=NY).date()), "NQH27.CME")
+        self.assertEqual(lead_contract(datetime(2027, 3, 15, tzinfo=NY).date()), "NQM27.CME")
+        # June 2027 expires Thursday for Juneteenth; the customary roll still
+        # occurs Monday June 14, ahead of the third Friday.
+        self.assertEqual(lead_contract(datetime(2027, 6, 13, tzinfo=NY).date()), "NQM27.CME")
+        self.assertEqual(lead_contract(datetime(2027, 6, 14, tzinfo=NY).date()), "NQU27.CME")
+
+    def test_explicit_contract_metadata_must_match(self):
+        verify_contract_metadata("NQH27.CME", {"symbol": "NQH27.CME", "shortName": "Nasdaq 100 Mar 27"})
+        with self.assertRaises(ValueError):
+            verify_contract_metadata("NQH27.CME", {"symbol": "NQH27.CME", "shortName": "Nasdaq 100 Dec 26"})
+
     def test_closed_day_rejects_even_same_day_macro_quotes(self):
         now = datetime(2026, 11, 26, 8, 15, tzinfo=NY)
         stamp = int(now.timestamp()) - 60

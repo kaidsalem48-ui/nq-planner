@@ -15,9 +15,12 @@ From `C:\Users\Sarphik\nq-planner-repo`:
 python collect_market_conditions.py --deploy
 ```
 
-The collector discovers the provider's front NQ contract, then downloads that
-explicit contract's bars (never continuous-contract bars for session comparisons),
-VIX, the 10-year yield index, DXY and the seven tech stocks. It validates all
+The collector selects CME's customary lead NQ contract by the Monday roll before
+each quarterly third Friday, then downloads that explicit contract's bars (never
+continuous-contract bars for session comparisons). It checks that the provider
+returns the requested symbol and matching contract month and year. Yahoo's
+`NQ=F` front label can lag the CME roll and is not used for contract selection.
+It also collects VIX, the 10-year yield index, DXY and the seven tech stocks. It validates all
 measurements, preserves existing same-day fields on partial updates with their
 original source times, retains dated history and publishes using the existing
 Vercel sign-in. No credentials, account data or private notes belong in the archive.

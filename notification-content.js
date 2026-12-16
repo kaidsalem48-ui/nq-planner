@@ -71,8 +71,12 @@
   const fullDate=day=>new Date(day+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
   const contractExpiryLabel=day=>`Exp ${new Date(day+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}`;
   function quarterDates(year,month){
-    // CME's published 2026 June schedule expires Thursday ahead of Juneteenth.
+    // CME's published NQ futures calendar moves these June expiries to
+    // Thursday ahead of the observed Juneteenth holiday. The customary
+    // Monday roll stays on the Monday before the third Friday.
+    // https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100/calendar
     if(year===2026&&month===6)return {expiry:'2026-06-18',roll:'2026-06-15'};
+    if(year===2027&&month===6)return {expiry:'2027-06-17',roll:'2027-06-14'};
     const first=new Date(Date.UTC(year,month-1,1)),fri=1+((5-first.getUTCDay()+7)%7)+14;
     const expiry=`${year}-${String(month).padStart(2,'0')}-${String(fri).padStart(2,'0')}`;
     return {expiry,roll:addDays(expiry,-4)};

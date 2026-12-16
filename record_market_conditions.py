@@ -8,6 +8,7 @@ import argparse
 from datetime import datetime, timezone, date
 import json
 import math
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -44,6 +45,16 @@ ENUMS = {"mcOvernightType": {"Trend up", "Trend down", "Reversal", "Balanced"},
          "mcLondonTook": {"both", "high", "low", "none"}}
 TEXT = {"mcGammaSource", "mcComment", "mcLondonThrough"}
 NONNEGATIVE = {"mcGammaFlip", "mcVix", "mcOvernightRange", "mcOvernightRangeMin", "mcOvernightOpen", "mcOvernightHigh", "mcOvernightLow", "mcOvernightClose", "mcOvernightHighMin", "mcOvernightLowMin", "mcRange", "mcPriorRange", "mcDxy", "mcYieldLevel"}
+NQ_CONTRACT = re.compile(r"/(NQ[HMUZ]\d{2}\.CME)(?:\?|$)")
+NQ_DEPENDENT = {
+    "mcPriorRange", "mcOvernightSoFar", "mcOvernight", "mcOvernightRange",
+    "mcOvernightRangeMin", "mcOvernightType", "mcOvernightOpen", "mcOvernightHigh",
+    "mcOvernightLow", "mcOvernightClose", "mcOvernightHighMin", "mcOvernightLowMin",
+    "mcLondonHigh", "mcLondonLow", "mcLondonAsiaHigh", "mcLondonAsiaLow",
+    "mcLondonTook", "mcLondonThrough", "marketGapPoints", "mcRange",
+    "marketType", "mcDirection", "mcAAPL", "mcMSFT", "mcNVDA", "mcAMZN",
+    "mcGOOGL", "mcMETA", "mcTSLA",
+}
 
 
 def instant(value):
@@ -124,6 +135,33 @@ def download(name):
         return response.read()
 
 
+def nq_contracts(entry):
+    return {match.group(1) for source in entry.get("sources", [])
+            if (match := NQ_CONTRACT.search(source.get("url", "")))}
+
+
+def merge_same_day(existing, entry, day):
+    incoming = set(entry["values"])
+    retired = {"mcOvernightSoFar"} if "mcOvernight" in incoming else set()
+    if "mcOvernightRange" in incoming:
+        retired.add("mcOvernightRangeMin")
+    old_contracts, new_contracts = nq_contracts(existing), nq_contracts(entry)
+    if new_contracts and old_contracts - new_contracts:
+        # A quote provider can keep its continuous front ticker on the expiring
+        # contract after CME's customary roll. Never merge the old contract's
+        # session values or synchronized tech sample with the new one.
+        retired.update(NQ_DEPENDENT)
+    retained_sources = []
+    for source in existing.get("sources", []):
+        fields = [key for key in source["fields"] if key not in incoming | retired]
+        if fields:
+            retained_sources.append({**source, "fields": fields})
+    entry["values"] = {**{key: value for key, value in existing.get("values", {}).items() if key not in retired}, **entry["values"]}
+    entry["sources"] = retained_sources + entry["sources"]
+    validate({"date": day, **entry})
+    return entry
+
+
 def record(snapshot, deploy=False):
     day, entry = validate(snapshot)
     if deploy:
@@ -153,18 +191,7 @@ def record(snapshot, deploy=False):
     if existing and instant(existing["recordedAt"]) > instant(entry["recordedAt"]):
         raise ValueError("Refusing to replace a newer daily record")
     if existing:
-        incoming = set(entry["values"])
-        retired = {"mcOvernightSoFar"} if "mcOvernight" in incoming else set()
-        if "mcOvernightRange" in incoming:
-            retired.add("mcOvernightRangeMin")
-        retained_sources = []
-        for source in existing.get("sources", []):
-            fields = [key for key in source["fields"] if key not in incoming | retired]
-            if fields:
-                retained_sources.append({**source, "fields": fields})
-        entry["values"] = {**{key: value for key, value in existing.get("values", {}).items() if key not in retired}, **entry["values"]}
-        entry["sources"] = retained_sources + entry["sources"]
-        validate({"date": day, **entry})
+        entry = merge_same_day(existing, entry, day)
     archive["days"][day] = entry
     archive["updatedAt"] = datetime.now(timezone.utc).isoformat()
     serialized = json.dumps(archive, indent=2, ensure_ascii=False) + "\n"
