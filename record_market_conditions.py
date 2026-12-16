@@ -162,6 +162,24 @@ def merge_same_day(existing, entry, day):
     return entry
 
 
+def check_archive_text_bounds(archive):
+    """Refuse to republish corrupted historical prose or source labels."""
+    for day, entry in archive.get("days", {}).items():
+        comment = entry.get("values", {}).get("mcComment")
+        if comment is not None and (not isinstance(comment, str) or len(comment) > 3000):
+            raise ValueError(f"{day}: archived mcComment exceeds the supported text limit")
+        for source in entry.get("sources", []):
+            title = source.get("title")
+            if not isinstance(title, str) or len(title) > 180:
+                raise ValueError(f"{day}: archived source title exceeds the supported text limit")
+
+
+def load_archive(path=ARCHIVE):
+    # Windows' locale encoding can silently turn UTF-8 punctuation into
+    # mojibake. Re-serializing that text on each run expands it exponentially.
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"version": 1, "days": {}}
+
+
 def record(snapshot, deploy=False):
     day, entry = validate(snapshot)
     if deploy:
@@ -175,7 +193,7 @@ def record(snapshot, deploy=False):
             raise RuntimeError("Tracked Git changes exist; refusing to deploy over another task's work")
         subprocess.run(["git", "fetch", "origin", "main"], cwd=HERE, check=True)
         subprocess.run(["git", "merge", "--ff-only", "origin/main"], cwd=HERE, check=True)
-    archive = json.loads(ARCHIVE.read_text()) if ARCHIVE.exists() else {"version": 1, "days": {}}
+    archive = load_archive()
     # Prefer live history when available, preserving local records if a prior deploy failed.
     try:
         live = json.loads(download("market-conditions.json"))
@@ -193,6 +211,7 @@ def record(snapshot, deploy=False):
     if existing:
         entry = merge_same_day(existing, entry, day)
     archive["days"][day] = entry
+    check_archive_text_bounds(archive)
     archive["updatedAt"] = datetime.now(timezone.utc).isoformat()
     serialized = json.dumps(archive, indent=2, ensure_ascii=False) + "\n"
     temp = ARCHIVE.with_suffix(".json.tmp")
