@@ -6011,7 +6011,7 @@
       ]
     },
     "2026-12-17": {
-      "recordedAt": "2026-12-17T15:18:03.200426+00:00",
+      "recordedAt": "2026-12-17T15:18:52.6729846Z",
       "values": {
         "mcVix": 21.34,
         "mcVixChange": -10.223,
@@ -6036,7 +6036,7 @@
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": 8.4,
         "mcMacroDxyChange": -0.239,
-        "mcComment": "At 8:30 NY, initial claims fell to 181K, November housing starts and permits fell to 1.191M annualized, Philly Fed activity eased to 2.3, and import prices rose 0.8%. Growth and inflation signals are mixed. Watch yields, the dollar and NQ to see which response holds; pending home sales are due at 10:00 NY. Follow saved release windows. Nasdaq-100 membership changes were announced Dec 11 for Dec 21; no flow is observed today.",
+        "mcComment": "At 8:30 NY, initial claims fell to 181K, November housing starts and permits fell to 1.191M annualized, Philly Fed activity eased to 2.3, and import prices rose 0.8%. Pending home sales then fell 0.6% at 10:00. Growth and inflation signals remain mixed. Watch yields, the dollar and NQ for a sustained response, and follow saved windows. Nasdaq-100 membership changes were announced Dec 11 for Dec 21; no flow is observed today.",
         "mcRebalance": "Confirmed",
         "mcRange": 385.0,
         "marketType": "Trend up",
@@ -6044,52 +6044,11 @@
       },
       "sources": [
         {
-          "title": "DOL Dec 17 weekly claims release, 8:30 NY",
-          "url": "https://www.dol.gov/ui/data.pdf",
-          "asOf": "2026-12-17T08:30:00-05:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "Census Dec 17 November housing starts and permits, 8:30 NY",
-          "url": "https://www.census.gov/construction/nrc/current/index.html",
-          "asOf": "2026-12-17T08:30:00-05:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "Philadelphia Fed December manufacturing survey, 8:30 NY",
-          "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12",
-          "asOf": "2026-12-17T08:30:00-05:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "BLS Dec 17 November import prices, 8:30 NY",
-          "url": "https://www.bls.gov/news.release/ximpim.nr0.htm",
-          "asOf": "2026-12-17T08:30:00-05:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "NAR pending home sales release schedule, checked Dec 17",
-          "url": "https://www.nar.realtor/research-and-statistics/housing-statistics/pending-home-sales",
-          "asOf": "2026-12-17T14:26:47.5838732Z",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
           "title": "Nasdaq Dec 11 annual reconstitution announcement, effective Dec 21; checked Dec 17, no flow inferred",
           "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
           "asOf": "2026-12-17T14:26:47.5838732Z",
           "fields": [
-            "mcRebalance",
-            "mcComment"
+            "mcRebalance"
           ]
         },
         {
@@ -6237,9 +6196,57 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "DOL Dec 17 weekly claims release, 8:30 NY",
+          "url": "https://www.dol.gov/ui/data.pdf",
+          "asOf": "2026-12-17T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Census Dec 17 November housing starts and permits, 8:30 NY",
+          "url": "https://www.census.gov/construction/nrc/current/index.html",
+          "asOf": "2026-12-17T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Philadelphia Fed December manufacturing survey, 8:30 NY",
+          "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12",
+          "asOf": "2026-12-17T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "BLS Dec 17 November import prices, 8:30 NY",
+          "url": "https://www.bls.gov/news.release/ximpim.nr0.htm",
+          "asOf": "2026-12-17T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "NAR Dec 17 November pending home sales release, 10:00 NY",
+          "url": "https://www.nar.realtor/research-and-statistics/housing-statistics/pending-home-sales",
+          "asOf": "2026-12-17T10:00:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Nasdaq Dec 11 annual reconstitution announcement, effective Dec 21; checked Dec 17, no flow inferred",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+          "asOf": "2026-12-17T14:26:47.5838732Z",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-17T15:18:04.230298+00:00"
+  "updatedAt": "2026-12-17T15:18:57.145230+00:00"
 }
