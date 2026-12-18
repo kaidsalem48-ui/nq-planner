@@ -6256,7 +6256,7 @@
       ]
     },
     "2026-12-18": {
-      "recordedAt": "2026-12-18T14:28:18.712761+00:00",
+      "recordedAt": "2026-12-18T14:29:39.1105440Z",
       "values": {
         "mcVix": 20.33,
         "mcVixChange": -0.2453,
@@ -6280,7 +6280,9 @@
         "mcYields": "Rising",
         "mcMacro": "Headwinds",
         "mcMacroYieldChangeBp": 1.4,
-        "mcMacroDxyChange": 0.272
+        "mcMacroDxyChange": 0.272,
+        "mcComment": "At 8:30 NY, the Q3 current-account deficit widened to $361.4B from $260.0B, chiefly from a larger goods deficit. The backward-looking print does not set NQ direction. Final Michigan sentiment is due at 10:00 NY; compare yields, the dollar and big-tech participation to judge the response, then follow saved release and expiry windows. Nasdaq-100 membership changes take effect Dec 21, with no observed flows today.",
+        "mcRebalance": "Confirmed"
       },
       "sources": [
         {
@@ -6418,9 +6420,34 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "BEA Dec 18 Q3 international transactions, released 8:30 NY",
+          "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+          "asOf": "2026-12-18T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Michigan Dec 18 final sentiment release schedule, checked today",
+          "url": "https://www.sca.isr.umich.edu/",
+          "asOf": "2026-12-18T14:29:39.1105440Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Nasdaq Dec 11 annual reconstitution announcement, Dec 21 effective; checked Dec 18, no flow inferred",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+          "asOf": "2026-12-18T14:29:39.1105440Z",
+          "fields": [
+            "mcRebalance",
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-18T14:28:20.395568+00:00"
+  "updatedAt": "2026-12-18T14:29:43.303980+00:00"
 }
