@@ -6477,7 +6477,7 @@
       ]
     },
     "2026-12-21": {
-      "recordedAt": "2026-12-21T14:28:34.236924+00:00",
+      "recordedAt": "2026-12-21T14:29:31.9336140Z",
       "values": {
         "mcVix": 17.38,
         "mcVixChange": -0.0575,
@@ -6500,7 +6500,9 @@
         "mcYields": "Rising",
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": 4.1,
-        "mcMacroDxyChange": -0.167
+        "mcMacroDxyChange": -0.167,
+        "mcComment": "Nasdaq-100 membership changes announced Dec 11 are scheduled for before today's open. The announcement confirms a membership change, not observed index flows or NQ direction. Today's macro calendar is light; New York Fed labor expectations are due at 11:00 NY. Consumer confidence Tuesday and GDP/PCE Wednesday at 8:30 are the next larger catalysts. Watch yields, the dollar, big tech and price for confirmation, then follow saved windows.",
+        "mcRebalance": "Confirmed"
       },
       "sources": [
         {
@@ -6630,9 +6632,26 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "Nasdaq Dec 11 annual reconstitution announcement, effective before Dec 21 open; checked Dec 21, no flow inferred",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+          "asOf": "2026-12-21T14:29:31.9336140Z",
+          "fields": [
+            "mcRebalance",
+            "mcComment"
+          ]
+        },
+        {
+          "title": "New York Fed December 2026 economic calendar, checked Dec 21",
+          "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
+          "asOf": "2026-12-21T14:29:31.9336140Z",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-21T14:28:35.500793+00:00"
+  "updatedAt": "2026-12-21T14:29:35.993195+00:00"
 }
