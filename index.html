@@ -496,6 +496,7 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
 .conditions-page .conditions-days button[aria-pressed=true],#conditions-toggle[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .conditions-page .condition-evaluations{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
 @media(max-width:639px){.navrow #outlook-toggle{grid-column:1 / 3}.navrow #today{grid-column:3}.navrow .list-updates{grid-column:1 / -1;grid-row:2;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.list-updates #lst,.list-updates #conditions-toggle{width:100%;white-space:nowrap}.list-updates .updates-toggle{grid-column:1 / -1;justify-content:center}.navrow .nav-arrows{grid-row:3}.navrow .title{grid-row:3}.list-updates .update-label{display:inline}}
+#market-updates[popover]{inset:auto;right:auto;bottom:auto;margin:0}
 </style>
 </head>
 <body>
@@ -957,7 +958,20 @@ details.condition-notice[open]>summary:after{transform:rotate(-135deg);margin-to
     renderDeviceAlertSettings();
     if(!DATA)return;const items=conditionUpdates(),unread=conditionEngine.unread(items,seenUpdates),danger=items.some(i=>i.severity==='danger'),button=$('updates-toggle');
     button.classList.toggle('has-unread',unread.length>0);button.classList.toggle('has-danger',danger);button.setAttribute('aria-expanded',String(updatesOpen));button.setAttribute('aria-label',`Updates: ${unread.length} unread${danger?', high-risk condition present':''}`);
-    $('update-count').hidden=!unread.length;$('update-count').textContent=String(unread.length);$('market-updates').hidden=!updatesOpen;positionUpdates();
+    $('update-count').hidden=!unread.length;$('update-count').textContent=String(unread.length);
+    const notificationPanel=$('market-updates');
+    if(updatesOpen){
+      notificationPanel.hidden=false;
+      // Native top layer escapes clipped sidebar/main-panel stacking contexts.
+      if(typeof notificationPanel.showPopover==='function'){
+        notificationPanel.setAttribute('popover','manual');
+        if(!notificationPanel.matches(':popover-open'))try{notificationPanel.showPopover();}catch{}
+      }
+    }else{
+      if(typeof notificationPanel.hidePopover==='function'&&notificationPanel.matches(':popover-open'))try{notificationPanel.hidePopover();}catch{}
+      notificationPanel.hidden=true;
+    }
+    positionUpdates();
     const ids=unread.map(i=>i.id).join('|');if(ids!==lastUnread){$('updates-live').textContent=unread.length?`${unread.length} unread updates. ${unread[0].title}.`:'';lastUnread=ids;}
     const updateTime=item=>item?.updatedAt&&Number.isFinite(Date.parse(item.updatedAt))?new Date(item.updatedAt).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}):null;
     const activeIndex=items.findIndex(item=>item.id===selectedUpdate);
