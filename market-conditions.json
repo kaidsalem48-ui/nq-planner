@@ -6477,32 +6477,35 @@
       ]
     },
     "2026-12-21": {
-      "recordedAt": "2026-12-21T14:37:15.598192+00:00",
+      "recordedAt": "2026-12-21T15:07:14.527709+00:00",
       "values": {
-        "mcVix": 17.31,
-        "mcVixChange": -0.46,
+        "mcVix": 17.55,
+        "mcVixChange": 0.9201,
         "mcVol": "Stable",
-        "mcDxy": 106.131,
-        "mcDxyChange": -0.161,
+        "mcDxy": 106.051,
+        "mcDxyChange": -0.241,
         "mcDollar": "Falling",
         "mcPriorRange": 617.0,
         "mcOvernightRangeMin": 305.25,
-        "mcDirection": "Up",
-        "mcAAPL": -0.095,
-        "mcMSFT": 1.646,
-        "mcNVDA": 2.521,
-        "mcAMZN": 1.373,
-        "mcGOOGL": 4.234,
-        "mcMETA": 1.941,
-        "mcTSLA": 1.589,
-        "mcYieldLevel": 5.028,
-        "mcYieldChangeBp": 4.9,
+        "mcDirection": "Down",
+        "mcAAPL": 0.518,
+        "mcMSFT": 2.176,
+        "mcNVDA": -0.184,
+        "mcAMZN": 1.696,
+        "mcGOOGL": 3.64,
+        "mcMETA": 2.656,
+        "mcTSLA": 0.159,
+        "mcYieldLevel": 5.011,
+        "mcYieldChangeBp": 3.2,
         "mcYields": "Rising",
         "mcMacro": "Mixed",
-        "mcMacroYieldChangeBp": 4.9,
-        "mcMacroDxyChange": -0.169,
+        "mcMacroYieldChangeBp": 3.2,
+        "mcMacroDxyChange": -0.199,
         "mcComment": "Nasdaq-100 membership changes announced Dec 11 are scheduled for before today's open. The announcement confirms a membership change, not observed index flows or NQ direction. Today's macro calendar is light; New York Fed labor expectations are due at 11:00 NY. Consumer confidence Tuesday and GDP/PCE Wednesday at 8:30 are the next larger catalysts. Watch yields, the dollar, big tech and price for confirmation, then follow saved windows.",
-        "mcRebalance": "Confirmed"
+        "mcRebalance": "Confirmed",
+        "mcRange": 324.25,
+        "marketType": "Trend down",
+        "marketGapPoints": 134.0
       },
       "sources": [
         {
@@ -6525,7 +6528,7 @@
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:22:01+00:00",
+          "asOf": "2026-12-21T14:52:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -6535,7 +6538,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:22:12+00:00",
+          "asOf": "2026-12-21T14:52:12+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -6545,7 +6548,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:12+00:00",
+          "asOf": "2026-12-21T14:57:12+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -6555,7 +6558,7 @@
         {
           "title": "NQH27.CME prior RTH range 2026-12-18 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -6569,9 +6572,19 @@
           ]
         },
         {
+          "title": "NQH27.CME complete RTH bars; behavior heuristic net/range >=60%; gap versus prior RTH close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-21T14:57:00+00:00",
+          "fields": [
+            "mcRange",
+            "marketType",
+            "marketGapPoints"
+          ]
+        },
+        {
           "title": "NQH27.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -6579,7 +6592,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-18",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -6587,7 +6600,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-18",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -6595,7 +6608,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-18",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -6603,7 +6616,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-18",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -6611,7 +6624,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-18",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -6619,7 +6632,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-18",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -6627,7 +6640,7 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-18",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:27:00+00:00",
+          "asOf": "2026-12-21T14:57:00+00:00",
           "fields": [
             "mcTSLA"
           ]
@@ -6635,7 +6648,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield rising, dollar falling; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:21:00+00:00",
+          "asOf": "2026-12-21T14:51:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
@@ -6644,7 +6657,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield rising, dollar falling; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-21T14:21:00+00:00",
+          "asOf": "2026-12-21T14:51:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
@@ -6653,5 +6666,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-21T14:37:15.703370+00:00"
+  "updatedAt": "2026-12-21T15:07:14.576280+00:00"
 }
