@@ -6681,41 +6681,57 @@
       ]
     },
     "2026-12-22": {
-      "recordedAt": "2026-12-22T18:29:03.7782844Z",
+      "recordedAt": "2026-12-22T18:37:07.159736+00:00",
       "values": {
-        "mcVix": 17.54,
-        "mcVixChange": 0.8626,
+        "mcVix": 17.53,
+        "mcVixChange": 0.8051,
         "mcVol": "Stable",
-        "mcDxy": 106.117,
-        "mcDxyChange": -0.039,
+        "mcDxy": 106.107,
+        "mcDxyChange": -0.049,
         "mcDollar": "Flat",
         "mcPriorRange": 360.0,
         "mcOvernight": -181.0,
         "mcOvernightRangeMin": 293.75,
         "mcDirection": "Down",
-        "mcAAPL": -0.152,
-        "mcMSFT": -0.283,
-        "mcNVDA": -4.782,
-        "mcAMZN": 0.612,
-        "mcGOOGL": -0.6,
-        "mcMETA": 1.524,
-        "mcTSLA": -0.358,
-        "mcYieldLevel": 5.007,
-        "mcYieldChangeBp": -0.3,
+        "mcAAPL": -0.064,
+        "mcMSFT": -0.221,
+        "mcNVDA": -4.647,
+        "mcAMZN": 0.737,
+        "mcGOOGL": -0.538,
+        "mcMETA": 1.499,
+        "mcTSLA": -0.202,
+        "mcYieldLevel": 5.013,
+        "mcYieldChangeBp": 0.3,
         "mcYields": "Flat",
         "mcMacro": "Mixed",
-        "mcMacroYieldChangeBp": -0.3,
-        "mcMacroDxyChange": -0.041,
+        "mcMacroYieldChangeBp": 0.1,
+        "mcMacroDxyChange": -0.046,
         "mcRange": 283.75,
-        "marketType": "Trend down",
+        "marketType": "Range",
         "marketGapPoints": -325.0,
         "mcComment": "Consumer confidence fell to 92.2 from 102.4 in December, reversing much of the November gain. Wednesday at 8:30 AM New York brings the Q3 GDP third estimate, November PCE and income, and durable goods. These releases could shift the growth and inflation outlook; softer confidence alone does not establish NQ direction. Follow saved news restrictions and wait for clear price action in eligible windows."
       },
       "sources": [
         {
+          "title": "The Conference Board December 2026 Consumer Confidence release",
+          "url": "https://www.conference-board.org/topics/consumer-confidence/",
+          "asOf": "2026-12-22T10:00:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "New York Fed December 2026 economic indicators calendar",
+          "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
+          "asOf": "2026-12-22T18:29:03.7782844Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:11:31+00:00",
+          "asOf": "2026-12-22T18:22:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -6725,7 +6741,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:11:34+00:00",
+          "asOf": "2026-12-22T18:22:04+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -6735,7 +6751,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:38+00:00",
+          "asOf": "2026-12-22T18:27:04+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -6745,7 +6761,7 @@
         {
           "title": "NQH27.CME prior RTH range 2026-12-21 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -6769,7 +6785,7 @@
         {
           "title": "NQH27.CME complete RTH bars; behavior heuristic net/range >=60%; gap versus prior RTH close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcRange",
             "marketType",
@@ -6779,7 +6795,7 @@
         {
           "title": "NQH27.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -6787,7 +6803,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-21",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -6795,7 +6811,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-21",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -6803,7 +6819,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-21",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -6811,7 +6827,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-21",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -6819,7 +6835,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-21",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -6827,7 +6843,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-21",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -6835,7 +6851,7 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-21",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:16:00+00:00",
+          "asOf": "2026-12-22T18:27:00+00:00",
           "fields": [
             "mcTSLA"
           ]
@@ -6843,7 +6859,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield flat, dollar flat; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:10:00+00:00",
+          "asOf": "2026-12-22T18:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
@@ -6852,30 +6868,14 @@
         {
           "title": "Macro heuristic at synchronized minute: yield flat, dollar flat; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-22T18:10:00+00:00",
+          "asOf": "2026-12-22T18:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
-          ]
-        },
-        {
-          "title": "The Conference Board December 2026 Consumer Confidence release",
-          "url": "https://www.conference-board.org/topics/consumer-confidence/",
-          "asOf": "2026-12-22T10:00:00-05:00",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "New York Fed December 2026 economic indicators calendar",
-          "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
-          "asOf": "2026-12-22T18:29:03.7782844Z",
-          "fields": [
-            "mcComment"
           ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-22T18:29:07.491151+00:00"
+  "updatedAt": "2026-12-22T18:37:07.297910+00:00"
 }
