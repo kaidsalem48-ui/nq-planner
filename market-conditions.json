@@ -6877,7 +6877,7 @@
       ]
     },
     "2026-12-23": {
-      "recordedAt": "2026-12-23T18:13:07.508546+00:00",
+      "recordedAt": "2026-12-23T18:13:59.6902543Z",
       "values": {
         "mcVix": 16.22,
         "mcVixChange": -6.513,
@@ -6904,7 +6904,8 @@
         "mcMacroDxyChange": 0.226,
         "mcRange": 329.0,
         "marketType": "Trend up",
-        "marketGapPoints": -53.75
+        "marketGapPoints": -53.75,
+        "mcComment": "The 8:30 AM New York releases gave a mixed growth and inflation picture: November PCE prices rose 0.1% month over month, core PCE 0.2%, while spending rose 0.4%. Third-quarter GDP held at 4.3% annualized; November durable-goods orders fell 1.6%. Softer monthly inflation and factory orders alongside firm spending and earlier growth do not establish NQ direction. The release window has passed; follow the saved news restrictions and wait for clear price action in eligible windows."
       },
       "sources": [
         {
@@ -7052,9 +7053,33 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "BEA November 2026 Personal Income and Outlays release",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "asOf": "2026-12-23T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "BEA Q3 2026 GDP third estimate",
+          "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+          "asOf": "2026-12-23T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Census November 2026 advance durable goods release",
+          "url": "https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf",
+          "asOf": "2026-12-23T08:30:00-05:00",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-23T18:13:08.777776+00:00"
+  "updatedAt": "2026-12-23T18:14:04.218619+00:00"
 }
