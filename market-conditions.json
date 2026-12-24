@@ -7081,7 +7081,7 @@
       ]
     },
     "2026-12-24": {
-      "recordedAt": "2026-12-24T17:03:25.180370+00:00",
+      "recordedAt": "2026-12-24T17:04:21.1903354Z",
       "values": {
         "mcVix": 14.97,
         "mcVixChange": -4.5281,
@@ -7106,7 +7106,8 @@
         "mcTSLA": 0.18,
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": -0.0,
-        "mcMacroDxyChange": -0.269
+        "mcMacroDxyChange": -0.269,
+        "mcComment": "Christmas Eve has a 1:00 PM New York Nasdaq cash close, and Christmas Day is closed. This shortened session can be thin and uneven. Follow the saved half-day restrictions and wait for a clean setup in an eligible window."
       },
       "sources": [
         {
@@ -7238,9 +7239,17 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "Nasdaq 2026 U.S. stock market holiday schedule",
+          "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+          "asOf": "2026-12-24T17:04:21.1903354Z",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-24T17:03:26.362974+00:00"
+  "updatedAt": "2026-12-24T17:04:25.769637+00:00"
 }
