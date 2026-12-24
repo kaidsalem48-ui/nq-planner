@@ -7081,7 +7081,7 @@
       ]
     },
     "2026-12-24": {
-      "recordedAt": "2026-12-24T21:37:03.042701+00:00",
+      "recordedAt": "2026-12-24T22:07:09.669780+00:00",
       "values": {
         "mcVix": 14.82,
         "mcVixChange": -5.4847,
@@ -7141,7 +7141,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T21:27:00+00:00",
+          "asOf": "2026-12-24T21:57:07+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -7251,5 +7251,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-24T21:37:03.275203+00:00"
+  "updatedAt": "2026-12-24T22:07:09.957039+00:00"
 }
