@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-24",
  "sources": [
   "Forex Factory calendar, weeks of Dec 14, Dec 21, Dec 28 2026 and Jan 4 2027 (forexfactory.com/calendar)",
   "Federal Reserve December 2026 events calendar: https://www.federalreserve.gov/newsevents/2026-december.htm",
@@ -7,7 +7,8 @@
   "BLS 2027 release schedule: https://www.bls.gov/schedule/2027/home.htm",
   "University of Michigan Surveys of Consumers release schedule: https://www.sca.isr.umich.edu/",
   "CME Group customary equity-index roll dates: https://www.cmegroup.com/trading/equity-index/rolldates.html",
-  "financecalendar.com ISM Manufacturing PMI January 2027"
+  "financecalendar.com ISM Manufacturing PMI January 2027",
+  "U.S. Department of Labor Dec 23, 2026 weekly claims release: https://www.dol.gov/ui/data.pdf"
  ],
  "days": [
   {
@@ -5189,6 +5190,11 @@
      "impact": "red"
     },
     {
+     "time": "8:30",
+     "name": "Jobless Claims",
+     "impact": "orange"
+    },
+    {
      "time": "10:00",
      "name": "New Home Sales",
      "impact": "orange"
@@ -5199,6 +5205,11 @@
      "8:30",
      "GDP\u00b7PCE",
      "news"
+    ],
+    [
+     "8:30",
+     "Claims",
+     "minor"
     ],
     [
      "10:00",
@@ -5284,20 +5295,8 @@
   },
   {
    "date": "2026-12-24",
-   "news": [
-    {
-     "time": "8:30",
-     "name": "Jobless Claims",
-     "impact": "orange"
-    }
-   ],
-   "marks": [
-    [
-     "8:30",
-     "Claims",
-     "minor"
-    ]
-   ],
+   "news": [],
+   "marks": [],
    "holiday": "Christmas Eve (half day)",
    "holidayType": "half",
    "asia": [

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "range": ["2026-10-01", "2027-02-28"],
   "sources": [
     "Forex Factory calendar, weeks of Dec 14, Dec 21, Dec 28 2026 and Jan 4 2027 (forexfactory.com/calendar)",
@@ -8,7 +8,8 @@
     "BLS 2027 release schedule: https://www.bls.gov/schedule/2027/home.htm",
     "University of Michigan Surveys of Consumers release schedule: https://www.sca.isr.umich.edu/",
     "CME Group customary equity-index roll dates: https://www.cmegroup.com/trading/equity-index/rolldates.html",
-    "financecalendar.com ISM Manufacturing PMI January 2027"
+    "financecalendar.com ISM Manufacturing PMI January 2027",
+    "U.S. Department of Labor Dec 23, 2026 weekly claims release: https://www.dol.gov/ui/data.pdf"
   ],
   "holidays": {
     "2026-10-12": {"type": "bank", "name": "Columbus Day"},
@@ -91,8 +92,8 @@
     {"date": "2026-12-18", "time": "10:00", "name": "UMich Sentiment (final)", "short": "UMich", "impact": "red", "kind": "data"},
     {"date": "2026-12-22", "time": "10:00", "name": "Consumer Confidence", "short": "Conf.", "impact": "red", "kind": "data"},
     {"date": "2026-12-23", "time": "8:30", "name": "GDP (3rd) + Core PCE + Durables", "short": "GDP·PCE", "impact": "red", "kind": "data"},
+    {"date": "2026-12-23", "time": "8:30", "name": "Jobless Claims", "short": "Claims", "impact": "orange", "kind": "data"},
     {"date": "2026-12-23", "time": "10:00", "name": "New Home Sales", "short": "Home sales", "impact": "orange", "kind": "data"},
-    {"date": "2026-12-24", "time": "8:30", "name": "Jobless Claims", "short": "Claims", "impact": "orange", "kind": "data"},
     {"date": "2026-12-28", "time": "8:30", "name": "Advance Economic Indicators (goods trade + inventories)", "short": "Adv indicators", "impact": "orange", "kind": "data"},
     {"date": "2026-12-30", "time": "9:45", "name": "Chicago PMI", "short": "Chi PMI", "impact": "orange", "kind": "data"},
     {"date": "2026-12-30", "time": "14:00", "name": "FOMC Minutes", "short": "Minutes", "impact": "red", "kind": "minutes"},
