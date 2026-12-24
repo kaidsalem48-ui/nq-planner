@@ -7081,16 +7081,16 @@
       ]
     },
     "2026-12-24": {
-      "recordedAt": "2026-12-24T18:07:08.742149+00:00",
+      "recordedAt": "2026-12-24T18:37:20.920264+00:00",
       "values": {
-        "mcVix": 14.93,
-        "mcVixChange": -4.7832,
+        "mcVix": 14.82,
+        "mcVixChange": -5.4847,
         "mcVol": "Contracting",
-        "mcDxy": 106.069,
-        "mcDxyChange": -0.296,
+        "mcDxy": 106.064,
+        "mcDxyChange": -0.301,
         "mcDollar": "Falling",
-        "mcYieldLevel": 5.032,
-        "mcYieldChangeBp": 0.4,
+        "mcYieldLevel": 5.028,
+        "mcYieldChangeBp": 0.0,
         "mcYields": "Flat",
         "mcPriorRange": 464.75,
         "mcRange": 204.25,
@@ -7105,8 +7105,8 @@
         "mcMETA": 1.028,
         "mcTSLA": -0.15,
         "mcMacro": "Mixed",
-        "mcMacroYieldChangeBp": 0.4,
-        "mcMacroDxyChange": -0.298,
+        "mcMacroYieldChangeBp": 0.2,
+        "mcMacroDxyChange": -0.312,
         "mcComment": "Christmas Eve has a 1:00 PM New York Nasdaq cash close, and Christmas Day is closed. This shortened session can be thin and uneven. Follow the saved half-day restrictions and wait for a clean setup in an eligible window."
       },
       "sources": [
@@ -7121,7 +7121,7 @@
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T17:52:01+00:00",
+          "asOf": "2026-12-24T18:15:00+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -7131,7 +7131,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T17:52:04+00:00",
+          "asOf": "2026-12-24T18:22:14+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -7141,7 +7141,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T17:57:05+00:00",
+          "asOf": "2026-12-24T18:27:17+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -7233,7 +7233,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield flat, dollar falling; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T17:51:00+00:00",
+          "asOf": "2026-12-24T18:00:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
@@ -7242,7 +7242,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield flat, dollar falling; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T17:51:00+00:00",
+          "asOf": "2026-12-24T18:00:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
@@ -7251,5 +7251,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-24T18:07:08.994418+00:00"
+  "updatedAt": "2026-12-24T18:37:21.177863+00:00"
 }
