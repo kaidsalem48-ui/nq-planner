@@ -7081,23 +7081,23 @@
       ]
     },
     "2026-12-24": {
-      "recordedAt": "2026-12-24T14:07:11.683969+00:00",
+      "recordedAt": "2026-12-24T14:37:02.934183+00:00",
       "values": {
-        "mcVix": 15.43,
-        "mcVixChange": -1.5944,
+        "mcVix": 15.38,
+        "mcVixChange": -1.9133,
         "mcVol": "Stable",
-        "mcDxy": 106.166,
-        "mcDxyChange": -0.199,
+        "mcDxy": 106.086,
+        "mcDxyChange": -0.279,
         "mcDollar": "Falling",
-        "mcYieldLevel": 5.028,
-        "mcYieldChangeBp": 1.7,
-        "mcYields": "Rising"
+        "mcYieldLevel": 5.019,
+        "mcYieldChangeBp": 0.8,
+        "mcYields": "Flat"
       },
       "sources": [
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T13:52:01+00:00",
+          "asOf": "2026-12-24T14:21:46+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -7107,7 +7107,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T13:52:04+00:00",
+          "asOf": "2026-12-24T14:21:54+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -7117,7 +7117,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-24T13:57:08+00:00",
+          "asOf": "2026-12-24T14:27:00+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -7127,5 +7127,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-24T14:07:11.934667+00:00"
+  "updatedAt": "2026-12-24T14:37:03.230187+00:00"
 }
