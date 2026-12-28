@@ -7251,13 +7251,13 @@
       ]
     },
     "2026-12-28": {
-      "recordedAt": "2026-12-28T14:26:14Z",
+      "recordedAt": "2026-12-28T14:37:20.644055+00:00",
       "values": {
-        "mcVix": 16.92,
-        "mcVixChange": 14.17,
+        "mcVix": 16.83,
+        "mcVixChange": 13.5628,
         "mcVol": "Expanding",
-        "mcDxy": 106.379,
-        "mcDxyChange": 0.315,
+        "mcDxy": 106.408,
+        "mcDxyChange": 0.344,
         "mcDollar": "Rising",
         "mcPriorRange": 204.25,
         "mcOvernight": -182.75,
@@ -7276,26 +7276,42 @@
         "mcLondonTook": "low",
         "mcLondonThrough": "08:00",
         "mcDirection": "Down",
-        "mcAAPL": 0.35,
-        "mcMSFT": -0.364,
-        "mcNVDA": -1.749,
-        "mcAMZN": -0.357,
-        "mcGOOGL": -1.13,
-        "mcMETA": -0.778,
-        "mcTSLA": -1.228,
-        "mcYieldLevel": 5.024,
-        "mcYieldChangeBp": -0.4,
+        "mcAAPL": 0.451,
+        "mcMSFT": -0.311,
+        "mcNVDA": -2.129,
+        "mcAMZN": -0.376,
+        "mcGOOGL": -1.109,
+        "mcMETA": -1.049,
+        "mcTSLA": -1.289,
+        "mcYieldLevel": 5.021,
+        "mcYieldChangeBp": -0.7,
         "mcYields": "Flat",
         "mcMacro": "Mixed",
-        "mcMacroYieldChangeBp": -0.4,
-        "mcMacroDxyChange": 0.31,
+        "mcMacroYieldChangeBp": -0.9,
+        "mcMacroDxyChange": 0.322,
         "mcComment": "November's advance goods deficit widened to $162.7 billion from $149.7 billion in October. That is macro context, not an NQ direction signal. Wednesday's 2:00 PM New York FOMC minutes are the next scheduled policy catalyst. Follow today's saved windows and wait for clean price action."
       },
       "sources": [
         {
+          "title": "U.S. Census Bureau November 2026 Advance Economic Indicators, released 8:30 AM EST December 28",
+          "url": "https://www.census.gov/econ/indicators/advance_report.pdf",
+          "asOf": "2026-12-28T13:30:00Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Federal Reserve December 2026 calendar, FOMC minutes scheduled December 30 at 2:00 PM EST",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "asOf": "2026-12-28T14:25:52Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:10:01+00:00",
+          "asOf": "2026-12-28T14:22:16+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -7305,7 +7321,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:10:03+00:00",
+          "asOf": "2026-12-28T14:22:13+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -7315,7 +7331,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:03+00:00",
+          "asOf": "2026-12-28T14:27:18+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -7325,7 +7341,7 @@
         {
           "title": "NQH27.CME prior RTH range 2026-12-24 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -7370,7 +7386,7 @@
         {
           "title": "NQH27.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -7378,7 +7394,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-24",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -7386,7 +7402,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-24",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -7394,7 +7410,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-24",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -7402,7 +7418,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-24",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -7410,7 +7426,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-24",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -7418,7 +7434,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-24",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -7426,7 +7442,7 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-24",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:15:00+00:00",
+          "asOf": "2026-12-28T14:27:00+00:00",
           "fields": [
             "mcTSLA"
           ]
@@ -7434,7 +7450,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield flat, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:09:00+00:00",
+          "asOf": "2026-12-28T14:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
@@ -7443,30 +7459,14 @@
         {
           "title": "Macro heuristic at synchronized minute: yield flat, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-28T14:09:00+00:00",
+          "asOf": "2026-12-28T14:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
-          ]
-        },
-        {
-          "title": "U.S. Census Bureau November 2026 Advance Economic Indicators, released 8:30 AM EST December 28",
-          "url": "https://www.census.gov/econ/indicators/advance_report.pdf",
-          "asOf": "2026-12-28T13:30:00Z",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "Federal Reserve December 2026 calendar, FOMC minutes scheduled December 30 at 2:00 PM EST",
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-          "asOf": "2026-12-28T14:25:52Z",
-          "fields": [
-            "mcComment"
           ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-28T14:26:48.348676+00:00"
+  "updatedAt": "2026-12-28T14:37:20.785568+00:00"
 }
