@@ -7251,7 +7251,7 @@
       ]
     },
     "2026-12-28": {
-      "recordedAt": "2026-12-28T14:25:06.756028+00:00",
+      "recordedAt": "2026-12-28T14:26:14Z",
       "values": {
         "mcVix": 16.92,
         "mcVixChange": 14.17,
@@ -7288,7 +7288,8 @@
         "mcYields": "Flat",
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": -0.4,
-        "mcMacroDxyChange": 0.31
+        "mcMacroDxyChange": 0.31,
+        "mcComment": "November's advance goods deficit widened to $162.7 billion from $149.7 billion in October. That is macro context, not an NQ direction signal. Wednesday's 2:00 PM New York FOMC minutes are the next scheduled policy catalyst. Follow today's saved windows and wait for clean price action."
       },
       "sources": [
         {
@@ -7447,9 +7448,25 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "U.S. Census Bureau November 2026 Advance Economic Indicators, released 8:30 AM EST December 28",
+          "url": "https://www.census.gov/econ/indicators/advance_report.pdf",
+          "asOf": "2026-12-28T13:30:00Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Federal Reserve December 2026 calendar, FOMC minutes scheduled December 30 at 2:00 PM EST",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "asOf": "2026-12-28T14:25:52Z",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-28T14:25:08.075874+00:00"
+  "updatedAt": "2026-12-28T14:26:48.348676+00:00"
 }
