@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-29",
  "sources": [
   "Forex Factory calendar, weeks of Dec 14, Dec 21, Dec 28 2026 and Jan 4 2027 (forexfactory.com/calendar)",
   "Federal Reserve December 2026 events calendar: https://www.federalreserve.gov/newsevents/2026-december.htm",
@@ -8,7 +8,8 @@
   "University of Michigan Surveys of Consumers release schedule: https://www.sca.isr.umich.edu/",
   "CME Group customary equity-index roll dates: https://www.cmegroup.com/trading/equity-index/rolldates.html",
   "financecalendar.com ISM Manufacturing PMI January 2027",
-  "U.S. Department of Labor Dec 23, 2026 weekly claims release: https://www.dol.gov/ui/data.pdf"
+  "U.S. Department of Labor Dec 23, 2026 weekly claims release: https://www.dol.gov/ui/data.pdf",
+  "FHFA 2026 HPI release dates, October 2026 report at 9 AM ET Dec 29: https://www.fhfa.gov/data/hpi"
  ],
  "days": [
   {
@@ -5476,8 +5477,20 @@
   },
   {
    "date": "2026-12-29",
-   "news": [],
-   "marks": [],
+   "news": [
+    {
+     "time": "9:00",
+     "name": "FHFA House Price Index (October)",
+     "impact": "orange"
+    }
+   ],
+   "marks": [
+    [
+     "9:00",
+     "FHFA HPI",
+     "minor"
+    ]
+   ],
    "holiday": null,
    "asia": [
     [
