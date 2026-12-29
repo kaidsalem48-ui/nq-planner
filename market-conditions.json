@@ -7481,7 +7481,7 @@
       ]
     },
     "2026-12-29": {
-      "recordedAt": "2026-12-29T14:25:23.110394+00:00",
+      "recordedAt": "2026-12-29T14:27:09Z",
       "values": {
         "mcVix": 15.69,
         "mcVixChange": 1.685,
@@ -7505,7 +7505,8 @@
         "mcYields": "Rising",
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": 2.8,
-        "mcMacroDxyChange": -0.004
+        "mcMacroDxyChange": -0.004,
+        "mcComment": "October's FHFA House Price Index was scheduled for 9:00 AM New York; check the release before using any numbers. Wednesday's 2:00 PM New York FOMC minutes are the next policy catalyst. A rates reaction could make NQ choppy; follow today's saved windows and wait for clean price action."
       },
       "sources": [
         {
@@ -7643,9 +7644,25 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "FHFA House Price Index October 2026 release schedule, 9:00 AM New York December 29",
+          "url": "https://www.fhfa.gov/data/hpi",
+          "asOf": "2026-12-29T14:27:09Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Federal Reserve December 2026 calendar, FOMC minutes December 30 at 2:00 PM New York",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "asOf": "2026-12-29T14:27:09Z",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-29T14:25:24.357125+00:00"
+  "updatedAt": "2026-12-29T14:29:52.354600+00:00"
 }
