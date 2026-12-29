@@ -10,7 +10,8 @@
     "CME Group customary equity-index roll dates: https://www.cmegroup.com/trading/equity-index/rolldates.html",
     "financecalendar.com ISM Manufacturing PMI January 2027",
     "U.S. Department of Labor Dec 23, 2026 weekly claims release: https://www.dol.gov/ui/data.pdf",
-    "FHFA 2026 HPI release dates, October 2026 report at 9 AM ET Dec 29: https://www.fhfa.gov/data/hpi"
+    "FHFA 2026 HPI release dates, October 2026 report at 9 AM ET Dec 29: https://www.fhfa.gov/data/hpi",
+    "S&P DJI Oct 2026 Case-Shiller index announcement, Dec 29 at 9 AM ET: https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/"
   ],
   "holidays": {
     "2026-10-12": {"type": "bank", "name": "Columbus Day"},
@@ -97,6 +98,7 @@
     {"date": "2026-12-23", "time": "10:00", "name": "New Home Sales", "short": "Home sales", "impact": "orange", "kind": "data"},
     {"date": "2026-12-28", "time": "8:30", "name": "Advance Economic Indicators (goods trade + inventories)", "short": "Adv indicators", "impact": "orange", "kind": "data"},
     {"date": "2026-12-29", "time": "9:00", "name": "FHFA House Price Index (October)", "short": "FHFA HPI", "impact": "orange", "kind": "data"},
+    {"date": "2026-12-29", "time": "9:00", "name": "Case-Shiller Home Price Index (October)", "short": "Case-Shiller", "impact": "orange", "kind": "data"},
     {"date": "2026-12-30", "time": "9:45", "name": "Chicago PMI", "short": "Chi PMI", "impact": "orange", "kind": "data"},
     {"date": "2026-12-30", "time": "14:00", "name": "FOMC Minutes", "short": "Minutes", "impact": "red", "kind": "minutes"},
     {"date": "2026-12-31", "time": "8:30", "name": "Jobless Claims", "short": "Claims", "impact": "orange", "kind": "data"},

@@ -9,7 +9,8 @@
   "CME Group customary equity-index roll dates: https://www.cmegroup.com/trading/equity-index/rolldates.html",
   "financecalendar.com ISM Manufacturing PMI January 2027",
   "U.S. Department of Labor Dec 23, 2026 weekly claims release: https://www.dol.gov/ui/data.pdf",
-  "FHFA 2026 HPI release dates, October 2026 report at 9 AM ET Dec 29: https://www.fhfa.gov/data/hpi"
+  "FHFA 2026 HPI release dates, October 2026 report at 9 AM ET Dec 29: https://www.fhfa.gov/data/hpi",
+  "S&P DJI Oct 2026 Case-Shiller index announcement, Dec 29 at 9 AM ET: https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/"
  ],
  "days": [
   {
@@ -5482,12 +5483,22 @@
      "time": "9:00",
      "name": "FHFA House Price Index (October)",
      "impact": "orange"
+    },
+    {
+     "time": "9:00",
+     "name": "Case-Shiller Home Price Index (October)",
+     "impact": "orange"
     }
    ],
    "marks": [
     [
      "9:00",
      "FHFA HPI",
+     "minor"
+    ],
+    [
+     "9:00",
+     "Case-Shiller",
      "minor"
     ]
    ],
