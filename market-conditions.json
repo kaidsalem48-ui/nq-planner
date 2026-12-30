@@ -7685,14 +7685,14 @@
       ]
     },
     "2026-12-30": {
-      "recordedAt": "2026-12-30T16:07:05.855225+00:00",
+      "recordedAt": "2026-12-30T16:37:11.684992+00:00",
       "values": {
-        "mcVix": 15.84,
-        "mcVixChange": 1.865,
-        "mcVol": "Stable",
-        "mcDxy": 106.811,
-        "mcDxyChange": 0.005,
-        "mcDollar": "Flat",
+        "mcVix": 16.22,
+        "mcVixChange": 4.3087,
+        "mcVol": "Expanding",
+        "mcDxy": 106.915,
+        "mcDxyChange": 0.109,
+        "mcDollar": "Rising",
         "mcPriorRange": 249.25,
         "mcOvernight": 118.25,
         "mcOvernightRangeMin": 196.0,
@@ -7704,12 +7704,12 @@
         "mcGOOGL": -1.254,
         "mcMETA": -1.758,
         "mcTSLA": 0.37,
-        "mcYieldLevel": 5.072,
-        "mcYieldChangeBp": 0.8,
+        "mcYieldLevel": 5.064,
+        "mcYieldChangeBp": 0.0,
         "mcYields": "Flat",
         "mcMacro": "Mixed",
-        "mcMacroYieldChangeBp": 0.8,
-        "mcMacroDxyChange": -0.025,
+        "mcMacroYieldChangeBp": 0.0,
+        "mcMacroDxyChange": 0.089,
         "mcComment": "Chicago PMI is scheduled for 9:45 AM New York inside the saved AM window. The main catalyst is the 2:00 PM FOMC minutes, not a rate decision. Details could shift rate expectations, so price may stall beforehand or turn volatile afterward. Follow the saved 11:00 AM cutoff and wait for a clean setup.",
         "mcRange": 259.5,
         "marketType": "Trend down",
@@ -7730,36 +7730,6 @@
           "asOf": "2026-12-30T14:38:40Z",
           "fields": [
             "mcComment"
-          ]
-        },
-        {
-          "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T15:52:01+00:00",
-          "fields": [
-            "mcVix",
-            "mcVixChange",
-            "mcVol"
-          ]
-        },
-        {
-          "title": "^TNX quote; direction versus prior close",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T15:51:54+00:00",
-          "fields": [
-            "mcYieldLevel",
-            "mcYieldChangeBp",
-            "mcYields"
-          ]
-        },
-        {
-          "title": "DX-Y.NYB quote; direction versus prior close",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T15:57:02+00:00",
-          "fields": [
-            "mcDxy",
-            "mcDxyChange",
-            "mcDollar"
           ]
         },
         {
@@ -7861,18 +7831,48 @@
           ]
         },
         {
-          "title": "Macro heuristic at synchronized minute: yield flat, dollar flat; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-30T16:22:01+00:00",
+          "fields": [
+            "mcVix",
+            "mcVixChange",
+            "mcVol"
+          ]
+        },
+        {
+          "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T15:50:00+00:00",
+          "asOf": "2026-12-30T16:22:04+00:00",
+          "fields": [
+            "mcYieldLevel",
+            "mcYieldChangeBp",
+            "mcYields"
+          ]
+        },
+        {
+          "title": "DX-Y.NYB quote; direction versus prior close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-30T16:27:09+00:00",
+          "fields": [
+            "mcDxy",
+            "mcDxyChange",
+            "mcDollar"
+          ]
+        },
+        {
+          "title": "Macro heuristic at synchronized minute: yield flat, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-30T16:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
           ]
         },
         {
-          "title": "Macro heuristic at synchronized minute: yield flat, dollar flat; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "title": "Macro heuristic at synchronized minute: yield flat, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T15:50:00+00:00",
+          "asOf": "2026-12-30T16:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
@@ -7881,5 +7881,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-30T16:07:06.109016+00:00"
+  "updatedAt": "2026-12-30T16:37:11.879491+00:00"
 }
