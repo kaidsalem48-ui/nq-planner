@@ -7685,13 +7685,13 @@
       ]
     },
     "2026-12-30": {
-      "recordedAt": "2026-12-30T19:07:03.414376+00:00",
+      "recordedAt": "2026-12-30T19:37:13.426360+00:00",
       "values": {
-        "mcVix": 16.89,
-        "mcVixChange": 8.6174,
+        "mcVix": 17.14,
+        "mcVixChange": 10.2251,
         "mcVol": "Expanding",
-        "mcDxy": 106.941,
-        "mcDxyChange": 0.135,
+        "mcDxy": 106.901,
+        "mcDxyChange": 0.095,
         "mcDollar": "Rising",
         "mcPriorRange": 249.25,
         "mcOvernight": 118.25,
@@ -7704,12 +7704,12 @@
         "mcGOOGL": -1.254,
         "mcMETA": -1.758,
         "mcTSLA": 0.37,
-        "mcYieldLevel": 5.064,
-        "mcYieldChangeBp": 0.0,
+        "mcYieldLevel": 5.054,
+        "mcYieldChangeBp": -1.0,
         "mcYields": "Flat",
         "mcMacro": "Mixed",
-        "mcMacroYieldChangeBp": 0.0,
-        "mcMacroDxyChange": 0.148,
+        "mcMacroYieldChangeBp": -1.2,
+        "mcMacroDxyChange": 0.067,
         "mcComment": "Chicago PMI is scheduled for 9:45 AM New York inside the saved AM window. The main catalyst is the 2:00 PM FOMC minutes, not a rate decision. Details could shift rate expectations, so price may stall beforehand or turn volatile afterward. Follow the saved 11:00 AM cutoff and wait for a clean setup.",
         "mcRange": 259.5,
         "marketType": "Trend down",
@@ -7833,7 +7833,7 @@
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T18:52:01+00:00",
+          "asOf": "2026-12-30T19:22:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -7843,7 +7843,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T18:51:54+00:00",
+          "asOf": "2026-12-30T19:22:04+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -7853,7 +7853,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T18:57:00+00:00",
+          "asOf": "2026-12-30T19:27:10+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -7861,18 +7861,18 @@
           ]
         },
         {
-          "title": "Macro heuristic at synchronized minute: yield flat, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "title": "Macro heuristic at synchronized minute: yield falling, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T18:50:00+00:00",
+          "asOf": "2026-12-30T19:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
           ]
         },
         {
-          "title": "Macro heuristic at synchronized minute: yield flat, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "title": "Macro heuristic at synchronized minute: yield falling, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T18:50:00+00:00",
+          "asOf": "2026-12-30T19:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
@@ -7881,5 +7881,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-30T19:07:03.575219+00:00"
+  "updatedAt": "2026-12-30T19:37:13.625180+00:00"
 }
