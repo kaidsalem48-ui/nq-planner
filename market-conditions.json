@@ -7685,7 +7685,7 @@
       ]
     },
     "2026-12-30": {
-      "recordedAt": "2026-12-30T21:16:59.579621+00:00",
+      "recordedAt": "2026-12-30T21:18:42Z",
       "values": {
         "mcVix": 16.89,
         "mcVixChange": 8.6174,
@@ -7710,28 +7710,12 @@
         "mcMacro": "Mixed",
         "mcMacroYieldChangeBp": -0.8,
         "mcMacroDxyChange": 0.194,
-        "mcComment": "Chicago PMI is scheduled for 9:45 AM New York inside the saved AM window. The main catalyst is the 2:00 PM FOMC minutes, not a rate decision. Details could shift rate expectations, so price may stall beforehand or turn volatile afterward. Follow the saved 11:00 AM cutoff and wait for a clean setup.",
+        "mcComment": "Today's 2:00 PM FOMC minutes show almost all participants expected further rate increases under their baseline. The minutes also note uncertainty around AI investment and technology earnings. That is rate and tech risk context for NQ, not a direction signal. Follow today's saved red window and reassess next session.",
         "mcRange": 259.5,
         "marketType": "Trend down",
         "marketGapPoints": 68.5
       },
       "sources": [
-        {
-          "title": "MNI Chicago Business Barometer 2026 release calendar, Dec 30 at 9:45 AM ET",
-          "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar",
-          "asOf": "2026-12-30T14:38:40Z",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "Federal Reserve December 2026 events calendar, FOMC minutes Dec 30 at 2:00 PM ET",
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-          "asOf": "2026-12-30T14:38:40Z",
-          "fields": [
-            "mcComment"
-          ]
-        },
         {
           "title": "NQH27.CME prior RTH range 2026-12-29 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
@@ -7877,9 +7861,25 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "Federal Reserve December 8-9 FOMC minutes, checked 4:18 PM New York after 2:00 PM release",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+          "asOf": "2026-12-30T21:18:42Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Federal Reserve December 30 FOMC minutes release time, 2:00 PM New York",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "asOf": "2026-12-30T21:18:42Z",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-30T21:17:00.809446+00:00"
+  "updatedAt": "2026-12-30T21:19:06.057859+00:00"
 }
