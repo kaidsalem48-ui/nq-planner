@@ -7685,13 +7685,13 @@
       ]
     },
     "2026-12-30": {
-      "recordedAt": "2026-12-30T21:18:42Z",
+      "recordedAt": "2026-12-30T21:37:10.669581+00:00",
       "values": {
-        "mcVix": 16.89,
-        "mcVixChange": 8.6174,
+        "mcVix": 16.82,
+        "mcVixChange": 8.1672,
         "mcVol": "Expanding",
-        "mcDxy": 106.979,
-        "mcDxyChange": 0.173,
+        "mcDxy": 106.977,
+        "mcDxyChange": 0.171,
         "mcDollar": "Rising",
         "mcPriorRange": 249.25,
         "mcOvernight": 118.25,
@@ -7815,9 +7815,25 @@
           ]
         },
         {
+          "title": "Federal Reserve December 8-9 FOMC minutes, checked 4:18 PM New York after 2:00 PM release",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+          "asOf": "2026-12-30T21:18:42Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Federal Reserve December 30 FOMC minutes release time, 2:00 PM New York",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "asOf": "2026-12-30T21:18:42Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T21:01:46+00:00",
+          "asOf": "2026-12-30T21:15:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -7837,7 +7853,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T21:06:55+00:00",
+          "asOf": "2026-12-30T21:27:06+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -7861,25 +7877,9 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
-        },
-        {
-          "title": "Federal Reserve December 8-9 FOMC minutes, checked 4:18 PM New York after 2:00 PM release",
-          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
-          "asOf": "2026-12-30T21:18:42Z",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "Federal Reserve December 30 FOMC minutes release time, 2:00 PM New York",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-          "asOf": "2026-12-30T21:18:42Z",
-          "fields": [
-            "mcComment"
-          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-30T21:19:06.057859+00:00"
+  "updatedAt": "2026-12-30T21:37:10.792712+00:00"
 }
