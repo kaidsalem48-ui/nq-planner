@@ -7685,38 +7685,57 @@
       ]
     },
     "2026-12-30": {
-      "recordedAt": "2026-12-30T14:38:40Z",
+      "recordedAt": "2026-12-30T15:07:17.629197+00:00",
       "values": {
-        "mcVix": 15.62,
-        "mcVixChange": 0.4502,
+        "mcVix": 15.5,
+        "mcVixChange": -0.3215,
         "mcVol": "Stable",
-        "mcDxy": 106.901,
-        "mcDxyChange": 0.095,
-        "mcDollar": "Rising",
+        "mcDxy": 106.835,
+        "mcDxyChange": 0.029,
+        "mcDollar": "Flat",
         "mcPriorRange": 249.25,
         "mcOvernight": 118.25,
         "mcOvernightRangeMin": 196.0,
         "mcDirection": "Up",
-        "mcAAPL": -0.146,
-        "mcMSFT": -0.052,
-        "mcNVDA": 0.322,
-        "mcAMZN": 0.179,
-        "mcGOOGL": 0.004,
-        "mcMETA": 0.107,
-        "mcTSLA": 0.963,
-        "mcYieldLevel": 5.08,
-        "mcYieldChangeBp": 1.6,
-        "mcYields": "Rising",
-        "mcMacro": "Headwinds",
-        "mcMacroYieldChangeBp": 1.9,
-        "mcMacroDxyChange": 0.08,
-        "mcComment": "Chicago PMI is scheduled for 9:45 AM New York inside the saved AM window. The main catalyst is the 2:00 PM FOMC minutes, not a rate decision. Details could shift rate expectations, so price may stall beforehand or turn volatile afterward. Follow the saved 11:00 AM cutoff and wait for a clean setup."
+        "mcAAPL": -0.271,
+        "mcMSFT": 0.602,
+        "mcNVDA": -1.064,
+        "mcAMZN": -0.204,
+        "mcGOOGL": -0.592,
+        "mcMETA": -1.26,
+        "mcTSLA": 0.594,
+        "mcYieldLevel": 5.062,
+        "mcYieldChangeBp": -0.2,
+        "mcYields": "Flat",
+        "mcMacro": "Mixed",
+        "mcMacroYieldChangeBp": -0.2,
+        "mcMacroDxyChange": 0.021,
+        "mcComment": "Chicago PMI is scheduled for 9:45 AM New York inside the saved AM window. The main catalyst is the 2:00 PM FOMC minutes, not a rate decision. Details could shift rate expectations, so price may stall beforehand or turn volatile afterward. Follow the saved 11:00 AM cutoff and wait for a clean setup.",
+        "mcRange": 127.25,
+        "marketType": "Range",
+        "marketGapPoints": 68.5
       },
       "sources": [
         {
+          "title": "MNI Chicago Business Barometer 2026 release calendar, Dec 30 at 9:45 AM ET",
+          "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar",
+          "asOf": "2026-12-30T14:38:40Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Federal Reserve December 2026 events calendar, FOMC minutes Dec 30 at 2:00 PM ET",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "asOf": "2026-12-30T14:38:40Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:22:01+00:00",
+          "asOf": "2026-12-30T14:52:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -7726,7 +7745,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:22:05+00:00",
+          "asOf": "2026-12-30T14:52:04+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -7736,7 +7755,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:08+00:00",
+          "asOf": "2026-12-30T14:57:14+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -7746,7 +7765,7 @@
         {
           "title": "NQH27.CME prior RTH range 2026-12-29 (recomputed at observation time)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcPriorRange"
           ]
@@ -7768,9 +7787,19 @@
           ]
         },
         {
+          "title": "NQH27.CME complete RTH bars; behavior heuristic net/range >=60%; gap versus prior RTH close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-30T14:57:00+00:00",
+          "fields": [
+            "mcRange",
+            "marketType",
+            "marketGapPoints"
+          ]
+        },
+        {
           "title": "NQH27.CME direction vs prior RTH close; synchronized minute",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQH27.CME?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcDirection"
           ]
@@ -7778,7 +7807,7 @@
         {
           "title": "AAPL synchronized change vs prior RTH close 2026-12-29",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcAAPL"
           ]
@@ -7786,7 +7815,7 @@
         {
           "title": "MSFT synchronized change vs prior RTH close 2026-12-29",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcMSFT"
           ]
@@ -7794,7 +7823,7 @@
         {
           "title": "NVDA synchronized change vs prior RTH close 2026-12-29",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcNVDA"
           ]
@@ -7802,7 +7831,7 @@
         {
           "title": "AMZN synchronized change vs prior RTH close 2026-12-29",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcAMZN"
           ]
@@ -7810,7 +7839,7 @@
         {
           "title": "GOOGL synchronized change vs prior RTH close 2026-12-29",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcGOOGL"
           ]
@@ -7818,7 +7847,7 @@
         {
           "title": "META synchronized change vs prior RTH close 2026-12-29",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcMETA"
           ]
@@ -7826,47 +7855,31 @@
         {
           "title": "TSLA synchronized change vs prior RTH close 2026-12-29",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:27:00+00:00",
+          "asOf": "2026-12-30T14:57:00+00:00",
           "fields": [
             "mcTSLA"
           ]
         },
         {
-          "title": "Macro heuristic at synchronized minute: yield rising, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "title": "Macro heuristic at synchronized minute: yield flat, dollar flat; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:21:00+00:00",
+          "asOf": "2026-12-30T14:51:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
           ]
         },
         {
-          "title": "Macro heuristic at synchronized minute: yield rising, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
+          "title": "Macro heuristic at synchronized minute: yield flat, dollar flat; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-30T14:21:00+00:00",
+          "asOf": "2026-12-30T14:51:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
-          ]
-        },
-        {
-          "title": "MNI Chicago Business Barometer 2026 release calendar, Dec 30 at 9:45 AM ET",
-          "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar",
-          "asOf": "2026-12-30T14:38:40Z",
-          "fields": [
-            "mcComment"
-          ]
-        },
-        {
-          "title": "Federal Reserve December 2026 events calendar, FOMC minutes Dec 30 at 2:00 PM ET",
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-          "asOf": "2026-12-30T14:38:40Z",
-          "fields": [
-            "mcComment"
           ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-30T14:39:09.321497+00:00"
+  "updatedAt": "2026-12-30T15:07:17.887225+00:00"
 }
