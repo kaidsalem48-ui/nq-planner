@@ -7685,7 +7685,7 @@
       ]
     },
     "2026-12-30": {
-      "recordedAt": "2026-12-30T14:37:12.182443+00:00",
+      "recordedAt": "2026-12-30T14:38:40Z",
       "values": {
         "mcVix": 15.62,
         "mcVixChange": 0.4502,
@@ -7709,7 +7709,8 @@
         "mcYields": "Rising",
         "mcMacro": "Headwinds",
         "mcMacroYieldChangeBp": 1.9,
-        "mcMacroDxyChange": 0.08
+        "mcMacroDxyChange": 0.08,
+        "mcComment": "Chicago PMI is scheduled for 9:45 AM New York inside the saved AM window. The main catalyst is the 2:00 PM FOMC minutes, not a rate decision. Details could shift rate expectations, so price may stall beforehand or turn volatile afterward. Follow the saved 11:00 AM cutoff and wait for a clean setup."
       },
       "sources": [
         {
@@ -7847,9 +7848,25 @@
             "mcMacro",
             "mcMacroDxyChange"
           ]
+        },
+        {
+          "title": "MNI Chicago Business Barometer 2026 release calendar, Dec 30 at 9:45 AM ET",
+          "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar",
+          "asOf": "2026-12-30T14:38:40Z",
+          "fields": [
+            "mcComment"
+          ]
+        },
+        {
+          "title": "Federal Reserve December 2026 events calendar, FOMC minutes Dec 30 at 2:00 PM ET",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "asOf": "2026-12-30T14:38:40Z",
+          "fields": [
+            "mcComment"
+          ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-30T14:37:12.452599+00:00"
+  "updatedAt": "2026-12-30T14:39:09.321497+00:00"
 }
