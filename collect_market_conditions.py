@@ -22,20 +22,30 @@ class MarketClosed(Exception):
     """A scheduled closure has no regular-session conditions to publish."""
 
 def fetch(symbol, interval="1m"):
-    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + quote(symbol, safe="") + "?interval=" + interval + "&range=5d&includePrePost=true"
-    data = json.load(urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0 NQPlanner/1.0"}), timeout=25))
-    result = data["chart"]["result"][0]
-    if result["meta"]["symbol"] != symbol:
-        raise ValueError("Provider returned another instrument")
-    if symbol.startswith("NQ") and symbol.endswith(".CME"):
-        verify_contract_metadata(symbol, result["meta"])
-    q = result["indicators"]["quote"][0]
-    bars = {}
-    for i, timestamp in enumerate(result.get("timestamp", [])):
-        values = [q[k][i] for k in ["open", "high", "low", "close"]]
-        if timestamp % 60 == 0 and all(isinstance(v, (float, int)) and math.isfinite(v) for v in values):
-            bars[timestamp] = values
-    return {"meta": result["meta"], "bars": bars, "url": url}
+    explicit_nq = symbol.startswith("NQ") and symbol.endswith(".CME")
+
+    def chart(chart_range):
+        url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + quote(symbol, safe="") +
+               "?interval=" + interval + "&range=" + chart_range + "&includePrePost=true")
+        data = json.load(urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0 NQPlanner/1.0"}), timeout=25))
+        result = data["chart"]["result"][0]
+        if result["meta"]["symbol"] != symbol:
+            raise ValueError("Provider returned another instrument")
+        if explicit_nq:
+            verify_contract_metadata(symbol, result["meta"])
+        q = result["indicators"]["quote"][0]
+        bars = {}
+        for i, timestamp in enumerate(result.get("timestamp", [])):
+            values = [q[k][i] for k in ["open", "high", "low", "close"]]
+            if timestamp % 60 == 0 and all(isinstance(v, (float, int)) and math.isfinite(v) for v in values):
+                bars[timestamp] = values
+        return {"meta": result["meta"], "bars": bars, "url": url}
+
+    primary = chart("5d")
+    # Yahoo can return current contract metadata but no chart timestamps for
+    # 5d, while the same explicit contract has valid 7d bars. Never substitute
+    # a continuous contract or treat an empty 5d chart as a zero range.
+    return chart("7d") if explicit_nq and not primary["bars"] else primary
 
 
 def verify_contract_metadata(symbol, meta):

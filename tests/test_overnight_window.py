@@ -1,8 +1,11 @@
 """The saved overnight rule uses the 18:00–02:00 New York window."""
 import unittest
+import io
+import json
 from datetime import datetime, timedelta
+from unittest.mock import patch
 
-from collect_market_conditions import NY, build, instant, lead_contract, verify_contract_metadata
+from collect_market_conditions import NY, build, fetch, instant, lead_contract, verify_contract_metadata
 from record_market_conditions import validate
 
 
@@ -21,6 +24,27 @@ class OvernightWindowTest(unittest.TestCase):
         verify_contract_metadata("NQH27.CME", {"symbol": "NQH27.CME", "shortName": "Nasdaq 100 Mar 27"})
         with self.assertRaises(ValueError):
             verify_contract_metadata("NQH27.CME", {"symbol": "NQH27.CME", "shortName": "Nasdaq 100 Dec 26"})
+
+    def test_empty_explicit_contract_chart_uses_same_contract_seven_day_bars(self):
+        stamp = instant(datetime(2026, 12, 31, tzinfo=NY).date(), 9, 30)
+        urls = []
+
+        def fake_urlopen(request, timeout):
+            urls.append(request.full_url)
+            seven_days = "range=7d" in request.full_url
+            result = {"meta": {"symbol": "NQH27.CME", "shortName": "Nasdaq 100 Mar 27"},
+                      "timestamp": [stamp] if seven_days else [],
+                      "indicators": {"quote": [{"open": [1000], "high": [1002],
+                                               "low": [999], "close": [1001]} if seven_days else {}]}}
+            return io.BytesIO(json.dumps({"chart": {"result": [result]}}).encode())
+
+        with patch("collect_market_conditions.urlopen", side_effect=fake_urlopen):
+            result = fetch("NQH27.CME")
+        self.assertEqual(["range=5d", "range=7d"],
+                         [next(part for part in url.split("&") if part.startswith("range=")) for url in urls])
+        self.assertTrue(all("NQH27.CME" in url for url in urls))
+        self.assertEqual(result["bars"], {stamp: [1000, 1002, 999, 1001]})
+        self.assertIn("range=7d", result["url"])
 
     def test_closed_day_rejects_even_same_day_macro_quotes(self):
         now = datetime(2026, 11, 26, 8, 15, tzinfo=NY)
