@@ -7881,20 +7881,20 @@
       ]
     },
     "2026-12-31": {
-      "recordedAt": "2026-12-31T16:07:07.660919+00:00",
+      "recordedAt": "2026-12-31T16:37:13.659159+00:00",
       "values": {
-        "mcVix": 18.34,
-        "mcVixChange": 9.0369,
+        "mcVix": 18.56,
+        "mcVixChange": 10.3448,
         "mcVol": "Expanding",
-        "mcDxy": 107.204,
-        "mcDxyChange": 0.204,
+        "mcDxy": 107.288,
+        "mcDxyChange": 0.288,
         "mcDollar": "Rising",
-        "mcYieldLevel": 5.181,
-        "mcYieldChangeBp": 12.5,
+        "mcYieldLevel": 5.185,
+        "mcYieldChangeBp": 12.9,
         "mcYields": "Rising",
         "mcMacro": "Headwinds",
-        "mcMacroYieldChangeBp": 12.5,
-        "mcMacroDxyChange": 0.202,
+        "mcMacroYieldChangeBp": 12.9,
+        "mcMacroDxyChange": 0.287,
         "mcComment": "New Year's Eve: the 8:30 AM jobless-claims release showed 188,000 initial claims, up 6,000 from a revised 182,000. This modest change is labor context, not an NQ direction signal. Let the print settle and follow today's saved windows. Nasdaq cash trading is closed tomorrow for New Year's Day."
       },
       "sources": [
@@ -7917,7 +7917,7 @@
         {
           "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-31T15:52:01+00:00",
+          "asOf": "2026-12-31T16:22:01+00:00",
           "fields": [
             "mcVix",
             "mcVixChange",
@@ -7927,7 +7927,7 @@
         {
           "title": "^TNX quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-31T15:52:04+00:00",
+          "asOf": "2026-12-31T16:22:04+00:00",
           "fields": [
             "mcYieldLevel",
             "mcYieldChangeBp",
@@ -7937,7 +7937,7 @@
         {
           "title": "DX-Y.NYB quote; direction versus prior close",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-31T15:57:05+00:00",
+          "asOf": "2026-12-31T16:27:11+00:00",
           "fields": [
             "mcDxy",
             "mcDxyChange",
@@ -7947,7 +7947,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield rising, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-31T15:51:00+00:00",
+          "asOf": "2026-12-31T16:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroYieldChangeBp"
@@ -7956,7 +7956,7 @@
         {
           "title": "Macro heuristic at synchronized minute: yield rising, dollar rising; both rising=headwinds, both falling=supportive, otherwise mixed (not a forecast)",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
-          "asOf": "2026-12-31T15:51:00+00:00",
+          "asOf": "2026-12-31T16:21:00+00:00",
           "fields": [
             "mcMacro",
             "mcMacroDxyChange"
@@ -7965,5 +7965,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-31T16:07:07.914204+00:00"
+  "updatedAt": "2026-12-31T16:37:13.964014+00:00"
 }
