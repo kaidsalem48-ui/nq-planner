@@ -7879,7 +7879,40 @@
           ]
         }
       ]
+    },
+    "2026-12-31": {
+      "recordedAt": "2026-12-31T11:07:14.704154+00:00",
+      "values": {
+        "mcVix": 17.68,
+        "mcVixChange": 5.113,
+        "mcVol": "Expanding",
+        "mcDxy": 107.029,
+        "mcDxyChange": 0.029,
+        "mcDollar": "Flat"
+      },
+      "sources": [
+        {
+          "title": "^VIX quote; direction versus prior close (VIX +/-2%)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-31T10:52:01+00:00",
+          "fields": [
+            "mcVix",
+            "mcVixChange",
+            "mcVol"
+          ]
+        },
+        {
+          "title": "DX-Y.NYB quote; direction versus prior close",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=5d&includePrePost=true",
+          "asOf": "2026-12-31T10:57:12+00:00",
+          "fields": [
+            "mcDxy",
+            "mcDxyChange",
+            "mcDollar"
+          ]
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-30T22:37:14.253203+00:00"
+  "updatedAt": "2026-12-31T11:07:15.187014+00:00"
 }
